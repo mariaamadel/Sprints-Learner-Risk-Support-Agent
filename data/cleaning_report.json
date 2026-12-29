@@ -1,0 +1,58 @@
+{
+  "rows": 2000,
+  "columns": 10,
+  "duplicate_learner_ids": 0,
+  "duplicate_full_rows": 0,
+  "missing_by_column": {
+    "week_1_quiz": 86,
+    "week_2_quiz": 124,
+    "week_3_quiz": 189,
+    "week_4_quiz": 311,
+    "week_5_quiz": 394,
+    "project_score": 414
+  },
+  "missing_total": 1518,
+  "out_of_range_by_column": {
+    "week_1_quiz": 0,
+    "week_2_quiz": 0,
+    "week_3_quiz": 0,
+    "week_4_quiz": 0,
+    "week_5_quiz": 0,
+    "project_score": 0
+  },
+  "out_of_range_total": 0,
+  "blank_feedback_rows": 0,
+  "cities_raw": 18,
+  "cities_unrecognised": [],
+  "target_balance": {
+    "dropped": 424,
+    "retained": 1576,
+    "dropped_rate": 0.212
+  },
+  "missing_not_at_random": {
+    "0": {
+      "dropout_rate": 0.038,
+      "learners": 1274
+    },
+    "1": {
+      "dropout_rate": 0.115,
+      "learners": 364
+    },
+    "2": {
+      "dropout_rate": 0.779,
+      "learners": 113
+    },
+    "3": {
+      "dropout_rate": 0.973,
+      "learners": 112
+    },
+    "4": {
+      "dropout_rate": 1.0,
+      "learners": 93
+    },
+    "5": {
+      "dropout_rate": 1.0,
+      "learners": 44
+    }
+  }
+}

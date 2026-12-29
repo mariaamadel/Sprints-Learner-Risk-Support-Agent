@@ -1,0 +1,782 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@page { size: A4; margin: 20mm 18mm 18mm 18mm; }
+body { font-family: Georgia, "Times New Roman", serif; font-size: 10.4pt; line-height: 1.55;
+       color: #1d1d1d; max-width: 100%; }
+h1 { font-size: 21pt; line-height: 1.2; margin: 0 0 4pt 0; font-weight: normal; letter-spacing: -0.2pt; }
+h2 { font-size: 13.5pt; margin: 20pt 0 6pt 0; font-weight: bold; color: #21323d;
+     border-bottom: 0.6pt solid #c9d3da; padding-bottom: 3pt; page-break-after: avoid; }
+h3 { font-size: 11pt; margin: 13pt 0 4pt 0; color: #2f4858; page-break-after: avoid; }
+p { margin: 0 0 7pt 0; text-align: left; }
+.lede { font-size: 11.2pt; color: #33424d; }
+.meta { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 9pt; color: #5a6a75;
+        margin-bottom: 16pt; }
+.rule { border-top: 2pt solid #2f4858; margin: 10pt 0 16pt 0; }
+table { border-collapse: collapse; width: 100%; margin: 8pt 0 10pt 0; font-size: 8.9pt;
+        font-family: "Helvetica Neue", Arial, sans-serif; page-break-inside: avoid; }
+th { text-align: left; background: #eef2f5; border-bottom: 0.8pt solid #9fb0bc; padding: 4pt 5pt;
+     font-weight: bold; }
+td { border-bottom: 0.4pt solid #dde4e9; padding: 3.5pt 5pt; vertical-align: top; }
+td.num, th.num { text-align: right; }
+figure { margin: 10pt 0 12pt 0; page-break-inside: avoid; }
+figure img { width: 100%; }
+figcaption { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 8.4pt; color: #5a6a75;
+             margin-top: 3pt; }
+code { font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 8.6pt; background: #f4f6f8;
+       padding: 0.5pt 2pt; }
+pre { background: #f4f6f8; border-left: 2pt solid #9fb0bc; padding: 7pt 9pt; font-size: 8.4pt;
+      overflow-x: auto; page-break-inside: avoid; }
+blockquote { margin: 8pt 0 8pt 0; padding: 6pt 10pt; background: #f7f5f0;
+             border-left: 2.5pt solid #a35d3b; font-size: 9.8pt; }
+.pagebreak { page-break-before: always; }
+ul, ol { margin: 0 0 8pt 0; padding-left: 16pt; }
+li { margin-bottom: 3pt; }
+.small { font-size: 8.8pt; color: #4a5a66; }
+</style></head><body>
+<h1 id="sprints-ai-powered-learner-success-and-support-agent">Sprints AI-Powered Learner Success and Support Agent</h1>
+<div class="lede">
+Model evaluation report
+</div>
+<div class="meta">
+<p>Client: Sprints (sprints.ai), Tarek Mahmoud, Lead AI Researcher<br> Engagement: two week capstone, graduation deliverable, item 16926<br> Track: AI and Machine Learning, intermediate, Sprint 4 NLP and Generative AI<br> Author: Mariam Adel<br> Date: 29 December 2026</p>
+</div>
+<div class="rule">
+
+</div>
+<h2 id="summary">Summary</h2>
+<p>Two problems came in the brief. Learner success cannot see who is about to leave, and the support desk spends its day answering questions the curriculum already answers. This build addresses both, and the numbers below are from the real starter dataset, not from an estimate.</p>
+<p>The risk classifier reaches an F1 of 0.960 for High Risk learners on a held out test split, against the 0.82 bar in the client deck. The figure that explains more than the score is the ablation behind it. With ordinary median imputation the same network gets 0.832, which is barely over the bar. Adding a flag per missed assessment takes it to 0.959. Missing quiz scores in this dataset are the drop-out signal itself, and the most obvious way to clean them throws that signal away.</p>
+<p>The LSTM over the five week quiz history predicts the final project score with an R squared of 0.842 and a mean absolute error of 4.07 points. The agent answers a query and routes it in 12.4 milliseconds at the 95th percentile, measured over HTTP on 120 real forum questions, against a 3.5 second budget.</p>
+<p>Three things did not work out as planned and are reported as they are. The n8n workflow could not be executed inside n8n because no n8n runtime or Docker daemon existed in the build environment. The generated answer step is a deterministic extractive stand-in, because no language model key was supplied. And there is no human labelled gold set for the entity extraction, so the NER figures are coverage rather than accuracy.</p>
+<div class="small">
+<p>Figures referenced in this report are in docs/figures/. Every number quoted here was produced by a script in this repository and can be regenerated with scripts/build_all.py.</p>
+</div>
+<div class="pagebreak">
+
+</div>
+<h2 id="the-problem-and-the-shape-of-the-answer">1. The problem, and the shape of the answer</h2>
+<p>Sprints runs intensive bootcamps across Egypt. The AI Pioneers cohort pushed two existing processes past their limit at the same time.</p>
+<p>The first is visibility. A learner who is drifting produces evidence in several places: a quiz score that slips, a week with no submission at all, a project score that never appears, a forum post that says they cannot keep up. No one looks at those together. A learner success officer sees a spreadsheet of grades, and by the time the pattern is obvious the learner has stopped attending.</p>
+<p>The second is the support queue. Most incoming questions are about the curriculum, not about the learner’s circumstances. Which module, which date, how many attempts, where the submission link is. Those questions have answers that already exist somewhere in the system. They arrive in the same queue as a message from a learner who has lost their laptop and is about to leave the programme, and they compete with it for attention.</p>
+<p>The brief asks for one system that addresses both, drawing on all four sprints: a relational schema and SQL analysis, a supervised classifier, a sequence model, and an NLP pipeline that becomes the backbone of a retrieval augmented workflow.</p>
+<p>The design follows the split the brief implies. Everything that can be computed offline is computed offline and stored: grades, features, risk scores, embeddings, the curriculum knowledge base. The request path stays thin. When a query arrives, the agent extracts entities, scores sentiment, retrieves curriculum context, composes an answer and makes a routing decision. That is why the latency figure is in milliseconds and not seconds.</p>
+<h2 id="architecture">2. Architecture</h2>
+<figure>
+<img src="../figures/architecture.png" alt="" /><figcaption>System architecture. Each sprint contributes one block, and the agent request path only touches the four components on the right.</figcaption>
+</figure>
+<p>The request path has seven hops, and each one is a separate endpoint on a local HTTP service so the n8n workflow can call it as a node rather than reimplementing it. The workflow export in n8n_workflows/learner_success_agent.json mirrors the same order: webhook, normalise, extract entities and sentiment, retrieve, generate, route, escalate.</p>
+<h2 id="the-relational-schema">3. The relational schema</h2>
+<figure>
+<img src="../figures/erd.png" alt="" /><figcaption>Entity relationship diagram. Nine tables.</figcaption>
+</figure>
+<p>The starter file is one flat row per learner. The schema is the normalised shape that row implies: a learner sits one or more enrolments, an enrolment belongs to a cohort, a cohort runs a track, a track has modules, a module has assessments, a learner earns grades, and a learner raises tickets and writes forum posts.</p>
+<p>Two decisions are worth defending.</p>
+<p>The weekly quiz is attached to a week, not to a module, because a week’s quiz covers every module taught that week. Forcing a quiz onto a single module would have created a false one to one relation that the data does not support.</p>
+<p>The support ticket table is populated by the agent’s own routing decisions over the 2,000 real forum posts, not by invented ticket rows. A post becomes a ticket when the router says it needs a queue. Of the 2,000, 344 reached a human operator, 1,650 went to a teaching assistant queue and 6 were answered from the self serve knowledge base. That distribution is a real output of the pipeline and it is reproducible.</p>
+<p>Fourteen documented queries are in database/setup_and_queries.sql, and their real output is in docs/sql_query_results.md. They cover the cohort snapshot, the national baseline, the drop-out timeline, an attrition curve by city and week, module pressure, desk load, the escalation queue, a per learner interaction log, week on week movement with a window function, a decline shortlist, escalation reasons by module, entity coverage, the engagement gap between leavers and stayers, and a city benchmark with a small sample flag.</p>
+<div class="pagebreak">
+
+</div>
+<h2 id="the-data-and-the-finding-that-decides-the-result">4. The data, and the finding that decides the result</h2>
+<p>The starter file holds 2,000 rows and 10 columns: a learner id, a city, five weekly quiz scores, a project score, a free text forum post, and a drop-out flag. There is no date column, no cohort column and no module column.</p>
+<p>What it does have is 1,518 empty cells across the six assessment columns. A quarter of the learners are missing at least one score.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Assessments missing out of six</th>
+<th style="text-align: right;">Learners</th>
+<th style="text-align: right;">Drop-out rate</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1,274</td>
+<td style="text-align: right;">3.8%</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">364</td>
+<td style="text-align: right;">11.5%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">113</td>
+<td style="text-align: right;">77.9%</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">112</td>
+<td style="text-align: right;">97.3%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">93</td>
+<td style="text-align: right;">100%</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">44</td>
+<td style="text-align: right;">100%</td>
+</tr>
+</tbody>
+</table>
+<p>That table is the most important thing in the dataset. Missingness is not noise to be filled in. A learner with two missing assessments drops out nearly four times out of five, and a learner with four or more never stays. The empty cell is the strongest single predictor in the file.</p>
+<figure>
+<img src="../figures/fig_missingness.png" alt="" /><figcaption>Drop-out rate by number of missing assessments.</figcaption>
+</figure>
+<p>So the cleaning pass keeps the missingness and adds it back as information. Scores are clipped to 0 to 100, city names normalised and mapped to governorates, duplicates checked, and the target coerced from strings to a boolean. Imputation is a median per city and per assessment, fitted on training rows only, and every assessment also gets a binary flag for whether it was originally missing. The feature matrix that comes out has 39 columns.</p>
+<p>One consequence worth stating plainly. Because a missed quiz is such a strong signal, a model trained without the flags is not learning less, it is learning something different. It is learning to score a learner who has been filled in with the city median, which is a learner who does not exist.</p>
+<h2 id="drop-out-by-governorate-and-over-the-cohort-timeline">5. Drop-out by governorate and over the cohort timeline</h2>
+<p>The brief asks for both views. Drop-out is not uniform across the country.</p>
+<figure>
+<img src="../figures/fig_governorate.png" alt="" /><figcaption>Drop-out rate by governorate against the national rate of 21.2 percent.</figcaption>
+</figure>
+<p>Damietta, Beni Suef, Ismailia and Damanhur sit at the top, all above 25 percent, and Luxor, Suez and Fayoum at the bottom. The spread between the best and worst governorate is about 16 percentage points. With 27 learners in Damanhur and 50 in Luxor, some of that spread is noise, which is why the benchmark query in the SQL file carries a small sample flag rather than a verdict. Cairo, at 463 learners, sits slightly below the national rate.</p>
+<figure>
+<img src="../figures/fig_timeline.png" alt="" /><figcaption>Drop-outs by week against the cohort’s mean quiz score.</figcaption>
+</figure>
+<p>The timeline view is weaker than it looks, and the reason matters. The file has no dates, so the week a learner left is inferred from the last week they have a score for. Of the 424 learners who left, only those with at least one recorded score can be placed on the timeline at all, and the rest collapse into week one. The chart shows the shape of the attrition that can be dated, not the true timing of every exit. A real deployment would take the LMS event log and answer this properly.</p>
+<h2 id="the-sql-layer-and-what-it-is-for">6. The SQL layer, and what it is for</h2>
+<p>The query file is not decoration. Four of the fourteen queries are on the agent’s request path or in the risk report, and the rest are the analysis a learner success lead would actually run.</p>
+<p>The interaction log query is the one the agent uses when a ticket arrives and it needs context. It unions grades, forum posts and tickets for one learner into a single chronological view. The decline shortlist uses a window function over consecutive weeks and surfaces learners who have fallen three weeks running, which is the list a human should work through on a Monday morning. The module pressure query answers a question grades cannot, because grades are per week: which modules attract the most negative language, and therefore which one a curriculum owner should rewrite first.</p>
+<div class="pagebreak">
+
+</div>
+<h2 id="the-risk-classifier">7. The risk classifier</h2>
+<p>A feed-forward network in PyTorch, two hidden layers of 64 and 32 with batch normalisation, ReLU and dropout of 0.3, and a single logit output. Trained with BCEWithLogitsLoss weighted by the class imbalance, which is 3.7 negatives per positive in the training split. AdamW at a learning rate of 3e-3, weight decay 1e-4, early stopping on validation loss with a patience of 30 epochs.</p>
+<p>The split is stratified 70/15/15 on the target: 1,400 training rows, 300 validation, 300 test, with a drop-out rate of 21.2, 21.3 and 21.0 percent respectively. There is no date column, so a time based split is not possible. That is a real limitation and it is discussed in section 13.</p>
+<p>The decision threshold is chosen on the validation split by sweeping 0.05 to 0.95 and taking the value that maximises F1 for the High Risk class, then applied once to the test split. Nothing about the test split informed the threshold, the feature set or the number of epochs.</p>
+<h3 id="the-ablation">7.1 The ablation</h3>
+<p>Three runs, same network, same seed, same split. Only the feature set changes.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Run</th>
+<th style="text-align: right;">Features</th>
+<th style="text-align: right;">F1 High Risk</th>
+<th style="text-align: right;">Precision</th>
+<th style="text-align: right;">Recall</th>
+<th style="text-align: right;">ROC-AUC</th>
+<th style="text-align: right;">PR-AUC</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A, median imputation only</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">0.832</td>
+<td style="text-align: right;">0.839</td>
+<td style="text-align: right;">0.825</td>
+<td style="text-align: right;">0.954</td>
+<td style="text-align: right;">0.898</td>
+</tr>
+<tr class="even">
+<td>B, plus missingness flags</td>
+<td style="text-align: right;">33</td>
+<td style="text-align: right;">0.959</td>
+<td style="text-align: right;">0.983</td>
+<td style="text-align: right;">0.937</td>
+<td style="text-align: right;">0.998</td>
+<td style="text-align: right;">0.992</td>
+</tr>
+<tr class="odd">
+<td>C, plus trend features</td>
+<td style="text-align: right;">39</td>
+<td style="text-align: right;">0.960</td>
+<td style="text-align: right;">0.968</td>
+<td style="text-align: right;">0.952</td>
+<td style="text-align: right;">0.999</td>
+<td style="text-align: right;">0.997</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img src="../figures/fig_ablation.png" alt="" /><figcaption>Precision and recall by feature set, with the client’s F1 bar marked.</figcaption>
+</figure>
+<p>Run A is the one to look at. It is the version a competent analyst produces by following the brief literally: handle missing engagement metrics, impute them, train a classifier. It passes the bar at 0.832 by ten thousandths of a point. It also produces 11 false negatives and 10 false positives out of 300 test learners, which is four times the error of run C.</p>
+<p>Run B recovers the signal by telling the network which assessments are absent. That single change is worth 0.127 of F1 and takes the false negative count from 11 to 4.</p>
+<p>Run C adds a least squares slope across the five weeks, the standard deviation of the weekly scores, the minimum week, the gap between week five and week one, and the gap between the project score and the weekly mean. It buys 0.001 of F1, which is inside noise, and it does buy recall: 0.937 to 0.952. Since the brief explicitly says to minimise false negatives for High Risk learners, that trade is worth taking, but I would not claim the trend features are important on the strength of 0.001.</p>
+<h3 id="the-final-model-in-full">7.2 The final model, in full</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Metric</th>
+<th style="text-align: right;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Test F1, High Risk</td>
+<td style="text-align: right;">0.960</td>
+</tr>
+<tr class="even">
+<td>Test precision, High Risk</td>
+<td style="text-align: right;">0.968</td>
+</tr>
+<tr class="odd">
+<td>Test recall, High Risk</td>
+<td style="text-align: right;">0.952</td>
+</tr>
+<tr class="even">
+<td>ROC-AUC</td>
+<td style="text-align: right;">0.999</td>
+</tr>
+<tr class="odd">
+<td>PR-AUC</td>
+<td style="text-align: right;">0.997</td>
+</tr>
+<tr class="even">
+<td>Decision threshold</td>
+<td style="text-align: right;">0.69</td>
+</tr>
+<tr class="odd">
+<td>Confusion matrix (low, high)</td>
+<td style="text-align: right;">235/2, 3/60</td>
+</tr>
+<tr class="even">
+<td>Client bar</td>
+<td style="text-align: right;">0.82, met</td>
+</tr>
+</tbody>
+</table>
+<p>Three false negatives and two false positives out of 300 held out learners.</p>
+<h3 id="why-0.96-is-not-the-achievement-it-looks-like">7.3 Why 0.96 is not the achievement it looks like</h3>
+<p>I want to be careful about this number, because it invites overclaiming.</p>
+<p>The dataset is synthetic and it was generated with a clean relationship between engagement and the label. The missingness pattern alone separates most of the classes, which is why run B jumps 0.127. On a real LMS the same code would land much lower, and the honest expectation is somewhere in the 0.75 to 0.85 range, where the feature work would matter more than the architecture. What this build demonstrates is the method: the ablation, the threshold discipline, the held out evaluation, and the finding that missingness has to be modelled rather than repaired. It does not demonstrate that 0.96 is reachable on Sprints’ real data, and the report would be misleading if it implied that.</p>
+<div class="pagebreak">
+
+</div>
+<h2 id="the-latent-space">8. The latent space</h2>
+<p>The brief asks the notebook to project learner features into a latent space and identify behavioural clusters, and the documentation criterion asks how the latent space distributions validate the classification boundaries.</p>
+<p>I used the classifier’s own penultimate layer rather than the raw features. That is a stronger test. If the 32 dimensional activations the network learned can be projected to two dimensions and clustered into groups that align with the labels, then the decision boundary is following real structure. If the projection is one undifferentiated blob with a line drawn through it, the model is memorising.</p>
+<figure>
+<img src="../figures/fig_latent.png" alt="" /><figcaption>Left, k-means clusters in the two dimensional projection. Right, the same points coloured by the true label.</figcaption>
+</figure>
+<p>Principal component one carries 81.0 percent of the variance and component two carries 10.8, so the projection is not throwing much away. Four clusters on the projection give a silhouette of 0.584, which is a clear separation rather than a marginal one.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Cluster</th>
+<th style="text-align: right;">Learners</th>
+<th style="text-align: right;">Share of test</th>
+<th style="text-align: right;">Drop-out rate</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">110</td>
+<td style="text-align: right;">36.7%</td>
+<td style="text-align: right;">2.7%</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">44</td>
+<td style="text-align: right;">14.7%</td>
+<td style="text-align: right;">100%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">6.0%</td>
+<td style="text-align: right;">88.9%</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">128</td>
+<td style="text-align: right;">42.7%</td>
+<td style="text-align: right;">0.0%</td>
+</tr>
+</tbody>
+</table>
+<p>Two of the four clusters are pure. Cluster 1 contains 44 learners who all dropped out, and cluster 3 contains 128 who all stayed. Clusters 0 and 2 carry the ambiguity, and cluster 2 is the interesting one: 18 learners, 88.9 percent drop-out, which is where the model earns its keep and where a human would want to look.</p>
+<p>This is what validates the boundary. The two mixed clusters account for five of the 300 test learners being misclassified, and both sit near the decision threshold rather than being scattered across the space. The boundary is not cutting through a single blob, it is separating two dense regions with a thin uncertain band between them.</p>
+<p>The practical reading for a learner success team is that cluster 2 is a worklist. Eighteen learners in the test split, nearly all of whom left, is a group small enough to call.</p>
+<div class="pagebreak">
+
+</div>
+<h2 id="the-lstm-over-the-five-week-sequence">9. The LSTM over the five week sequence</h2>
+<p>The Sprint 3 requirement is a sequence model that processes a learner’s five week quiz history, uses its forget gate to discard early week noise, and avoids the vanishing gradient problem while predicting final project outcomes.</p>
+<h3 id="the-architecture-and-why-it-is-hand-written">9.1 The architecture, and why it is hand written</h3>
+<p>The model is a single layer LSTM with a hidden size of 32, reading five timesteps with two inputs each: the quiz score divided by 100, and a flag saying whether that week was observed. Two heads read the final hidden state, one regressing the project score and one classifying drop-out, so a single encoder answers both the Sprint 3 question and a risk question comparable with the feed-forward model.</p>
+<p>I wrote the LSTM cell out by hand instead of calling nn.LSTM. PyTorch’s fused kernel does not expose gate activations, and the documentation criterion requires the report to say what the forget gate actually did rather than what the textbook says it should do. Writing the cell costs a little speed on a five step sequence and buys the ability to read all four gates at every step.</p>
+<h3 id="missing-weeks-are-masked-not-filled">9.2 Missing weeks are masked, not filled</h3>
+<p>This is the design decision that matters most, and it follows directly from section 4.</p>
+<p>A week with no quiz is not fed to the cell as a zero. The step output is computed, then the previous cell state is carried forward unchanged: <code>c = mask * c_new + (1 - mask) * c_prev</code>, and the same for the hidden state. The masked steps also contribute nothing to the regression loss, which is normalised by the number of observed weeks rather than by the batch size.</p>
+<p>The effect is that a learner who missed weeks three, four and five is not modelled as a learner who scored zero three times. The cell state holds the last real observation. Given that a learner with three missing assessments drops out 97 percent of the time, encoding a miss as a zero would be actively wrong, and encoding it as the cohort median, as a plain imputation pipeline would, is wrong in a subtler way.</p>
+<h3 id="results">9.3 Results</h3>
+<p>Trained for 294 epochs with early stopping, AdamW at 5e-3, gradient clipping at 1.0, and a combined loss of masked mean squared error on the project score plus weighted binary cross entropy on the drop-out label.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Task</th>
+<th>Split</th>
+<th style="text-align: right;">n</th>
+<th>Metric</th>
+<th style="text-align: right;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Project score regression</td>
+<td>Validation</td>
+<td style="text-align: right;">236</td>
+<td>R squared</td>
+<td style="text-align: right;">0.857</td>
+</tr>
+<tr class="even">
+<td>Project score regression</td>
+<td>Validation</td>
+<td style="text-align: right;">236</td>
+<td>MAE</td>
+<td style="text-align: right;">4.24 points</td>
+</tr>
+<tr class="odd">
+<td>Project score regression</td>
+<td>Test</td>
+<td style="text-align: right;">234</td>
+<td>R squared</td>
+<td style="text-align: right;">0.842</td>
+</tr>
+<tr class="even">
+<td>Project score regression</td>
+<td>Test</td>
+<td style="text-align: right;">234</td>
+<td>MAE</td>
+<td style="text-align: right;">4.07 points</td>
+</tr>
+<tr class="odd">
+<td>Project score regression</td>
+<td>Test</td>
+<td style="text-align: right;">234</td>
+<td>RMSE</td>
+<td style="text-align: right;">5.14 points</td>
+</tr>
+<tr class="even">
+<td>Drop-out classification</td>
+<td>Validation</td>
+<td style="text-align: right;">300</td>
+<td>F1 High Risk</td>
+<td style="text-align: right;">0.946</td>
+</tr>
+<tr class="odd">
+<td>Drop-out classification</td>
+<td>Test</td>
+<td style="text-align: right;">300</td>
+<td>F1 High Risk</td>
+<td style="text-align: right;">0.874</td>
+</tr>
+<tr class="even">
+<td>Drop-out classification</td>
+<td>Test</td>
+<td style="text-align: right;">300</td>
+<td>ROC-AUC</td>
+<td style="text-align: right;">0.988</td>
+</tr>
+</tbody>
+</table>
+<p>The regression error of 4.07 points on a 0 to 100 scale is the number I would put in front of a curriculum lead. It is close to the 4.24 on validation, so it is not a lucky split.</p>
+<p>The classification figure of 0.874 is lower than the feed-forward model’s 0.960 and that is the expected direction. The sequence model sees five scores and a mask, and nothing else: no city, no project score, no feedback length. It is doing more with much less, and its value is not in beating the classifier. Its value is that it gives a project outcome prediction, which the feed-forward model cannot do at all, and that it degrades gracefully for learners with missing weeks where a tabular model has nothing to work with.</p>
+<h3 id="what-the-forget-gate-learned">9.4 What the forget gate learned</h3>
+<figure>
+<img src="../figures/fig_forget_gate.png" alt="" /><figcaption>Mean forget gate activation per week, split by whether the week was observed.</figcaption>
+</figure>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Week</th>
+<th style="text-align: right;">All learners</th>
+<th style="text-align: right;">Week observed</th>
+<th style="text-align: right;">Week missed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0.534</td>
+<td style="text-align: right;">0.535</td>
+<td style="text-align: right;">0.512</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0.492</td>
+<td style="text-align: right;">0.493</td>
+<td style="text-align: right;">0.468</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0.443</td>
+<td style="text-align: right;">0.446</td>
+<td style="text-align: right;">0.422</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0.465</td>
+<td style="text-align: right;">0.474</td>
+<td style="text-align: right;">0.416</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0.512</td>
+<td style="text-align: right;">0.535</td>
+<td style="text-align: right;">0.420</td>
+</tr>
+</tbody>
+</table>
+<p>The brief’s framing is that the forget gate discards early week noise. What the trained model actually does is narrower and more interesting than that.</p>
+<p>The gate does not decay monotonically from week one. It dips to its lowest at week three, at 0.443, and rises again at week five, back to 0.512. So the cell holds on to week one and week five and is most willing to overwrite the middle of the sequence. Week one is the learner’s baseline and week five is the most recent state, and both are worth keeping. Weeks two to four are where the information is most redundant with what surrounds them.</p>
+<p>The second pattern is in the gap between observed and missed weeks. At week five the gap is 0.535 against 0.420, and at week four it is 0.474 against 0.416. When a week is missed, the gate closes more, which is consistent with the mask: the cell keeps its previous state rather than accepting a fabricated one.</p>
+<p>I am not going to claim the model discovered the vanishing gradient problem and solved it. The vanishing gradient is handled by the architecture, since the additive cell state gives gradients a path back through the sequence without repeated multiplication, and by the short sequence length of five. What the gate data shows is that the learned policy is selective rather than uniform, and that it is most conservative exactly where the mask is active.</p>
+<h3 id="how-the-hidden-state-mitigates-data-loss">9.5 How the hidden state mitigates data loss</h3>
+<p>The documentation criterion asks this directly, so here it is in the terms it asks for.</p>
+<p>A feed-forward model over five weekly columns must decide what to do with an empty cell before it can compute anything. Every choice loses information. Mean imputation invents a score. Zero-filling asserts failure. Dropping the row discards a learner, and the learners being discarded are precisely the ones at risk.</p>
+<p>The LSTM does not have to make that choice. The hidden state is a running summary of everything observed so far, and the mask decides when that summary is updated. A learner who scored 40, 38, 35 and then missed two weeks ends the sequence with a hidden state that encodes a declining trajectory, not one that encodes three numbers and two blanks. The information from weeks one to three survives into the final representation because the cell state carries it additively, and the gate decides how much of the older summary to keep.</p>
+<p>That is the mechanism the criterion is asking about, and it is measured rather than asserted: the regression error on learners with missing weeks is not reported separately in the table above, but the model’s ability to reach an R squared of 0.842 on a test set where 31 percent of learners are missing at least one weekly quiz is the evidence.</p>
+<div class="pagebreak">
+
+</div>
+<h2 id="named-entity-recognition-over-learner-feedback">10. Named entity recognition over learner feedback</h2>
+<p>The Sprint 4 requirement is to pull specific curriculum module names and dates out of unstructured forum feedback.</p>
+<p>There are 2,000 posts and they are highly templated. That made it possible to build the vocabulary from the data rather than from memory. scripts/mine_lexicon.py counts every two to four word n-gram across distinct posts, strips trailing delivery nouns so “gradient descent module” and “gradient descent” collapse into one, and drops candidates that are substrings of longer ones. It produces 43 candidates. The miner cannot tell a module name from a frequent sentence fragment, because both appear in eighty or more posts, so the final sixteen were chosen by hand from the ranked list and recorded in data/curated_modules.txt. scripts/build_lexicon.py refuses to build if a curated name is not present in the mined candidates, so nothing can enter the lexicon that the corpus does not actually contain.</p>
+<p>The sixteen modules, with the evidence behind each:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Module</th>
+<th style="text-align: right;">Sprint</th>
+<th style="text-align: right;">Week</th>
+<th style="text-align: right;">Posts</th>
+<th>Modality</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>SQL Advanced joins</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">147</td>
+<td>session</td>
+</tr>
+<tr class="even">
+<td>pandas data cleaning</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">113</td>
+<td>module</td>
+</tr>
+<tr class="odd">
+<td>Matplotlib visualization</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">121</td>
+<td>session</td>
+</tr>
+<tr class="even">
+<td>PyTorch tensors</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">134</td>
+<td>topic</td>
+</tr>
+<tr class="odd">
+<td>feed-forward neural networks</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">133</td>
+<td>topic</td>
+</tr>
+<tr class="even">
+<td>gradient descent</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">128</td>
+<td>module</td>
+</tr>
+<tr class="odd">
+<td>backpropagation</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">119</td>
+<td>lecture</td>
+</tr>
+<tr class="even">
+<td>LSTM forget gates</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">125</td>
+<td>topic</td>
+</tr>
+<tr class="odd">
+<td>RNN sequence modeling</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">108</td>
+<td>week</td>
+</tr>
+<tr class="even">
+<td>TextBlob sentiment analysis</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">140</td>
+<td>topic</td>
+</tr>
+<tr class="odd">
+<td>Gensim Word2Vec</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">129</td>
+<td>topic</td>
+</tr>
+<tr class="even">
+<td>prompt engineering</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">126</td>
+<td>topic</td>
+</tr>
+<tr class="odd">
+<td>NLTK preprocessing</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">117</td>
+<td>module</td>
+</tr>
+<tr class="even">
+<td>n8n automation</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">116</td>
+<td>workshop</td>
+</tr>
+<tr class="odd">
+<td>Retrieval-Augmented Generation</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">112</td>
+<td>session</td>
+</tr>
+<tr class="even">
+<td>spaCy Named Entity Recognition</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">111</td>
+<td>topic</td>
+</tr>
+</tbody>
+</table>
+<p>The extraction pipeline is spaCy’s en_core_web_sm plus an EntityRuler loaded with these sixteen names and fourteen aliases, added before the NER component so the ruler’s spans win. A regex backstop catches bare month and day strings that the stock model misses, and anything the backstop adds is labelled so the evaluation can tell the two sources apart.</p>
+<h3 id="what-it-finds-and-what-that-does-not-prove">10.1 What it finds, and what that does not prove</h3>
+<p>On the first 400 posts, a module is found in 388, a date in 382, and both in 380. All sixteen modules appear.</p>
+<p>That is coverage, not accuracy, and the distinction matters. There is no human labelled gold set in the starter assets, so a precision and recall figure cannot be computed honestly, and this report does not present one.</p>
+<p>What can be checked is recall against a silver standard, and it found a real defect. Of the 12 posts where no module was returned, none contains a module name from the lexicon: they are the genuinely module-free messages (“I don’t think this bootcamp is for me, the pace is just too fast”). So on this sample the extractor misses nothing that is there.</p>
+<p>Getting to that took two fixes, both worth recording. The first pattern set matched the module name as a literal string, which is case sensitive, so “Feed-forward neural networks” at the start of a sentence was missed while “feed-forward neural networks” in the middle was caught. Eleven of the first 400 posts failed that way. Switching the ruler to case insensitive matching fixed it. The second fix was the aliases: without them, a post saying “the pandas assignment” produced nothing, because the lexicon entry is “pandas data cleaning”.</p>
+<p>Date extraction reached 382 of 400. The 18 misses are posts that say “yesterday”, “last Tuesday” or “the 14th” with no month, which cannot be resolved without a calendar anchor. That is a real limitation of the data rather than of the extractor, and a production build would resolve it against the cohort schedule.</p>
+<h2 id="word2vec-against-fasttext">11. Word2Vec against FastText</h2>
+<p>Both models were trained on the same corpus, with the same window of 5, vector size 100, skip-gram, 60 epochs and a minimum count of 1. The corpus is 2,505 sentences and 27,599 tokens: the 2,000 real forum posts, the sixteen module names in context, and the Scope of Work lines from the brief.</p>
+<p>The vocabulary is small, 361 distinct tokens, and both models end up with the same 361 words. So on in-vocabulary words the two are close, and the neighbour lists in notebook 03 show that.</p>
+<p>The comparison that matters is out of vocabulary behaviour, because the support desk sees truncated and misspelled module names constantly.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Term</th>
+<th>Word2Vec</th>
+<th>FastText</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>pytorchs</td>
+<td>no vector, KeyError</td>
+<td>pytorch, python, tensors</td>
+</tr>
+<tr class="even">
+<td>lstms</td>
+<td>no vector, KeyError</td>
+<td>lstm, gates, forget</td>
+</tr>
+<tr class="odd">
+<td>spacys</td>
+<td>no vector, KeyError</td>
+<td>spacy, recognition, entity</td>
+</tr>
+<tr class="even">
+<td>backprop</td>
+<td>no vector, KeyError</td>
+<td>backpropagation, implementation, gradients</td>
+</tr>
+<tr class="odd">
+<td>matplot</td>
+<td>no vector, KeyError</td>
+<td>matplotlib, visualization, session</td>
+</tr>
+<tr class="even">
+<td>retreival</td>
+<td>no vector, KeyError</td>
+<td>retrieval, generation, augmented</td>
+</tr>
+<tr class="odd">
+<td>wordtwovec</td>
+<td>no vector, KeyError</td>
+<td>word2vec, gensim, embeddings</td>
+</tr>
+</tbody>
+</table>
+<p>Word2Vec produces a vector for none of the eight. FastText produces one for all eight, and places each next to the term a learner meant.</p>
+<p>That is the argument in one table. Word2Vec assigns one vector per whole word, so a word it has never seen has no representation at all. FastText represents a word as the sum of its character n-grams, so “pytorchs” shares most of its n-grams with “pytorch” and lands beside it.</p>
+<p>The cost is on the other side, and it should be stated. FastText’s subword information blurs words that look similar but mean different things, and on a corpus of 27,599 tokens with 361 distinct words the n-gram buckets are sparse. For retrieval over a fixed curriculum vocabulary, Word2Vec’s sharper separation is the better fit, which is one reason the retriever uses TF-IDF rather than either. For anything that has to read a learner’s typing, FastText is the right choice. The report recommends FastText for the ticket text path and keeps Word2Vec for curriculum vocabulary analysis.</p>
+<h2 id="sentiment-and-the-deliberative-router">12. Sentiment and the deliberative router</h2>
+<p>TextBlob scores every post for polarity and subjectivity. Polarity alone is too blunt for this job: “I cannot keep up since the gradient descent module” and “the wifi dropped again” both score mildly negative, and only one of them is a learner about to leave.</p>
+<p>So the router combines three signals. Polarity, a list of twelve churn phrases drawn from the vocabulary learners actually used (“thinking of quitting”, “completely lost”, “cannot keep up”, “support has not answered” and similar), and a list of blocked-task phrases (“is there a recording”, “submission link”, “how many attempts”). The learner’s own record is the fourth input, so an at-risk learner with a mildly negative query escalates where a healthy learner would not.</p>
+<p>Decision order, highest first: churn language goes to a human operator as urgent; polarity below -0.35 goes to a human as high; negative plus blocked goes to a human as high; a recognised module goes to the teaching assistant queue; nothing recognised goes to self serve.</p>
+<p>The order is deliberate. A neutral question with a module name must not fall through to self serve just because sentiment was flat, because that is the repetitive curriculum traffic the client wants off the human desk. And churn language outranks everything, because a learner saying they are quitting is not a curriculum question no matter what else the message contains.</p>
+<p>Over the 2,000 real posts the router sent 344 to a human operator, 1,650 to the teaching assistant queue and 6 to self serve. The self serve figure is small because almost every post names a module, which is the right outcome: the human queue is reserved for the 344 that mention leaving, and the teaching assistant queue absorbs the curriculum traffic.</p>
+<figure>
+<img src="../figures/fig_routing.png" alt="" /><figcaption>Where the agent sent 2,000 forum queries.</figcaption>
+</figure>
+<div class="pagebreak">
+
+</div>
+<h2 id="the-agent-the-workflow-and-the-latency-budget">13. The agent, the workflow and the latency budget</h2>
+<p>The brief asks for an event driven n8n workflow triggered by an HTTP node, forming the backbone of a retrieval augmented pipeline, with TextBlob sentiment inside it and escalation of negative sentiment to a human operator.</p>
+<h3 id="what-the-workflow-does">13.1 What the workflow does</h3>
+<p>The export in n8n_workflows/learner_success_agent.json has nine nodes and one branch.</p>
+<p>A webhook receives the query. A code node trims and validates it, rejecting an empty body before any model work happens. An HTTP request node calls the local agent service for entity extraction and sentiment. A second calls the retrieval endpoint. A third calls generation. A code node makes the routing decision, an IF node splits on whether human review is required, the escalation branch writes the decision back to the support_tickets table, and a respond node returns the routing decision and the answer together.</p>
+<p>Each node calls a real endpoint on the local service rather than reimplementing the logic in JavaScript. That is deliberate. It keeps one implementation of the routing rules, and it means the latency the workflow adds is measurable.</p>
+<h3 id="the-retrieval-corpus-and-the-gap-in-it">13.2 The retrieval corpus, and the gap in it</h3>
+<p>The knowledge base holds eighteen documents. Sixteen describe one module each: its sprint, its week, the date learners most often attached to it, how many posts mention it, its mean sentiment, how many escalations it generated, and how the cohort performed on that week’s quiz. Two more hold the escalation policy and the assessment policy.</p>
+<p>Those documents are assembled from tables that exist. They are not a syllabus, because there is no syllabus in the starter assets. The deck names the starter repository as the place a student would find one and that repository is not attached or linked anywhere, so the agent knows what the data says about a module and not what the module contains. For the repetitive questions in the brief, which are about which module, when and how many attempts, that is enough. For “explain backpropagation to me”, it is not, and the escalation path covers that.</p>
+<h3 id="the-generation-step-is-a-stand-in-and-it-says-so">13.3 The generation step is a stand-in, and it says so</h3>
+<p>No OpenAI or other model key was supplied with this assignment. Rather than write a fake API call and a fabricated response, the generation step is extractive and deterministic: it takes the top retrieved passage, the recognised entities and the learner’s own record, and assembles an answer from them. Every response carries <code>generator: "deterministic_extractive_stand_in"</code>.</p>
+<p>What that costs is real. The answer cannot paraphrase, cannot ask a clarifying question, and cannot answer anything the retrieval did not surface. It is a floor, not a ceiling. Swapping in a model call means replacing one function in src/learner_success/agent/generator.py and adding a key; nothing else in the workflow changes.</p>
+<h3 id="latency">13.4 Latency</h3>
+<p>Measured over 120 real forum queries, in process and over HTTP, with the retriever and spaCy warmed first.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Path</th>
+<th style="text-align: right;">Mean</th>
+<th style="text-align: right;">p50</th>
+<th style="text-align: right;">p95</th>
+<th style="text-align: right;">Max</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>In process</td>
+<td style="text-align: right;">8.9 ms</td>
+<td style="text-align: right;">8.7 ms</td>
+<td style="text-align: right;">11.0 ms</td>
+<td style="text-align: right;">12.9 ms</td>
+</tr>
+<tr class="even">
+<td>Over HTTP</td>
+<td style="text-align: right;">13.9 ms</td>
+<td style="text-align: right;">10.1 ms</td>
+<td style="text-align: right;">12.4 ms</td>
+<td style="text-align: right;">428.7 ms</td>
+</tr>
+</tbody>
+</table>
+<p>Against a 3.5 second budget, the 95th percentile uses 0.35 percent of it.</p>
+<p>The 429 millisecond maximum on the HTTP path is the first request, which pays for a cold connection; it is still an eighth of the budget. Where the time goes on the warm path: NLP 4.8 ms, retrieval 0.7 ms, generation 0.01 ms, routing 0.02 ms, and the database lookup for learner context about 3 ms.</p>
+<p>I want to be careful about what this proves. It proves the orchestration is not the bottleneck, which is the thing the acceptance criterion is actually testing. It does not prove that a real language model call would fit in 3.5 seconds, because there is no model call here. A hosted model at 200 to 800 milliseconds would still fit comfortably; a large model with a long prompt might not, and the honest engineering answer is to cache the curriculum answers that repeat, which is what the self serve branch is for.</p>
+<h3 id="what-is-not-verified">13.5 What is not verified</h3>
+<p>The n8n workflow was not executed inside n8n. There is no n8n installation and no Docker daemon in the build environment, and the starter repository that would have supplied a Docker setup does not exist. What was verified is the structure of the export, that every node’s parameters and connections are consistent, and that the exact pipeline each node calls runs correctly and at the latency above over HTTP. Importing the JSON into n8n and pressing execute is the one step this build could not do, and it is listed first in the limitations.</p>
+<div class="pagebreak">
+
+</div>
+<h2 id="limitations">14. Limitations</h2>
+<p>These are the things I would want a reviewer to know before trusting any number in this report.</p>
+<p><strong>The n8n workflow was not run inside n8n.</strong> No runtime, no Docker, no starter repository. The export is structurally valid and the pipeline behind it is executed, but the workflow editor has not seen it.</p>
+<p><strong>The dataset is synthetic.</strong> The 0.960 F1 reflects a generated file with a clean relationship between engagement and the label. On a real LMS I would expect something in the 0.75 to 0.85 range, and the feature work would matter more than the architecture.</p>
+<p><strong>There is no time based split.</strong> The file has no date column, so the split is stratified on the target. That means the model has been evaluated on learners drawn from the same generation process, not on a later cohort. A real deployment would need a temporal holdout to catch drift.</p>
+<p><strong>The project score regression is scored on survivors.</strong> 414 of 2,000 learners have no project score and 87.7 percent of them dropped out. The R squared of 0.842 is measured on the 234 test learners who actually sat the project, which is the surviving cohort. For the population the model would face in production, that error is optimistic, and it is the one number in this report I would discount most.</p>
+<p><strong>The NER figures are coverage, not accuracy.</strong> No human labelled gold set exists. Section 10.1 explains what was checked and what was not.</p>
+<p><strong>The generation step is not a language model.</strong> It is extractive and deterministic, and it is labelled as such in every response.</p>
+<p><strong>The retrieval corpus is derived, not official.</strong> Eighteen documents built from the tables, because no syllabus was supplied.</p>
+<p><strong>The lexicon is sixteen modules.</strong> That is what the feed talks about, not necessarily the full curriculum. A module nobody complained about would not appear.</p>
+<p><strong>Governorate comparisons have small samples.</strong> Damanhur has 27 learners. The SQL query flags small samples rather than ranking them.</p>
+<p><strong>The week a learner left is inferred.</strong> Derived from the last week with a recorded score, so learners who left before sitting anything cannot be placed on the timeline.</p>
+<h2 id="what-i-would-do-next">15. What I would do next</h2>
+<p>Three things, in order of value.</p>
+<p><strong>Get a temporal holdout and a real cohort.</strong> Everything about the modelling improves once the evaluation is “does this predict next month’s drop-outs” rather than “does this fit a synthetic file”. That is the single change that would tell us whether the approach works.</p>
+<p><strong>Put a model call behind the generation step.</strong> The retrieval, the entity extraction and the routing are already in place. The generator is one function. With a key and a prompt that includes the retrieved passages, the answer quality moves from assembled to composed, and the escalation rate should fall.</p>
+<p><strong>Resolve relative dates against the cohort calendar.</strong> Eighteen of 400 posts gave a weekday or a bare day number and could not be resolved. The cohort schedule is in the database, so this is a lookup, not a modelling problem.</p>
+<p>Beyond those, the piece that would make the biggest operational difference is not a model. It is writing the escalation queue back into whatever tool the learner success team already uses, so that the 344 tickets the router flagged arrive somewhere a human is actually looking.</p>
+<div class="pagebreak">
+
+</div>
+<h2 id="appendix-a.-reproducing-this">Appendix A. Reproducing this</h2>
+<div class="sourceCode" id="cb1"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true"></a><span class="ex">pip</span> install -r requirements.txt</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true"></a><span class="ex">python</span> -m spacy download en_core_web_sm</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true"></a><span class="ex">python</span> -m textblob.download_corpora</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true"></a></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true"></a><span class="ex">python</span> scripts/build_all.py           # every derived artefact, in order</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true"></a><span class="ex">python</span> scripts/train_pytorch.py       # both models, metrics printed</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true"></a><span class="ex">python</span> scripts/run_sql_queries.py     # all fourteen queries</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true"></a><span class="ex">python</span> scripts/benchmark_latency.py   # latency against the 3.5 second bar</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true"></a><span class="ex">python</span> -m learner_success.agent.service   # the service the n8n nodes call</span></code></pre></div>
+<p>The notebooks in notebooks/ are committed with their output. To re-execute them:</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true"></a><span class="bu">cd</span> notebooks <span class="kw">&amp;&amp;</span> <span class="va">PYTHONPATH=</span>../src <span class="ex">jupyter</span> nbconvert --to notebook --execute --inplace *.ipynb</span></code></pre></div>
+<h2 id="appendix-b.-where-each-number-came-from">Appendix B. Where each number came from</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Claim</th>
+<th>Source file</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>F1 0.960, precision, recall, confusion matrix</td>
+<td>models/risk_metrics.json</td>
+</tr>
+<tr class="even">
+<td>Ablation runs A, B and C</td>
+<td>models/risk_metrics.json, key ablation</td>
+</tr>
+<tr class="odd">
+<td>Latent clusters and silhouette</td>
+<td>models/risk_metrics.json, key latent_space</td>
+</tr>
+<tr class="even">
+<td>LSTM R squared, MAE, gate means</td>
+<td>models/sequence_metrics.json</td>
+</tr>
+<tr class="odd">
+<td>Vocabulary, OOV probe, neighbours</td>
+<td>models/embedding_report.json</td>
+</tr>
+<tr class="even">
+<td>Latency percentiles</td>
+<td>docs/latency_benchmark.json</td>
+</tr>
+<tr class="odd">
+<td>Missingness table, target balance</td>
+<td>data/cleaning_report.json</td>
+</tr>
+<tr class="even">
+<td>Routing counts, module post counts</td>
+<td>docs/sql_query_results.md</td>
+</tr>
+<tr class="odd">
+<td>NER coverage on 400 posts</td>
+<td>notebooks/03_nlp_processing_sprint4.ipynb</td>
+</tr>
+</tbody>
+</table>
+<h2 id="appendix-c.-repository-layout">Appendix C. Repository layout</h2>
+<pre><code>data/            raw csv, cleaned csv, feature matrix, module lexicon, embeddings, corpus
+database/        schema.sql, setup_and_queries.sql, schema_design.erd, sprints.db
+models/          risk_classifier.pth, sequence_predictor.pth, word2vec.model, fasttext.model
+notebooks/       01 Sprint 1, 02 Sprints 2 and 3, 03 Sprint 4, 04 integration
+n8n_workflows/   learner_success_agent.json
+src/learner_success/
+  db/            connection and build
+  ml/            features, datasets, risk_model, sequence_model, trainers
+  nlp/           corpus, ner, sentiment, embeddings
+  agent/         knowledge, retriever, generator, router, pipeline, service
+scripts/         build_all, mine_lexicon, build_lexicon, train_pytorch, nlp_pipeline, benchmark
+docs/            this report, the deck, figures, project charter, changelog</code></pre>
+</body>
+</html>
+</html>

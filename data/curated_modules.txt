@@ -1,0 +1,16 @@
+SQL Advanced joins
+pandas data cleaning
+Matplotlib visualization
+PyTorch tensors
+gradient descent
+feed-forward neural networks
+backpropagation
+LSTM forget gates
+RNN sequence modeling
+NLTK preprocessing
+spaCy Named Entity Recognition
+Gensim Word2Vec
+TextBlob sentiment analysis
+n8n automation
+prompt engineering
+Retrieval-Augmented Generation

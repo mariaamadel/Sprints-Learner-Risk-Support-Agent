@@ -1,0 +1,2442 @@
+{
+  "architecture": {
+    "cell": "hand written LSTM cell, gates exposed",
+    "hidden_size": 32,
+    "timesteps": 5,
+    "inputs_per_step": [
+      "normalised quiz score",
+      "observed flag"
+    ],
+    "heads": [
+      "project score regression",
+      "dropout classification"
+    ]
+  },
+  "training": {
+    "best_epoch": 294,
+    "epochs_run": 334,
+    "best_val_loss": 0.1945,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.84062,
+        "val_loss": 1.76067,
+        "train_project_mse": 0.74815,
+        "train_risk_bce": 1.09247
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.75536,
+        "val_loss": 1.68518,
+        "train_project_mse": 0.66712,
+        "train_risk_bce": 1.08825
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.68367,
+        "val_loss": 1.61447,
+        "train_project_mse": 0.59605,
+        "train_risk_bce": 1.08762
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.61107,
+        "val_loss": 1.54672,
+        "train_project_mse": 0.52541,
+        "train_risk_bce": 1.08566
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.53967,
+        "val_loss": 1.48042,
+        "train_project_mse": 0.4583,
+        "train_risk_bce": 1.08138
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.47535,
+        "val_loss": 1.41432,
+        "train_project_mse": 0.39613,
+        "train_risk_bce": 1.07922
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.41126,
+        "val_loss": 1.34761,
+        "train_project_mse": 0.3348,
+        "train_risk_bce": 1.07646
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.34407,
+        "val_loss": 1.28026,
+        "train_project_mse": 0.26989,
+        "train_risk_bce": 1.07418
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.2756,
+        "val_loss": 1.21354,
+        "train_project_mse": 0.20716,
+        "train_risk_bce": 1.06844
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.20913,
+        "val_loss": 1.15079,
+        "train_project_mse": 0.14541,
+        "train_risk_bce": 1.06372
+      },
+      {
+        "epoch": 11,
+        "train_loss": 1.15395,
+        "val_loss": 1.09836,
+        "train_project_mse": 0.09102,
+        "train_risk_bce": 1.06293
+      },
+      {
+        "epoch": 12,
+        "train_loss": 1.097,
+        "val_loss": 1.06663,
+        "train_project_mse": 0.04565,
+        "train_risk_bce": 1.05135
+      },
+      {
+        "epoch": 13,
+        "train_loss": 1.06982,
+        "val_loss": 1.06691,
+        "train_project_mse": 0.02336,
+        "train_risk_bce": 1.04645
+      },
+      {
+        "epoch": 14,
+        "train_loss": 1.07979,
+        "val_loss": 1.09393,
+        "train_project_mse": 0.03523,
+        "train_risk_bce": 1.04457
+      },
+      {
+        "epoch": 15,
+        "train_loss": 1.10522,
+        "val_loss": 1.11539,
+        "train_project_mse": 0.07014,
+        "train_risk_bce": 1.03507
+      },
+      {
+        "epoch": 16,
+        "train_loss": 1.13287,
+        "val_loss": 1.11732,
+        "train_project_mse": 0.09985,
+        "train_risk_bce": 1.03302
+      },
+      {
+        "epoch": 17,
+        "train_loss": 1.13097,
+        "val_loss": 1.10263,
+        "train_project_mse": 0.10081,
+        "train_risk_bce": 1.03016
+      },
+      {
+        "epoch": 18,
+        "train_loss": 1.11516,
+        "val_loss": 1.08006,
+        "train_project_mse": 0.08736,
+        "train_risk_bce": 1.0278
+      },
+      {
+        "epoch": 19,
+        "train_loss": 1.09213,
+        "val_loss": 1.05901,
+        "train_project_mse": 0.06441,
+        "train_risk_bce": 1.02772
+      },
+      {
+        "epoch": 20,
+        "train_loss": 1.06504,
+        "val_loss": 1.04562,
+        "train_project_mse": 0.04157,
+        "train_risk_bce": 1.02347
+      },
+      {
+        "epoch": 21,
+        "train_loss": 1.05021,
+        "val_loss": 1.0405,
+        "train_project_mse": 0.02881,
+        "train_risk_bce": 1.02139
+      },
+      {
+        "epoch": 22,
+        "train_loss": 1.04228,
+        "val_loss": 1.0413,
+        "train_project_mse": 0.02323,
+        "train_risk_bce": 1.01904
+      },
+      {
+        "epoch": 23,
+        "train_loss": 1.04138,
+        "val_loss": 1.0446,
+        "train_project_mse": 0.02416,
+        "train_risk_bce": 1.01722
+      },
+      {
+        "epoch": 24,
+        "train_loss": 1.04387,
+        "val_loss": 1.04744,
+        "train_project_mse": 0.0272,
+        "train_risk_bce": 1.01667
+      },
+      {
+        "epoch": 25,
+        "train_loss": 1.04622,
+        "val_loss": 1.04785,
+        "train_project_mse": 0.03168,
+        "train_risk_bce": 1.01454
+      },
+      {
+        "epoch": 26,
+        "train_loss": 1.04765,
+        "val_loss": 1.04483,
+        "train_project_mse": 0.03482,
+        "train_risk_bce": 1.01283
+      },
+      {
+        "epoch": 27,
+        "train_loss": 1.04911,
+        "val_loss": 1.03829,
+        "train_project_mse": 0.03741,
+        "train_risk_bce": 1.01171
+      },
+      {
+        "epoch": 28,
+        "train_loss": 1.04295,
+        "val_loss": 1.02869,
+        "train_project_mse": 0.03708,
+        "train_risk_bce": 1.00587
+      },
+      {
+        "epoch": 29,
+        "train_loss": 1.03253,
+        "val_loss": 1.01683,
+        "train_project_mse": 0.03455,
+        "train_risk_bce": 0.99797
+      },
+      {
+        "epoch": 30,
+        "train_loss": 1.01811,
+        "val_loss": 1.00394,
+        "train_project_mse": 0.02855,
+        "train_risk_bce": 0.98956
+      },
+      {
+        "epoch": 31,
+        "train_loss": 1.00965,
+        "val_loss": 0.99119,
+        "train_project_mse": 0.02583,
+        "train_risk_bce": 0.98382
+      },
+      {
+        "epoch": 32,
+        "train_loss": 0.99548,
+        "val_loss": 0.9796,
+        "train_project_mse": 0.02147,
+        "train_risk_bce": 0.97401
+      },
+      {
+        "epoch": 33,
+        "train_loss": 0.98657,
+        "val_loss": 0.96958,
+        "train_project_mse": 0.02069,
+        "train_risk_bce": 0.96589
+      },
+      {
+        "epoch": 34,
+        "train_loss": 0.97937,
+        "val_loss": 0.96066,
+        "train_project_mse": 0.02169,
+        "train_risk_bce": 0.95768
+      },
+      {
+        "epoch": 35,
+        "train_loss": 0.97004,
+        "val_loss": 0.95145,
+        "train_project_mse": 0.0247,
+        "train_risk_bce": 0.94534
+      },
+      {
+        "epoch": 36,
+        "train_loss": 0.96302,
+        "val_loss": 0.94038,
+        "train_project_mse": 0.02816,
+        "train_risk_bce": 0.93486
+      },
+      {
+        "epoch": 37,
+        "train_loss": 0.95727,
+        "val_loss": 0.92665,
+        "train_project_mse": 0.02974,
+        "train_risk_bce": 0.92753
+      },
+      {
+        "epoch": 38,
+        "train_loss": 0.93963,
+        "val_loss": 0.91084,
+        "train_project_mse": 0.02944,
+        "train_risk_bce": 0.91019
+      },
+      {
+        "epoch": 39,
+        "train_loss": 0.92089,
+        "val_loss": 0.89434,
+        "train_project_mse": 0.027,
+        "train_risk_bce": 0.89389
+      },
+      {
+        "epoch": 40,
+        "train_loss": 0.90721,
+        "val_loss": 0.87841,
+        "train_project_mse": 0.02434,
+        "train_risk_bce": 0.88286
+      },
+      {
+        "epoch": 41,
+        "train_loss": 0.89782,
+        "val_loss": 0.86324,
+        "train_project_mse": 0.02173,
+        "train_risk_bce": 0.87609
+      },
+      {
+        "epoch": 42,
+        "train_loss": 0.87207,
+        "val_loss": 0.84761,
+        "train_project_mse": 0.01878,
+        "train_risk_bce": 0.85329
+      },
+      {
+        "epoch": 43,
+        "train_loss": 0.85824,
+        "val_loss": 0.82942,
+        "train_project_mse": 0.01735,
+        "train_risk_bce": 0.84089
+      },
+      {
+        "epoch": 44,
+        "train_loss": 0.83866,
+        "val_loss": 0.807,
+        "train_project_mse": 0.0188,
+        "train_risk_bce": 0.81987
+      },
+      {
+        "epoch": 45,
+        "train_loss": 0.81764,
+        "val_loss": 0.78126,
+        "train_project_mse": 0.01792,
+        "train_risk_bce": 0.79973
+      },
+      {
+        "epoch": 46,
+        "train_loss": 0.7919,
+        "val_loss": 0.7543,
+        "train_project_mse": 0.01721,
+        "train_risk_bce": 0.7747
+      },
+      {
+        "epoch": 47,
+        "train_loss": 0.77242,
+        "val_loss": 0.72812,
+        "train_project_mse": 0.01823,
+        "train_risk_bce": 0.75419
+      },
+      {
+        "epoch": 48,
+        "train_loss": 0.74568,
+        "val_loss": 0.70156,
+        "train_project_mse": 0.0191,
+        "train_risk_bce": 0.72658
+      },
+      {
+        "epoch": 49,
+        "train_loss": 0.72529,
+        "val_loss": 0.67246,
+        "train_project_mse": 0.01916,
+        "train_risk_bce": 0.70613
+      },
+      {
+        "epoch": 50,
+        "train_loss": 0.69358,
+        "val_loss": 0.64285,
+        "train_project_mse": 0.01909,
+        "train_risk_bce": 0.67449
+      },
+      {
+        "epoch": 51,
+        "train_loss": 0.65704,
+        "val_loss": 0.61714,
+        "train_project_mse": 0.0165,
+        "train_risk_bce": 0.64055
+      },
+      {
+        "epoch": 52,
+        "train_loss": 0.64431,
+        "val_loss": 0.58967,
+        "train_project_mse": 0.01676,
+        "train_risk_bce": 0.62755
+      },
+      {
+        "epoch": 53,
+        "train_loss": 0.6089,
+        "val_loss": 0.55409,
+        "train_project_mse": 0.01605,
+        "train_risk_bce": 0.59285
+      },
+      {
+        "epoch": 54,
+        "train_loss": 0.57733,
+        "val_loss": 0.52332,
+        "train_project_mse": 0.01761,
+        "train_risk_bce": 0.55972
+      },
+      {
+        "epoch": 55,
+        "train_loss": 0.54719,
+        "val_loss": 0.49664,
+        "train_project_mse": 0.01889,
+        "train_risk_bce": 0.52829
+      },
+      {
+        "epoch": 56,
+        "train_loss": 0.5256,
+        "val_loss": 0.46875,
+        "train_project_mse": 0.01975,
+        "train_risk_bce": 0.50585
+      },
+      {
+        "epoch": 57,
+        "train_loss": 0.49283,
+        "val_loss": 0.44856,
+        "train_project_mse": 0.01918,
+        "train_risk_bce": 0.47365
+      },
+      {
+        "epoch": 58,
+        "train_loss": 0.47376,
+        "val_loss": 0.42635,
+        "train_project_mse": 0.01759,
+        "train_risk_bce": 0.45616
+      },
+      {
+        "epoch": 59,
+        "train_loss": 0.45433,
+        "val_loss": 0.41326,
+        "train_project_mse": 0.01802,
+        "train_risk_bce": 0.43631
+      },
+      {
+        "epoch": 60,
+        "train_loss": 0.43585,
+        "val_loss": 0.39993,
+        "train_project_mse": 0.01751,
+        "train_risk_bce": 0.41834
+      },
+      {
+        "epoch": 61,
+        "train_loss": 0.41464,
+        "val_loss": 0.39223,
+        "train_project_mse": 0.01821,
+        "train_risk_bce": 0.39644
+      },
+      {
+        "epoch": 62,
+        "train_loss": 0.41248,
+        "val_loss": 0.38623,
+        "train_project_mse": 0.02095,
+        "train_risk_bce": 0.39153
+      },
+      {
+        "epoch": 63,
+        "train_loss": 0.39734,
+        "val_loss": 0.38701,
+        "train_project_mse": 0.02009,
+        "train_risk_bce": 0.37725
+      },
+      {
+        "epoch": 64,
+        "train_loss": 0.3987,
+        "val_loss": 0.3833,
+        "train_project_mse": 0.02128,
+        "train_risk_bce": 0.37742
+      },
+      {
+        "epoch": 65,
+        "train_loss": 0.38343,
+        "val_loss": 0.38637,
+        "train_project_mse": 0.01994,
+        "train_risk_bce": 0.36349
+      },
+      {
+        "epoch": 66,
+        "train_loss": 0.39472,
+        "val_loss": 0.38568,
+        "train_project_mse": 0.01913,
+        "train_risk_bce": 0.37559
+      },
+      {
+        "epoch": 67,
+        "train_loss": 0.38866,
+        "val_loss": 0.38812,
+        "train_project_mse": 0.02313,
+        "train_risk_bce": 0.36552
+      },
+      {
+        "epoch": 68,
+        "train_loss": 0.38507,
+        "val_loss": 0.38773,
+        "train_project_mse": 0.02179,
+        "train_risk_bce": 0.36328
+      },
+      {
+        "epoch": 69,
+        "train_loss": 0.37888,
+        "val_loss": 0.38866,
+        "train_project_mse": 0.02215,
+        "train_risk_bce": 0.35674
+      },
+      {
+        "epoch": 70,
+        "train_loss": 0.37674,
+        "val_loss": 0.38561,
+        "train_project_mse": 0.02014,
+        "train_risk_bce": 0.3566
+      },
+      {
+        "epoch": 71,
+        "train_loss": 0.37635,
+        "val_loss": 0.38355,
+        "train_project_mse": 0.02127,
+        "train_risk_bce": 0.35509
+      },
+      {
+        "epoch": 72,
+        "train_loss": 0.36725,
+        "val_loss": 0.38642,
+        "train_project_mse": 0.01917,
+        "train_risk_bce": 0.34808
+      },
+      {
+        "epoch": 73,
+        "train_loss": 0.36839,
+        "val_loss": 0.37877,
+        "train_project_mse": 0.01961,
+        "train_risk_bce": 0.34878
+      },
+      {
+        "epoch": 74,
+        "train_loss": 0.36558,
+        "val_loss": 0.37263,
+        "train_project_mse": 0.01805,
+        "train_risk_bce": 0.34752
+      },
+      {
+        "epoch": 75,
+        "train_loss": 0.37315,
+        "val_loss": 0.3685,
+        "train_project_mse": 0.01754,
+        "train_risk_bce": 0.35561
+      },
+      {
+        "epoch": 76,
+        "train_loss": 0.35916,
+        "val_loss": 0.37059,
+        "train_project_mse": 0.01673,
+        "train_risk_bce": 0.34243
+      },
+      {
+        "epoch": 77,
+        "train_loss": 0.35554,
+        "val_loss": 0.36136,
+        "train_project_mse": 0.01616,
+        "train_risk_bce": 0.33938
+      },
+      {
+        "epoch": 78,
+        "train_loss": 0.35574,
+        "val_loss": 0.35361,
+        "train_project_mse": 0.01679,
+        "train_risk_bce": 0.33894
+      },
+      {
+        "epoch": 79,
+        "train_loss": 0.34773,
+        "val_loss": 0.34966,
+        "train_project_mse": 0.01712,
+        "train_risk_bce": 0.33061
+      },
+      {
+        "epoch": 80,
+        "train_loss": 0.33822,
+        "val_loss": 0.34757,
+        "train_project_mse": 0.01528,
+        "train_risk_bce": 0.32294
+      },
+      {
+        "epoch": 81,
+        "train_loss": 0.34242,
+        "val_loss": 0.33984,
+        "train_project_mse": 0.01517,
+        "train_risk_bce": 0.32725
+      },
+      {
+        "epoch": 82,
+        "train_loss": 0.33312,
+        "val_loss": 0.33514,
+        "train_project_mse": 0.01474,
+        "train_risk_bce": 0.31838
+      },
+      {
+        "epoch": 83,
+        "train_loss": 0.32481,
+        "val_loss": 0.33416,
+        "train_project_mse": 0.01429,
+        "train_risk_bce": 0.31052
+      },
+      {
+        "epoch": 84,
+        "train_loss": 0.33613,
+        "val_loss": 0.33393,
+        "train_project_mse": 0.01364,
+        "train_risk_bce": 0.32249
+      },
+      {
+        "epoch": 85,
+        "train_loss": 0.33308,
+        "val_loss": 0.32446,
+        "train_project_mse": 0.01466,
+        "train_risk_bce": 0.31842
+      },
+      {
+        "epoch": 86,
+        "train_loss": 0.34073,
+        "val_loss": 0.32151,
+        "train_project_mse": 0.01351,
+        "train_risk_bce": 0.32722
+      },
+      {
+        "epoch": 87,
+        "train_loss": 0.34393,
+        "val_loss": 0.32297,
+        "train_project_mse": 0.01315,
+        "train_risk_bce": 0.33078
+      },
+      {
+        "epoch": 88,
+        "train_loss": 0.33046,
+        "val_loss": 0.31942,
+        "train_project_mse": 0.01268,
+        "train_risk_bce": 0.31778
+      },
+      {
+        "epoch": 89,
+        "train_loss": 0.32408,
+        "val_loss": 0.31458,
+        "train_project_mse": 0.01283,
+        "train_risk_bce": 0.31124
+      },
+      {
+        "epoch": 90,
+        "train_loss": 0.33763,
+        "val_loss": 0.31429,
+        "train_project_mse": 0.01287,
+        "train_risk_bce": 0.32476
+      },
+      {
+        "epoch": 91,
+        "train_loss": 0.32351,
+        "val_loss": 0.31423,
+        "train_project_mse": 0.01225,
+        "train_risk_bce": 0.31126
+      },
+      {
+        "epoch": 92,
+        "train_loss": 0.32601,
+        "val_loss": 0.31012,
+        "train_project_mse": 0.01241,
+        "train_risk_bce": 0.31361
+      },
+      {
+        "epoch": 93,
+        "train_loss": 0.32638,
+        "val_loss": 0.30778,
+        "train_project_mse": 0.01142,
+        "train_risk_bce": 0.31495
+      },
+      {
+        "epoch": 94,
+        "train_loss": 0.30986,
+        "val_loss": 0.30675,
+        "train_project_mse": 0.01068,
+        "train_risk_bce": 0.29918
+      },
+      {
+        "epoch": 95,
+        "train_loss": 0.32861,
+        "val_loss": 0.30716,
+        "train_project_mse": 0.01103,
+        "train_risk_bce": 0.31758
+      },
+      {
+        "epoch": 96,
+        "train_loss": 0.31415,
+        "val_loss": 0.30397,
+        "train_project_mse": 0.01041,
+        "train_risk_bce": 0.30374
+      },
+      {
+        "epoch": 97,
+        "train_loss": 0.31038,
+        "val_loss": 0.30301,
+        "train_project_mse": 0.01083,
+        "train_risk_bce": 0.29955
+      },
+      {
+        "epoch": 98,
+        "train_loss": 0.31259,
+        "val_loss": 0.30149,
+        "train_project_mse": 0.01046,
+        "train_risk_bce": 0.30213
+      },
+      {
+        "epoch": 99,
+        "train_loss": 0.32581,
+        "val_loss": 0.3008,
+        "train_project_mse": 0.01057,
+        "train_risk_bce": 0.31524
+      },
+      {
+        "epoch": 100,
+        "train_loss": 0.30878,
+        "val_loss": 0.29909,
+        "train_project_mse": 0.01038,
+        "train_risk_bce": 0.29841
+      },
+      {
+        "epoch": 101,
+        "train_loss": 0.31745,
+        "val_loss": 0.29898,
+        "train_project_mse": 0.00993,
+        "train_risk_bce": 0.30752
+      },
+      {
+        "epoch": 102,
+        "train_loss": 0.30593,
+        "val_loss": 0.29784,
+        "train_project_mse": 0.00935,
+        "train_risk_bce": 0.29658
+      },
+      {
+        "epoch": 103,
+        "train_loss": 0.30881,
+        "val_loss": 0.29648,
+        "train_project_mse": 0.01023,
+        "train_risk_bce": 0.29858
+      },
+      {
+        "epoch": 104,
+        "train_loss": 0.31144,
+        "val_loss": 0.29523,
+        "train_project_mse": 0.01006,
+        "train_risk_bce": 0.30138
+      },
+      {
+        "epoch": 105,
+        "train_loss": 0.29908,
+        "val_loss": 0.29412,
+        "train_project_mse": 0.01,
+        "train_risk_bce": 0.28908
+      },
+      {
+        "epoch": 106,
+        "train_loss": 0.31572,
+        "val_loss": 0.29472,
+        "train_project_mse": 0.00952,
+        "train_risk_bce": 0.3062
+      },
+      {
+        "epoch": 107,
+        "train_loss": 0.30804,
+        "val_loss": 0.29408,
+        "train_project_mse": 0.00995,
+        "train_risk_bce": 0.29809
+      },
+      {
+        "epoch": 108,
+        "train_loss": 0.30477,
+        "val_loss": 0.29161,
+        "train_project_mse": 0.00973,
+        "train_risk_bce": 0.29504
+      },
+      {
+        "epoch": 109,
+        "train_loss": 0.30113,
+        "val_loss": 0.29019,
+        "train_project_mse": 0.01034,
+        "train_risk_bce": 0.29079
+      },
+      {
+        "epoch": 110,
+        "train_loss": 0.30239,
+        "val_loss": 0.29158,
+        "train_project_mse": 0.00936,
+        "train_risk_bce": 0.29303
+      },
+      {
+        "epoch": 111,
+        "train_loss": 0.29552,
+        "val_loss": 0.28834,
+        "train_project_mse": 0.01034,
+        "train_risk_bce": 0.28518
+      },
+      {
+        "epoch": 112,
+        "train_loss": 0.30208,
+        "val_loss": 0.2869,
+        "train_project_mse": 0.00961,
+        "train_risk_bce": 0.29247
+      },
+      {
+        "epoch": 113,
+        "train_loss": 0.29612,
+        "val_loss": 0.28742,
+        "train_project_mse": 0.00946,
+        "train_risk_bce": 0.28665
+      },
+      {
+        "epoch": 114,
+        "train_loss": 0.2981,
+        "val_loss": 0.28564,
+        "train_project_mse": 0.00998,
+        "train_risk_bce": 0.28812
+      },
+      {
+        "epoch": 115,
+        "train_loss": 0.29283,
+        "val_loss": 0.28325,
+        "train_project_mse": 0.00953,
+        "train_risk_bce": 0.2833
+      },
+      {
+        "epoch": 116,
+        "train_loss": 0.30286,
+        "val_loss": 0.28259,
+        "train_project_mse": 0.00938,
+        "train_risk_bce": 0.29348
+      },
+      {
+        "epoch": 117,
+        "train_loss": 0.29595,
+        "val_loss": 0.28188,
+        "train_project_mse": 0.00937,
+        "train_risk_bce": 0.28658
+      },
+      {
+        "epoch": 118,
+        "train_loss": 0.30008,
+        "val_loss": 0.27942,
+        "train_project_mse": 0.00999,
+        "train_risk_bce": 0.29008
+      },
+      {
+        "epoch": 119,
+        "train_loss": 0.29114,
+        "val_loss": 0.27765,
+        "train_project_mse": 0.01024,
+        "train_risk_bce": 0.2809
+      },
+      {
+        "epoch": 120,
+        "train_loss": 0.2782,
+        "val_loss": 0.27616,
+        "train_project_mse": 0.00886,
+        "train_risk_bce": 0.26934
+      },
+      {
+        "epoch": 121,
+        "train_loss": 0.29281,
+        "val_loss": 0.27717,
+        "train_project_mse": 0.00928,
+        "train_risk_bce": 0.28353
+      },
+      {
+        "epoch": 122,
+        "train_loss": 0.29473,
+        "val_loss": 0.27338,
+        "train_project_mse": 0.00945,
+        "train_risk_bce": 0.28528
+      },
+      {
+        "epoch": 123,
+        "train_loss": 0.27963,
+        "val_loss": 0.27162,
+        "train_project_mse": 0.00881,
+        "train_risk_bce": 0.27082
+      },
+      {
+        "epoch": 124,
+        "train_loss": 0.29204,
+        "val_loss": 0.27343,
+        "train_project_mse": 0.00949,
+        "train_risk_bce": 0.28255
+      },
+      {
+        "epoch": 125,
+        "train_loss": 0.29533,
+        "val_loss": 0.26975,
+        "train_project_mse": 0.00939,
+        "train_risk_bce": 0.28594
+      },
+      {
+        "epoch": 126,
+        "train_loss": 0.28276,
+        "val_loss": 0.26734,
+        "train_project_mse": 0.00958,
+        "train_risk_bce": 0.27318
+      },
+      {
+        "epoch": 127,
+        "train_loss": 0.28611,
+        "val_loss": 0.26725,
+        "train_project_mse": 0.00941,
+        "train_risk_bce": 0.2767
+      },
+      {
+        "epoch": 128,
+        "train_loss": 0.28952,
+        "val_loss": 0.26561,
+        "train_project_mse": 0.0094,
+        "train_risk_bce": 0.28012
+      },
+      {
+        "epoch": 129,
+        "train_loss": 0.28674,
+        "val_loss": 0.26339,
+        "train_project_mse": 0.00927,
+        "train_risk_bce": 0.27747
+      },
+      {
+        "epoch": 130,
+        "train_loss": 0.27646,
+        "val_loss": 0.26256,
+        "train_project_mse": 0.00939,
+        "train_risk_bce": 0.26707
+      },
+      {
+        "epoch": 131,
+        "train_loss": 0.27368,
+        "val_loss": 0.26348,
+        "train_project_mse": 0.00853,
+        "train_risk_bce": 0.26515
+      },
+      {
+        "epoch": 132,
+        "train_loss": 0.28511,
+        "val_loss": 0.26014,
+        "train_project_mse": 0.00929,
+        "train_risk_bce": 0.27582
+      },
+      {
+        "epoch": 133,
+        "train_loss": 0.28318,
+        "val_loss": 0.25907,
+        "train_project_mse": 0.00972,
+        "train_risk_bce": 0.27346
+      },
+      {
+        "epoch": 134,
+        "train_loss": 0.2844,
+        "val_loss": 0.26054,
+        "train_project_mse": 0.00888,
+        "train_risk_bce": 0.27552
+      },
+      {
+        "epoch": 135,
+        "train_loss": 0.28009,
+        "val_loss": 0.25793,
+        "train_project_mse": 0.00957,
+        "train_risk_bce": 0.27053
+      },
+      {
+        "epoch": 136,
+        "train_loss": 0.27987,
+        "val_loss": 0.25664,
+        "train_project_mse": 0.00856,
+        "train_risk_bce": 0.27131
+      },
+      {
+        "epoch": 137,
+        "train_loss": 0.27022,
+        "val_loss": 0.25577,
+        "train_project_mse": 0.00864,
+        "train_risk_bce": 0.26158
+      },
+      {
+        "epoch": 138,
+        "train_loss": 0.27336,
+        "val_loss": 0.25606,
+        "train_project_mse": 0.00932,
+        "train_risk_bce": 0.26403
+      },
+      {
+        "epoch": 139,
+        "train_loss": 0.27766,
+        "val_loss": 0.25353,
+        "train_project_mse": 0.009,
+        "train_risk_bce": 0.26867
+      },
+      {
+        "epoch": 140,
+        "train_loss": 0.27901,
+        "val_loss": 0.25311,
+        "train_project_mse": 0.00854,
+        "train_risk_bce": 0.27047
+      },
+      {
+        "epoch": 141,
+        "train_loss": 0.26818,
+        "val_loss": 0.25156,
+        "train_project_mse": 0.00888,
+        "train_risk_bce": 0.2593
+      },
+      {
+        "epoch": 142,
+        "train_loss": 0.27119,
+        "val_loss": 0.25034,
+        "train_project_mse": 0.00902,
+        "train_risk_bce": 0.26218
+      },
+      {
+        "epoch": 143,
+        "train_loss": 0.27599,
+        "val_loss": 0.25101,
+        "train_project_mse": 0.00837,
+        "train_risk_bce": 0.26762
+      },
+      {
+        "epoch": 144,
+        "train_loss": 0.26453,
+        "val_loss": 0.24807,
+        "train_project_mse": 0.00922,
+        "train_risk_bce": 0.25531
+      },
+      {
+        "epoch": 145,
+        "train_loss": 0.26898,
+        "val_loss": 0.24733,
+        "train_project_mse": 0.0089,
+        "train_risk_bce": 0.26008
+      },
+      {
+        "epoch": 146,
+        "train_loss": 0.26865,
+        "val_loss": 0.2499,
+        "train_project_mse": 0.00809,
+        "train_risk_bce": 0.26056
+      },
+      {
+        "epoch": 147,
+        "train_loss": 0.27377,
+        "val_loss": 0.24448,
+        "train_project_mse": 0.00874,
+        "train_risk_bce": 0.26503
+      },
+      {
+        "epoch": 148,
+        "train_loss": 0.26888,
+        "val_loss": 0.24427,
+        "train_project_mse": 0.00803,
+        "train_risk_bce": 0.26086
+      },
+      {
+        "epoch": 149,
+        "train_loss": 0.26581,
+        "val_loss": 0.24963,
+        "train_project_mse": 0.00851,
+        "train_risk_bce": 0.2573
+      },
+      {
+        "epoch": 150,
+        "train_loss": 0.26943,
+        "val_loss": 0.24163,
+        "train_project_mse": 0.00864,
+        "train_risk_bce": 0.26078
+      },
+      {
+        "epoch": 151,
+        "train_loss": 0.26967,
+        "val_loss": 0.24159,
+        "train_project_mse": 0.00859,
+        "train_risk_bce": 0.26108
+      },
+      {
+        "epoch": 152,
+        "train_loss": 0.26909,
+        "val_loss": 0.24576,
+        "train_project_mse": 0.00855,
+        "train_risk_bce": 0.26055
+      },
+      {
+        "epoch": 153,
+        "train_loss": 0.2701,
+        "val_loss": 0.23894,
+        "train_project_mse": 0.00867,
+        "train_risk_bce": 0.26143
+      },
+      {
+        "epoch": 154,
+        "train_loss": 0.25486,
+        "val_loss": 0.23854,
+        "train_project_mse": 0.00837,
+        "train_risk_bce": 0.24649
+      },
+      {
+        "epoch": 155,
+        "train_loss": 0.26693,
+        "val_loss": 0.24903,
+        "train_project_mse": 0.00825,
+        "train_risk_bce": 0.25867
+      },
+      {
+        "epoch": 156,
+        "train_loss": 0.26079,
+        "val_loss": 0.23696,
+        "train_project_mse": 0.00813,
+        "train_risk_bce": 0.25266
+      },
+      {
+        "epoch": 157,
+        "train_loss": 0.26182,
+        "val_loss": 0.2356,
+        "train_project_mse": 0.00786,
+        "train_risk_bce": 0.25396
+      },
+      {
+        "epoch": 158,
+        "train_loss": 0.26677,
+        "val_loss": 0.24276,
+        "train_project_mse": 0.00858,
+        "train_risk_bce": 0.25819
+      },
+      {
+        "epoch": 159,
+        "train_loss": 0.26737,
+        "val_loss": 0.23452,
+        "train_project_mse": 0.00825,
+        "train_risk_bce": 0.25911
+      },
+      {
+        "epoch": 160,
+        "train_loss": 0.25664,
+        "val_loss": 0.2328,
+        "train_project_mse": 0.00783,
+        "train_risk_bce": 0.24882
+      },
+      {
+        "epoch": 161,
+        "train_loss": 0.26012,
+        "val_loss": 0.23677,
+        "train_project_mse": 0.0077,
+        "train_risk_bce": 0.25242
+      },
+      {
+        "epoch": 162,
+        "train_loss": 0.26174,
+        "val_loss": 0.23616,
+        "train_project_mse": 0.00857,
+        "train_risk_bce": 0.25317
+      },
+      {
+        "epoch": 163,
+        "train_loss": 0.26575,
+        "val_loss": 0.23085,
+        "train_project_mse": 0.00862,
+        "train_risk_bce": 0.25712
+      },
+      {
+        "epoch": 164,
+        "train_loss": 0.2596,
+        "val_loss": 0.23082,
+        "train_project_mse": 0.00836,
+        "train_risk_bce": 0.25124
+      },
+      {
+        "epoch": 165,
+        "train_loss": 0.254,
+        "val_loss": 0.23613,
+        "train_project_mse": 0.00871,
+        "train_risk_bce": 0.24529
+      },
+      {
+        "epoch": 166,
+        "train_loss": 0.25407,
+        "val_loss": 0.22908,
+        "train_project_mse": 0.00813,
+        "train_risk_bce": 0.24594
+      },
+      {
+        "epoch": 167,
+        "train_loss": 0.26034,
+        "val_loss": 0.22972,
+        "train_project_mse": 0.00736,
+        "train_risk_bce": 0.25298
+      },
+      {
+        "epoch": 168,
+        "train_loss": 0.24811,
+        "val_loss": 0.23268,
+        "train_project_mse": 0.00797,
+        "train_risk_bce": 0.24014
+      },
+      {
+        "epoch": 169,
+        "train_loss": 0.25487,
+        "val_loss": 0.22741,
+        "train_project_mse": 0.00814,
+        "train_risk_bce": 0.24673
+      },
+      {
+        "epoch": 170,
+        "train_loss": 0.25123,
+        "val_loss": 0.22757,
+        "train_project_mse": 0.00848,
+        "train_risk_bce": 0.24275
+      },
+      {
+        "epoch": 171,
+        "train_loss": 0.26102,
+        "val_loss": 0.23652,
+        "train_project_mse": 0.0081,
+        "train_risk_bce": 0.25292
+      },
+      {
+        "epoch": 172,
+        "train_loss": 0.26577,
+        "val_loss": 0.22587,
+        "train_project_mse": 0.00823,
+        "train_risk_bce": 0.25754
+      },
+      {
+        "epoch": 173,
+        "train_loss": 0.25602,
+        "val_loss": 0.2257,
+        "train_project_mse": 0.00812,
+        "train_risk_bce": 0.24791
+      },
+      {
+        "epoch": 174,
+        "train_loss": 0.25238,
+        "val_loss": 0.23177,
+        "train_project_mse": 0.00768,
+        "train_risk_bce": 0.2447
+      },
+      {
+        "epoch": 175,
+        "train_loss": 0.25842,
+        "val_loss": 0.22388,
+        "train_project_mse": 0.00753,
+        "train_risk_bce": 0.2509
+      },
+      {
+        "epoch": 176,
+        "train_loss": 0.24971,
+        "val_loss": 0.22158,
+        "train_project_mse": 0.00813,
+        "train_risk_bce": 0.24157
+      },
+      {
+        "epoch": 177,
+        "train_loss": 0.24463,
+        "val_loss": 0.22179,
+        "train_project_mse": 0.00792,
+        "train_risk_bce": 0.23671
+      },
+      {
+        "epoch": 178,
+        "train_loss": 0.25488,
+        "val_loss": 0.2278,
+        "train_project_mse": 0.0078,
+        "train_risk_bce": 0.24709
+      },
+      {
+        "epoch": 179,
+        "train_loss": 0.25385,
+        "val_loss": 0.21893,
+        "train_project_mse": 0.00876,
+        "train_risk_bce": 0.24509
+      },
+      {
+        "epoch": 180,
+        "train_loss": 0.26128,
+        "val_loss": 0.22301,
+        "train_project_mse": 0.00787,
+        "train_risk_bce": 0.25341
+      },
+      {
+        "epoch": 181,
+        "train_loss": 0.25158,
+        "val_loss": 0.22297,
+        "train_project_mse": 0.0078,
+        "train_risk_bce": 0.24378
+      },
+      {
+        "epoch": 182,
+        "train_loss": 0.25458,
+        "val_loss": 0.21727,
+        "train_project_mse": 0.00761,
+        "train_risk_bce": 0.24697
+      },
+      {
+        "epoch": 183,
+        "train_loss": 0.2478,
+        "val_loss": 0.22088,
+        "train_project_mse": 0.00847,
+        "train_risk_bce": 0.23933
+      },
+      {
+        "epoch": 184,
+        "train_loss": 0.25512,
+        "val_loss": 0.22174,
+        "train_project_mse": 0.00809,
+        "train_risk_bce": 0.24703
+      },
+      {
+        "epoch": 185,
+        "train_loss": 0.24889,
+        "val_loss": 0.21558,
+        "train_project_mse": 0.00755,
+        "train_risk_bce": 0.24134
+      },
+      {
+        "epoch": 186,
+        "train_loss": 0.25433,
+        "val_loss": 0.21881,
+        "train_project_mse": 0.00797,
+        "train_risk_bce": 0.24636
+      },
+      {
+        "epoch": 187,
+        "train_loss": 0.25385,
+        "val_loss": 0.22403,
+        "train_project_mse": 0.00759,
+        "train_risk_bce": 0.24626
+      },
+      {
+        "epoch": 188,
+        "train_loss": 0.25127,
+        "val_loss": 0.21493,
+        "train_project_mse": 0.00789,
+        "train_risk_bce": 0.24338
+      },
+      {
+        "epoch": 189,
+        "train_loss": 0.26033,
+        "val_loss": 0.21423,
+        "train_project_mse": 0.00779,
+        "train_risk_bce": 0.25254
+      },
+      {
+        "epoch": 190,
+        "train_loss": 0.24503,
+        "val_loss": 0.22737,
+        "train_project_mse": 0.00733,
+        "train_risk_bce": 0.2377
+      },
+      {
+        "epoch": 191,
+        "train_loss": 0.25307,
+        "val_loss": 0.2135,
+        "train_project_mse": 0.00839,
+        "train_risk_bce": 0.24469
+      },
+      {
+        "epoch": 192,
+        "train_loss": 0.24146,
+        "val_loss": 0.21295,
+        "train_project_mse": 0.00796,
+        "train_risk_bce": 0.23349
+      },
+      {
+        "epoch": 193,
+        "train_loss": 0.24528,
+        "val_loss": 0.21947,
+        "train_project_mse": 0.0079,
+        "train_risk_bce": 0.23738
+      },
+      {
+        "epoch": 194,
+        "train_loss": 0.25395,
+        "val_loss": 0.21313,
+        "train_project_mse": 0.00761,
+        "train_risk_bce": 0.24633
+      },
+      {
+        "epoch": 195,
+        "train_loss": 0.24276,
+        "val_loss": 0.21108,
+        "train_project_mse": 0.00753,
+        "train_risk_bce": 0.23522
+      },
+      {
+        "epoch": 196,
+        "train_loss": 0.24813,
+        "val_loss": 0.21886,
+        "train_project_mse": 0.00809,
+        "train_risk_bce": 0.24004
+      },
+      {
+        "epoch": 197,
+        "train_loss": 0.2431,
+        "val_loss": 0.20964,
+        "train_project_mse": 0.00791,
+        "train_risk_bce": 0.23519
+      },
+      {
+        "epoch": 198,
+        "train_loss": 0.24848,
+        "val_loss": 0.21301,
+        "train_project_mse": 0.00801,
+        "train_risk_bce": 0.24047
+      },
+      {
+        "epoch": 199,
+        "train_loss": 0.24631,
+        "val_loss": 0.21722,
+        "train_project_mse": 0.00758,
+        "train_risk_bce": 0.23873
+      },
+      {
+        "epoch": 200,
+        "train_loss": 0.24657,
+        "val_loss": 0.20933,
+        "train_project_mse": 0.00779,
+        "train_risk_bce": 0.23878
+      },
+      {
+        "epoch": 201,
+        "train_loss": 0.24783,
+        "val_loss": 0.21589,
+        "train_project_mse": 0.00783,
+        "train_risk_bce": 0.24
+      },
+      {
+        "epoch": 202,
+        "train_loss": 0.24785,
+        "val_loss": 0.21286,
+        "train_project_mse": 0.00805,
+        "train_risk_bce": 0.23979
+      },
+      {
+        "epoch": 203,
+        "train_loss": 0.2546,
+        "val_loss": 0.21043,
+        "train_project_mse": 0.00809,
+        "train_risk_bce": 0.24652
+      },
+      {
+        "epoch": 204,
+        "train_loss": 0.24168,
+        "val_loss": 0.21424,
+        "train_project_mse": 0.00817,
+        "train_risk_bce": 0.23351
+      },
+      {
+        "epoch": 205,
+        "train_loss": 0.24192,
+        "val_loss": 0.20958,
+        "train_project_mse": 0.00773,
+        "train_risk_bce": 0.23419
+      },
+      {
+        "epoch": 206,
+        "train_loss": 0.2436,
+        "val_loss": 0.20924,
+        "train_project_mse": 0.00785,
+        "train_risk_bce": 0.23575
+      },
+      {
+        "epoch": 207,
+        "train_loss": 0.23718,
+        "val_loss": 0.20919,
+        "train_project_mse": 0.00744,
+        "train_risk_bce": 0.22974
+      },
+      {
+        "epoch": 208,
+        "train_loss": 0.24325,
+        "val_loss": 0.21214,
+        "train_project_mse": 0.00763,
+        "train_risk_bce": 0.23562
+      },
+      {
+        "epoch": 209,
+        "train_loss": 0.23865,
+        "val_loss": 0.20712,
+        "train_project_mse": 0.00814,
+        "train_risk_bce": 0.23051
+      },
+      {
+        "epoch": 210,
+        "train_loss": 0.24197,
+        "val_loss": 0.20977,
+        "train_project_mse": 0.00742,
+        "train_risk_bce": 0.23455
+      },
+      {
+        "epoch": 211,
+        "train_loss": 0.24167,
+        "val_loss": 0.21037,
+        "train_project_mse": 0.00767,
+        "train_risk_bce": 0.23399
+      },
+      {
+        "epoch": 212,
+        "train_loss": 0.24346,
+        "val_loss": 0.20739,
+        "train_project_mse": 0.00793,
+        "train_risk_bce": 0.23554
+      },
+      {
+        "epoch": 213,
+        "train_loss": 0.24519,
+        "val_loss": 0.20932,
+        "train_project_mse": 0.00795,
+        "train_risk_bce": 0.23725
+      },
+      {
+        "epoch": 214,
+        "train_loss": 0.24299,
+        "val_loss": 0.20704,
+        "train_project_mse": 0.00777,
+        "train_risk_bce": 0.23523
+      },
+      {
+        "epoch": 215,
+        "train_loss": 0.23801,
+        "val_loss": 0.20906,
+        "train_project_mse": 0.00756,
+        "train_risk_bce": 0.23045
+      },
+      {
+        "epoch": 216,
+        "train_loss": 0.24019,
+        "val_loss": 0.20562,
+        "train_project_mse": 0.00752,
+        "train_risk_bce": 0.23268
+      },
+      {
+        "epoch": 217,
+        "train_loss": 0.23744,
+        "val_loss": 0.21217,
+        "train_project_mse": 0.0075,
+        "train_risk_bce": 0.22995
+      },
+      {
+        "epoch": 218,
+        "train_loss": 0.24213,
+        "val_loss": 0.20783,
+        "train_project_mse": 0.00777,
+        "train_risk_bce": 0.23436
+      },
+      {
+        "epoch": 219,
+        "train_loss": 0.23877,
+        "val_loss": 0.20502,
+        "train_project_mse": 0.00782,
+        "train_risk_bce": 0.23096
+      },
+      {
+        "epoch": 220,
+        "train_loss": 0.24063,
+        "val_loss": 0.21819,
+        "train_project_mse": 0.00796,
+        "train_risk_bce": 0.23267
+      },
+      {
+        "epoch": 221,
+        "train_loss": 0.23935,
+        "val_loss": 0.20392,
+        "train_project_mse": 0.00836,
+        "train_risk_bce": 0.231
+      },
+      {
+        "epoch": 222,
+        "train_loss": 0.23855,
+        "val_loss": 0.20525,
+        "train_project_mse": 0.00756,
+        "train_risk_bce": 0.23099
+      },
+      {
+        "epoch": 223,
+        "train_loss": 0.23829,
+        "val_loss": 0.21473,
+        "train_project_mse": 0.00821,
+        "train_risk_bce": 0.23008
+      },
+      {
+        "epoch": 224,
+        "train_loss": 0.24206,
+        "val_loss": 0.2028,
+        "train_project_mse": 0.00881,
+        "train_risk_bce": 0.23324
+      },
+      {
+        "epoch": 225,
+        "train_loss": 0.25301,
+        "val_loss": 0.20393,
+        "train_project_mse": 0.00826,
+        "train_risk_bce": 0.24475
+      },
+      {
+        "epoch": 226,
+        "train_loss": 0.23956,
+        "val_loss": 0.22376,
+        "train_project_mse": 0.00708,
+        "train_risk_bce": 0.23248
+      },
+      {
+        "epoch": 227,
+        "train_loss": 0.24873,
+        "val_loss": 0.20476,
+        "train_project_mse": 0.00827,
+        "train_risk_bce": 0.24046
+      },
+      {
+        "epoch": 228,
+        "train_loss": 0.24287,
+        "val_loss": 0.20259,
+        "train_project_mse": 0.00807,
+        "train_risk_bce": 0.2348
+      },
+      {
+        "epoch": 229,
+        "train_loss": 0.25092,
+        "val_loss": 0.2095,
+        "train_project_mse": 0.00804,
+        "train_risk_bce": 0.24288
+      },
+      {
+        "epoch": 230,
+        "train_loss": 0.23587,
+        "val_loss": 0.20663,
+        "train_project_mse": 0.00808,
+        "train_risk_bce": 0.22779
+      },
+      {
+        "epoch": 231,
+        "train_loss": 0.23558,
+        "val_loss": 0.20296,
+        "train_project_mse": 0.00783,
+        "train_risk_bce": 0.22775
+      },
+      {
+        "epoch": 232,
+        "train_loss": 0.23948,
+        "val_loss": 0.2159,
+        "train_project_mse": 0.0074,
+        "train_risk_bce": 0.23209
+      },
+      {
+        "epoch": 233,
+        "train_loss": 0.24087,
+        "val_loss": 0.20284,
+        "train_project_mse": 0.00778,
+        "train_risk_bce": 0.23309
+      },
+      {
+        "epoch": 234,
+        "train_loss": 0.24096,
+        "val_loss": 0.20354,
+        "train_project_mse": 0.00791,
+        "train_risk_bce": 0.23305
+      },
+      {
+        "epoch": 235,
+        "train_loss": 0.24041,
+        "val_loss": 0.21924,
+        "train_project_mse": 0.0077,
+        "train_risk_bce": 0.23271
+      },
+      {
+        "epoch": 236,
+        "train_loss": 0.24698,
+        "val_loss": 0.20432,
+        "train_project_mse": 0.00797,
+        "train_risk_bce": 0.23901
+      },
+      {
+        "epoch": 237,
+        "train_loss": 0.2391,
+        "val_loss": 0.20341,
+        "train_project_mse": 0.00815,
+        "train_risk_bce": 0.23095
+      },
+      {
+        "epoch": 238,
+        "train_loss": 0.23657,
+        "val_loss": 0.21581,
+        "train_project_mse": 0.00829,
+        "train_risk_bce": 0.22829
+      },
+      {
+        "epoch": 239,
+        "train_loss": 0.24041,
+        "val_loss": 0.20223,
+        "train_project_mse": 0.00751,
+        "train_risk_bce": 0.2329
+      },
+      {
+        "epoch": 240,
+        "train_loss": 0.23287,
+        "val_loss": 0.20256,
+        "train_project_mse": 0.0073,
+        "train_risk_bce": 0.22557
+      },
+      {
+        "epoch": 241,
+        "train_loss": 0.24152,
+        "val_loss": 0.21553,
+        "train_project_mse": 0.00784,
+        "train_risk_bce": 0.23367
+      },
+      {
+        "epoch": 242,
+        "train_loss": 0.24018,
+        "val_loss": 0.20051,
+        "train_project_mse": 0.00775,
+        "train_risk_bce": 0.23243
+      },
+      {
+        "epoch": 243,
+        "train_loss": 0.24457,
+        "val_loss": 0.20119,
+        "train_project_mse": 0.00731,
+        "train_risk_bce": 0.23727
+      },
+      {
+        "epoch": 244,
+        "train_loss": 0.23436,
+        "val_loss": 0.2107,
+        "train_project_mse": 0.00747,
+        "train_risk_bce": 0.22689
+      },
+      {
+        "epoch": 245,
+        "train_loss": 0.23369,
+        "val_loss": 0.1993,
+        "train_project_mse": 0.00783,
+        "train_risk_bce": 0.22585
+      },
+      {
+        "epoch": 246,
+        "train_loss": 0.23847,
+        "val_loss": 0.20324,
+        "train_project_mse": 0.00767,
+        "train_risk_bce": 0.23081
+      },
+      {
+        "epoch": 247,
+        "train_loss": 0.24325,
+        "val_loss": 0.21808,
+        "train_project_mse": 0.00694,
+        "train_risk_bce": 0.23631
+      },
+      {
+        "epoch": 248,
+        "train_loss": 0.24572,
+        "val_loss": 0.19994,
+        "train_project_mse": 0.00757,
+        "train_risk_bce": 0.23815
+      },
+      {
+        "epoch": 249,
+        "train_loss": 0.2344,
+        "val_loss": 0.19909,
+        "train_project_mse": 0.0075,
+        "train_risk_bce": 0.2269
+      },
+      {
+        "epoch": 250,
+        "train_loss": 0.23115,
+        "val_loss": 0.21386,
+        "train_project_mse": 0.00726,
+        "train_risk_bce": 0.22388
+      },
+      {
+        "epoch": 251,
+        "train_loss": 0.23005,
+        "val_loss": 0.20191,
+        "train_project_mse": 0.00798,
+        "train_risk_bce": 0.22207
+      },
+      {
+        "epoch": 252,
+        "train_loss": 0.23969,
+        "val_loss": 0.20009,
+        "train_project_mse": 0.00809,
+        "train_risk_bce": 0.2316
+      },
+      {
+        "epoch": 253,
+        "train_loss": 0.24105,
+        "val_loss": 0.21524,
+        "train_project_mse": 0.00738,
+        "train_risk_bce": 0.23367
+      },
+      {
+        "epoch": 254,
+        "train_loss": 0.24086,
+        "val_loss": 0.20245,
+        "train_project_mse": 0.00792,
+        "train_risk_bce": 0.23295
+      },
+      {
+        "epoch": 255,
+        "train_loss": 0.24226,
+        "val_loss": 0.20082,
+        "train_project_mse": 0.00777,
+        "train_risk_bce": 0.2345
+      },
+      {
+        "epoch": 256,
+        "train_loss": 0.23487,
+        "val_loss": 0.21713,
+        "train_project_mse": 0.00774,
+        "train_risk_bce": 0.22713
+      },
+      {
+        "epoch": 257,
+        "train_loss": 0.24136,
+        "val_loss": 0.20319,
+        "train_project_mse": 0.00799,
+        "train_risk_bce": 0.23336
+      },
+      {
+        "epoch": 258,
+        "train_loss": 0.23453,
+        "val_loss": 0.19887,
+        "train_project_mse": 0.00834,
+        "train_risk_bce": 0.22619
+      },
+      {
+        "epoch": 259,
+        "train_loss": 0.24021,
+        "val_loss": 0.20426,
+        "train_project_mse": 0.00813,
+        "train_risk_bce": 0.23208
+      },
+      {
+        "epoch": 260,
+        "train_loss": 0.22998,
+        "val_loss": 0.2032,
+        "train_project_mse": 0.00737,
+        "train_risk_bce": 0.2226
+      },
+      {
+        "epoch": 261,
+        "train_loss": 0.22774,
+        "val_loss": 0.19805,
+        "train_project_mse": 0.00806,
+        "train_risk_bce": 0.21968
+      },
+      {
+        "epoch": 262,
+        "train_loss": 0.23252,
+        "val_loss": 0.20062,
+        "train_project_mse": 0.00722,
+        "train_risk_bce": 0.2253
+      },
+      {
+        "epoch": 263,
+        "train_loss": 0.23621,
+        "val_loss": 0.20793,
+        "train_project_mse": 0.00754,
+        "train_risk_bce": 0.22867
+      },
+      {
+        "epoch": 264,
+        "train_loss": 0.24224,
+        "val_loss": 0.19798,
+        "train_project_mse": 0.00715,
+        "train_risk_bce": 0.23509
+      },
+      {
+        "epoch": 265,
+        "train_loss": 0.2382,
+        "val_loss": 0.20308,
+        "train_project_mse": 0.00744,
+        "train_risk_bce": 0.23077
+      },
+      {
+        "epoch": 266,
+        "train_loss": 0.23414,
+        "val_loss": 0.20484,
+        "train_project_mse": 0.00697,
+        "train_risk_bce": 0.22716
+      },
+      {
+        "epoch": 267,
+        "train_loss": 0.23643,
+        "val_loss": 0.19891,
+        "train_project_mse": 0.00684,
+        "train_risk_bce": 0.22959
+      },
+      {
+        "epoch": 268,
+        "train_loss": 0.24234,
+        "val_loss": 0.2082,
+        "train_project_mse": 0.00794,
+        "train_risk_bce": 0.2344
+      },
+      {
+        "epoch": 269,
+        "train_loss": 0.23861,
+        "val_loss": 0.20033,
+        "train_project_mse": 0.00759,
+        "train_risk_bce": 0.23102
+      },
+      {
+        "epoch": 270,
+        "train_loss": 0.23834,
+        "val_loss": 0.19874,
+        "train_project_mse": 0.00689,
+        "train_risk_bce": 0.23145
+      },
+      {
+        "epoch": 271,
+        "train_loss": 0.22968,
+        "val_loss": 0.20632,
+        "train_project_mse": 0.00704,
+        "train_risk_bce": 0.22264
+      },
+      {
+        "epoch": 272,
+        "train_loss": 0.23818,
+        "val_loss": 0.20169,
+        "train_project_mse": 0.00712,
+        "train_risk_bce": 0.23107
+      },
+      {
+        "epoch": 273,
+        "train_loss": 0.23939,
+        "val_loss": 0.19707,
+        "train_project_mse": 0.00786,
+        "train_risk_bce": 0.23153
+      },
+      {
+        "epoch": 274,
+        "train_loss": 0.23238,
+        "val_loss": 0.20673,
+        "train_project_mse": 0.00693,
+        "train_risk_bce": 0.22545
+      },
+      {
+        "epoch": 275,
+        "train_loss": 0.2402,
+        "val_loss": 0.20298,
+        "train_project_mse": 0.00763,
+        "train_risk_bce": 0.23257
+      },
+      {
+        "epoch": 276,
+        "train_loss": 0.22965,
+        "val_loss": 0.19667,
+        "train_project_mse": 0.00676,
+        "train_risk_bce": 0.22289
+      },
+      {
+        "epoch": 277,
+        "train_loss": 0.24342,
+        "val_loss": 0.20451,
+        "train_project_mse": 0.00731,
+        "train_risk_bce": 0.23611
+      },
+      {
+        "epoch": 278,
+        "train_loss": 0.23633,
+        "val_loss": 0.20711,
+        "train_project_mse": 0.00753,
+        "train_risk_bce": 0.22881
+      },
+      {
+        "epoch": 279,
+        "train_loss": 0.23628,
+        "val_loss": 0.19691,
+        "train_project_mse": 0.00752,
+        "train_risk_bce": 0.22876
+      },
+      {
+        "epoch": 280,
+        "train_loss": 0.23545,
+        "val_loss": 0.20182,
+        "train_project_mse": 0.00733,
+        "train_risk_bce": 0.22812
+      },
+      {
+        "epoch": 281,
+        "train_loss": 0.23954,
+        "val_loss": 0.20941,
+        "train_project_mse": 0.00702,
+        "train_risk_bce": 0.23253
+      },
+      {
+        "epoch": 282,
+        "train_loss": 0.24148,
+        "val_loss": 0.19605,
+        "train_project_mse": 0.00828,
+        "train_risk_bce": 0.2332
+      },
+      {
+        "epoch": 283,
+        "train_loss": 0.23101,
+        "val_loss": 0.19787,
+        "train_project_mse": 0.00711,
+        "train_risk_bce": 0.2239
+      },
+      {
+        "epoch": 284,
+        "train_loss": 0.24257,
+        "val_loss": 0.22487,
+        "train_project_mse": 0.00682,
+        "train_risk_bce": 0.23575
+      },
+      {
+        "epoch": 285,
+        "train_loss": 0.24493,
+        "val_loss": 0.20982,
+        "train_project_mse": 0.00794,
+        "train_risk_bce": 0.23699
+      },
+      {
+        "epoch": 286,
+        "train_loss": 0.2325,
+        "val_loss": 0.19996,
+        "train_project_mse": 0.00717,
+        "train_risk_bce": 0.22533
+      },
+      {
+        "epoch": 287,
+        "train_loss": 0.25584,
+        "val_loss": 0.20301,
+        "train_project_mse": 0.00786,
+        "train_risk_bce": 0.24797
+      },
+      {
+        "epoch": 288,
+        "train_loss": 0.27065,
+        "val_loss": 0.19584,
+        "train_project_mse": 0.00785,
+        "train_risk_bce": 0.2628
+      },
+      {
+        "epoch": 289,
+        "train_loss": 0.22762,
+        "val_loss": 0.24475,
+        "train_project_mse": 0.00681,
+        "train_risk_bce": 0.22082
+      },
+      {
+        "epoch": 290,
+        "train_loss": 0.26243,
+        "val_loss": 0.24985,
+        "train_project_mse": 0.00838,
+        "train_risk_bce": 0.25405
+      },
+      {
+        "epoch": 291,
+        "train_loss": 0.27043,
+        "val_loss": 0.20183,
+        "train_project_mse": 0.00929,
+        "train_risk_bce": 0.26114
+      },
+      {
+        "epoch": 292,
+        "train_loss": 0.23645,
+        "val_loss": 0.20387,
+        "train_project_mse": 0.00702,
+        "train_risk_bce": 0.22943
+      },
+      {
+        "epoch": 293,
+        "train_loss": 0.26759,
+        "val_loss": 0.20893,
+        "train_project_mse": 0.00828,
+        "train_risk_bce": 0.25931
+      },
+      {
+        "epoch": 294,
+        "train_loss": 0.26834,
+        "val_loss": 0.1945,
+        "train_project_mse": 0.00911,
+        "train_risk_bce": 0.25923
+      },
+      {
+        "epoch": 295,
+        "train_loss": 0.23559,
+        "val_loss": 0.2649,
+        "train_project_mse": 0.00674,
+        "train_risk_bce": 0.22885
+      },
+      {
+        "epoch": 296,
+        "train_loss": 0.28293,
+        "val_loss": 0.32717,
+        "train_project_mse": 0.00954,
+        "train_risk_bce": 0.2734
+      },
+      {
+        "epoch": 297,
+        "train_loss": 0.33812,
+        "val_loss": 0.27698,
+        "train_project_mse": 0.01215,
+        "train_risk_bce": 0.32597
+      },
+      {
+        "epoch": 298,
+        "train_loss": 0.29516,
+        "val_loss": 0.20025,
+        "train_project_mse": 0.00986,
+        "train_risk_bce": 0.2853
+      },
+      {
+        "epoch": 299,
+        "train_loss": 0.23802,
+        "val_loss": 0.21125,
+        "train_project_mse": 0.00636,
+        "train_risk_bce": 0.23166
+      },
+      {
+        "epoch": 300,
+        "train_loss": 0.28023,
+        "val_loss": 0.22369,
+        "train_project_mse": 0.00852,
+        "train_risk_bce": 0.27172
+      },
+      {
+        "epoch": 301,
+        "train_loss": 0.30104,
+        "val_loss": 0.20085,
+        "train_project_mse": 0.00937,
+        "train_risk_bce": 0.29167
+      },
+      {
+        "epoch": 302,
+        "train_loss": 0.24904,
+        "val_loss": 0.21637,
+        "train_project_mse": 0.00752,
+        "train_risk_bce": 0.24152
+      },
+      {
+        "epoch": 303,
+        "train_loss": 0.24049,
+        "val_loss": 0.24279,
+        "train_project_mse": 0.00709,
+        "train_risk_bce": 0.23339
+      },
+      {
+        "epoch": 304,
+        "train_loss": 0.26704,
+        "val_loss": 0.21458,
+        "train_project_mse": 0.00846,
+        "train_risk_bce": 0.25857
+      },
+      {
+        "epoch": 305,
+        "train_loss": 0.24725,
+        "val_loss": 0.19855,
+        "train_project_mse": 0.00748,
+        "train_risk_bce": 0.23978
+      },
+      {
+        "epoch": 306,
+        "train_loss": 0.24742,
+        "val_loss": 0.20463,
+        "train_project_mse": 0.0077,
+        "train_risk_bce": 0.23971
+      },
+      {
+        "epoch": 307,
+        "train_loss": 0.26464,
+        "val_loss": 0.19563,
+        "train_project_mse": 0.00811,
+        "train_risk_bce": 0.25652
+      },
+      {
+        "epoch": 308,
+        "train_loss": 0.2416,
+        "val_loss": 0.23976,
+        "train_project_mse": 0.00669,
+        "train_risk_bce": 0.2349
+      },
+      {
+        "epoch": 309,
+        "train_loss": 0.26221,
+        "val_loss": 0.27381,
+        "train_project_mse": 0.00803,
+        "train_risk_bce": 0.25418
+      },
+      {
+        "epoch": 310,
+        "train_loss": 0.28339,
+        "val_loss": 0.2364,
+        "train_project_mse": 0.00849,
+        "train_risk_bce": 0.27491
+      },
+      {
+        "epoch": 311,
+        "train_loss": 0.25367,
+        "val_loss": 0.19598,
+        "train_project_mse": 0.00769,
+        "train_risk_bce": 0.24598
+      },
+      {
+        "epoch": 312,
+        "train_loss": 0.23615,
+        "val_loss": 0.19973,
+        "train_project_mse": 0.00719,
+        "train_risk_bce": 0.22895
+      },
+      {
+        "epoch": 313,
+        "train_loss": 0.24933,
+        "val_loss": 0.19625,
+        "train_project_mse": 0.00687,
+        "train_risk_bce": 0.24246
+      },
+      {
+        "epoch": 314,
+        "train_loss": 0.23498,
+        "val_loss": 0.22298,
+        "train_project_mse": 0.00689,
+        "train_risk_bce": 0.2281
+      },
+      {
+        "epoch": 315,
+        "train_loss": 0.24161,
+        "val_loss": 0.23477,
+        "train_project_mse": 0.00762,
+        "train_risk_bce": 0.23399
+      },
+      {
+        "epoch": 316,
+        "train_loss": 0.26047,
+        "val_loss": 0.20606,
+        "train_project_mse": 0.00781,
+        "train_risk_bce": 0.25266
+      },
+      {
+        "epoch": 317,
+        "train_loss": 0.23008,
+        "val_loss": 0.19996,
+        "train_project_mse": 0.00677,
+        "train_risk_bce": 0.22331
+      },
+      {
+        "epoch": 318,
+        "train_loss": 0.24925,
+        "val_loss": 0.20286,
+        "train_project_mse": 0.00761,
+        "train_risk_bce": 0.24164
+      },
+      {
+        "epoch": 319,
+        "train_loss": 0.26295,
+        "val_loss": 0.19711,
+        "train_project_mse": 0.00757,
+        "train_risk_bce": 0.25538
+      },
+      {
+        "epoch": 320,
+        "train_loss": 0.24164,
+        "val_loss": 0.24098,
+        "train_project_mse": 0.00695,
+        "train_risk_bce": 0.23469
+      },
+      {
+        "epoch": 321,
+        "train_loss": 0.26285,
+        "val_loss": 0.26774,
+        "train_project_mse": 0.00771,
+        "train_risk_bce": 0.25515
+      },
+      {
+        "epoch": 322,
+        "train_loss": 0.28442,
+        "val_loss": 0.23201,
+        "train_project_mse": 0.00885,
+        "train_risk_bce": 0.27558
+      },
+      {
+        "epoch": 323,
+        "train_loss": 0.26034,
+        "val_loss": 0.19665,
+        "train_project_mse": 0.00784,
+        "train_risk_bce": 0.2525
+      },
+      {
+        "epoch": 324,
+        "train_loss": 0.24338,
+        "val_loss": 0.19901,
+        "train_project_mse": 0.00686,
+        "train_risk_bce": 0.23652
+      },
+      {
+        "epoch": 325,
+        "train_loss": 0.25191,
+        "val_loss": 0.1966,
+        "train_project_mse": 0.00708,
+        "train_risk_bce": 0.24482
+      },
+      {
+        "epoch": 326,
+        "train_loss": 0.22809,
+        "val_loss": 0.22115,
+        "train_project_mse": 0.00704,
+        "train_risk_bce": 0.22105
+      },
+      {
+        "epoch": 327,
+        "train_loss": 0.23908,
+        "val_loss": 0.22682,
+        "train_project_mse": 0.00709,
+        "train_risk_bce": 0.23199
+      },
+      {
+        "epoch": 328,
+        "train_loss": 0.24806,
+        "val_loss": 0.20184,
+        "train_project_mse": 0.00722,
+        "train_risk_bce": 0.24084
+      },
+      {
+        "epoch": 329,
+        "train_loss": 0.23335,
+        "val_loss": 0.19792,
+        "train_project_mse": 0.00644,
+        "train_risk_bce": 0.22691
+      },
+      {
+        "epoch": 330,
+        "train_loss": 0.2341,
+        "val_loss": 0.1971,
+        "train_project_mse": 0.00722,
+        "train_risk_bce": 0.22687
+      },
+      {
+        "epoch": 331,
+        "train_loss": 0.2452,
+        "val_loss": 0.20761,
+        "train_project_mse": 0.00708,
+        "train_risk_bce": 0.23812
+      },
+      {
+        "epoch": 332,
+        "train_loss": 0.23006,
+        "val_loss": 0.21596,
+        "train_project_mse": 0.00626,
+        "train_risk_bce": 0.2238
+      },
+      {
+        "epoch": 333,
+        "train_loss": 0.2409,
+        "val_loss": 0.19975,
+        "train_project_mse": 0.00679,
+        "train_risk_bce": 0.23411
+      },
+      {
+        "epoch": 334,
+        "train_loss": 0.2336,
+        "val_loss": 0.19653,
+        "train_project_mse": 0.00668,
+        "train_risk_bce": 0.22692
+      }
+    ]
+  },
+  "regression_project_score": {
+    "validation": {
+      "n": 236,
+      "mae": 4.244,
+      "rmse": 5.202,
+      "r2": 0.8567,
+      "mean_error": -0.287
+    },
+    "test": {
+      "n": 234,
+      "mae": 4.071,
+      "rmse": 5.144,
+      "r2": 0.8421,
+      "mean_error": 0.93
+    }
+  },
+  "classification_dropout": {
+    "validation": {
+      "threshold": 0.69,
+      "f1_high_risk": 0.9457,
+      "precision_high_risk": 0.9385,
+      "recall_high_risk": 0.9531,
+      "roc_auc": 0.9909
+    },
+    "test": {
+      "threshold": 0.69,
+      "f1_high_risk": 0.8739,
+      "precision_high_risk": 0.9286,
+      "recall_high_risk": 0.8254,
+      "roc_auc": 0.9875
+    }
+  },
+  "gate_analysis": {
+    "per_week": [
+      {
+        "week": 1,
+        "mean_forget_all": 0.5337,
+        "mean_forget_observed": 0.5347,
+        "mean_forget_unobserved": 0.5122,
+        "mean_input_gate": 0.6358,
+        "mean_output_gate": 0.6328,
+        "observed_learners": 1914
+      },
+      {
+        "week": 2,
+        "mean_forget_all": 0.4915,
+        "mean_forget_observed": 0.493,
+        "mean_forget_unobserved": 0.4678,
+        "mean_input_gate": 0.7366,
+        "mean_output_gate": 0.7203,
+        "observed_learners": 1876
+      },
+      {
+        "week": 3,
+        "mean_forget_all": 0.4433,
+        "mean_forget_observed": 0.4456,
+        "mean_forget_unobserved": 0.422,
+        "mean_input_gate": 0.7602,
+        "mean_output_gate": 0.7266,
+        "observed_learners": 1811
+      },
+      {
+        "week": 4,
+        "mean_forget_all": 0.4646,
+        "mean_forget_observed": 0.4735,
+        "mean_forget_unobserved": 0.4164,
+        "mean_input_gate": 0.7033,
+        "mean_output_gate": 0.6707,
+        "observed_learners": 1689
+      },
+      {
+        "week": 5,
+        "mean_forget_all": 0.512,
+        "mean_forget_observed": 0.5345,
+        "mean_forget_unobserved": 0.4202,
+        "mean_input_gate": 0.6512,
+        "mean_output_gate": 0.6231,
+        "observed_learners": 1606
+      }
+    ]
+  },
+  "note_on_project_regression": "The regression is scored only on learners who sat the project. 414 of 2000 rows have no project score and 87.7 percent of those learners dropped out, so the test subset is the surviving cohort and its error is optimistic for the population the model would face in production."
+}

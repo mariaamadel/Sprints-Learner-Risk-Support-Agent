@@ -1,0 +1,224 @@
+{
+  "corpus": {
+    "sentences": 2505,
+    "tokens": 27599,
+    "unique_tokens": 361
+  },
+  "hyperparameters": {
+    "vector_size": 100,
+    "window": 5,
+    "min_count": 1,
+    "epochs": 60,
+    "sg": 1,
+    "fasttext_ngrams": "3 to 6",
+    "fasttext_buckets": 20000
+  },
+  "vocabulary": {
+    "word2vec": 361,
+    "fasttext": 361
+  },
+  "oov_probe": {
+    "terms_tested": [
+      "pytorchs",
+      "lstms",
+      "spacys",
+      "backprop",
+      "matplot",
+      "retreival",
+      "sentimentanalysis",
+      "wordtwovec"
+    ],
+    "word2vec_has": [],
+    "word2vec_missing": [
+      "pytorchs",
+      "lstms",
+      "spacys",
+      "backprop",
+      "matplot",
+      "retreival",
+      "sentimentanalysis",
+      "wordtwovec"
+    ],
+    "fasttext_has": [
+      "pytorchs",
+      "lstms",
+      "spacys",
+      "backprop",
+      "matplot",
+      "retreival",
+      "sentimentanalysis",
+      "wordtwovec"
+    ],
+    "fasttext_missing": [],
+    "note": "word2vec_missing means wv[term] raises KeyError. fasttext_missing means the same lookup failed after subword composition.",
+    "fasttext_neighbours_for_word2vec_oov": {
+      "pytorchs": [
+        "pytorch",
+        "python",
+        "tensors",
+        "behind",
+        "bit"
+      ],
+      "lstms": [
+        "lstm",
+        "gates",
+        "forget",
+        "gate",
+        "lecture"
+      ],
+      "spacys": [
+        "spacy",
+        "recognition",
+        "entity",
+        "named",
+        "pulls"
+      ],
+      "backprop": [
+        "backpropagation",
+        "implementation",
+        "background",
+        "gradients",
+        "lecture"
+      ]
+    }
+  },
+  "neighbours": {
+    "pytorch": {
+      "word2vec": [
+        "tensors",
+        "falling",
+        "bit",
+        "descent",
+        "behind"
+      ],
+      "fasttext": [
+        "tensors",
+        "python",
+        "behind",
+        "bit",
+        "generation"
+      ]
+    },
+    "lstm": {
+      "word2vec": [
+        "gates",
+        "forget",
+        "gate",
+        "explain",
+        "lecture"
+      ],
+      "fasttext": [
+        "gates",
+        "forget",
+        "gate",
+        "lecture",
+        "backpropagation"
+      ]
+    },
+    "spacy": {
+      "word2vec": [
+        "recognition",
+        "entity",
+        "named",
+        "pulls",
+        "names"
+      ],
+      "fasttext": [
+        "recognition",
+        "entity",
+        "named",
+        "pulls",
+        "rnn"
+      ]
+    },
+    "word2vec": {
+      "word2vec": [
+        "dense",
+        "trains",
+        "gensim",
+        "word",
+        "embeddings"
+      ],
+      "fasttext": [
+        "word",
+        "gensim",
+        "words",
+        "embeddings",
+        "text"
+      ]
+    },
+    "n8n": {
+      "word2vec": [
+        "workshop",
+        "automation",
+        "event",
+        "an",
+        "driven"
+      ],
+      "fasttext": [
+        "workshop",
+        "event",
+        "automation",
+        "workflow",
+        "http"
+      ]
+    },
+    "backpropagation": {
+      "word2vec": [
+        "lecture",
+        "lstm",
+        "forget",
+        "automation",
+        "tensors"
+      ],
+      "fasttext": [
+        "implementation",
+        "automation",
+        "escalation",
+        "gates",
+        "generation"
+      ]
+    },
+    "sql": {
+      "word2vec": [
+        "joins",
+        "advanced",
+        "inner",
+        "self",
+        "left"
+      ],
+      "fasttext": [
+        "joins",
+        "advanced",
+        "self",
+        "join",
+        "left"
+      ]
+    },
+    "pandas": {
+      "word2vec": [
+        "cleaning",
+        "data",
+        "teaches",
+        "handling",
+        "missing"
+      ],
+      "fasttext": [
+        "cleaning",
+        "data",
+        "handling",
+        "module",
+        "teaches"
+      ]
+    }
+  },
+  "models": {
+    "word2vec": "/workspace/sprints_capstone/models/word2vec.model",
+    "fasttext": "/workspace/sprints_capstone/models/fasttext.model"
+  },
+  "document_vectors": {
+    "documents": 2007,
+    "dimensions": 100,
+    "path": "/workspace/sprints_capstone/data/processed_embeddings.bin"
+  }
+}

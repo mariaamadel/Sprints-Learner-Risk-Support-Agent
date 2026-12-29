@@ -1,0 +1,290 @@
+{
+  "name": "Sprints Learner Success Agent",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "learner-query",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "learner-query-webhook",
+      "name": "Learner Query Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        -460,
+        300
+      ],
+      "notes": "Entry point. The LMS posts {query, learner_id} here."
+    },
+    {
+      "parameters": {
+        "jsCode": "const body = $input.first().json.body || $input.first().json;\nconst query = String(body.query || '').trim();\nconst learnerId = String(body.learner_id || '').trim();\nconst ticketId = body.ticket_id || ('TCK-' + Date.now().toString(36).toUpperCase());\nif (!query) { throw new Error('query is required'); }\nreturn [{ json: { query, learner_id: learnerId, ticket_id: ticketId } }];"
+      },
+      "id": "normalise-query",
+      "name": "Normalise Query",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -240,
+        300
+      ],
+      "notes": "Trim and validate. Rejects an empty query before any model work."
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/nlp/extract",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ query: $json.query }) }}",
+        "options": {
+          "timeout": 10000
+        }
+      },
+      "id": "extract-entities-and-sentiment",
+      "name": "Extract Entities and Sentiment",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -20,
+        300
+      ],
+      "notes": "spaCy NER plus TextBlob sentiment. One hop so the workflow never reimplements either."
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/rag/retrieve",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ query: $('Normalise Query').item.json.query, module_hint: ($json.entities.module_names[0] || null) }) }}",
+        "options": {
+          "timeout": 10000
+        }
+      },
+      "id": "retrieve-curriculum-context",
+      "name": "Retrieve Curriculum Context",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        200,
+        300
+      ],
+      "notes": "TF-IDF retrieval over the curriculum knowledge base. This is the R in RAG."
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/generate",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ query: $('Normalise Query').item.json.query, hits: $json.hits, entities: $('Extract Entities and Sentiment').item.json.entities, learner_id: $('Normalise Query').item.json.learner_id }) }}",
+        "options": {
+          "timeout": 10000
+        }
+      },
+      "id": "generate-answer",
+      "name": "Generate Answer",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        420,
+        300
+      ],
+      "notes": "Deterministic extractive stand-in. No model API key exists in this build."
+    },
+    {
+      "parameters": {
+        "jsCode": "const sentiment = $('Extract Entities and Sentiment').item.json.sentiment;\nconst entities = $('Extract Entities and Sentiment').item.json.entities;\nconst polarity = Number(sentiment.polarity || 0);\nconst churn = (sentiment.churn_markers || []);\nconst blocked = (sentiment.blocked_markers || []);\nconst module = (entities.module_names || [])[0] || null;\nlet destination = 'self_serve';\nlet priority = 'low';\nlet reason = 'no_module_recognised';\nif (churn.length) {\n  destination = 'human_operator'; priority = 'urgent';\n  reason = 'churn_signal:' + churn[0];\n} else if (polarity <= -0.35) {\n  destination = 'human_operator'; priority = 'high';\n  reason = 'strongly_negative_sentiment';\n} else if (polarity <= -0.1 && blocked.length) {\n  destination = 'human_operator'; priority = 'high';\n  reason = 'negative_and_blocked:' + blocked[0];\n} else if (module) {\n  destination = 'ta_queue'; priority = 'normal';\n  reason = 'curriculum_question:' + module;\n}\nreturn [{ json: {\n  ticket_id: $('Normalise Query').item.json.ticket_id,\n  learner_id: $('Normalise Query').item.json.learner_id,\n  query: $('Normalise Query').item.json.query,\n  answer: $('Generate Answer').item.json.answer,\n  generator: $('Generate Answer').item.json.generator,\n  modules: entities.module_names || [],\n  dates: entities.date_strings || [],\n  polarity, destination, priority, reason,\n  human_review_required: destination === 'human_operator'\n} }];"
+      },
+      "id": "deliberative-routing",
+      "name": "Deliberative Routing",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        640,
+        300
+      ],
+      "notes": "Same decision order as src/learner_success/agent/router.py, kept in one place per side."
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "version": 2
+          },
+          "conditions": [
+            {
+              "leftValue": "={{ $json.human_review_required }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        }
+      },
+      "id": "escalate-to-human?",
+      "name": "Escalate To Human?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        860,
+        300
+      ],
+      "notes": "The escalation branch the brief asks for."
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/escalate",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ ticket_id: $json.ticket_id, route: { destination: $json.destination, priority: $json.priority, reason: $json.reason } }) }}",
+        "options": {
+          "timeout": 10000
+        }
+      },
+      "id": "write-escalation",
+      "name": "Write Escalation",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1080,
+        180
+      ],
+      "notes": "Persists the escalation to support_tickets. In production this node is also where the Slack or email notification goes."
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify($('Deliberative Routing').item.json) }}"
+      },
+      "id": "respond-to-learner",
+      "name": "Respond To Learner",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1,
+      "position": [
+        1300,
+        300
+      ],
+      "notes": "Always returns the routing decision plus the answer."
+    }
+  ],
+  "connections": {
+    "Learner Query Webhook": {
+      "main": [
+        [
+          {
+            "node": "Normalise Query",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Normalise Query": {
+      "main": [
+        [
+          {
+            "node": "Extract Entities and Sentiment",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract Entities and Sentiment": {
+      "main": [
+        [
+          {
+            "node": "Retrieve Curriculum Context",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Retrieve Curriculum Context": {
+      "main": [
+        [
+          {
+            "node": "Generate Answer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Generate Answer": {
+      "main": [
+        [
+          {
+            "node": "Deliberative Routing",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Deliberative Routing": {
+      "main": [
+        [
+          {
+            "node": "Escalate To Human?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Escalate To Human?": {
+      "main": [
+        [
+          {
+            "node": "Write Escalation",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Respond To Learner",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Write Escalation": {
+      "main": [
+        [
+          {
+            "node": "Respond To Learner",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "meta": {
+    "instanceId": "sprints-capstone-local",
+    "description": "RAG backbone for the learner success agent. Webhook in, NLP and retrieval over HTTP, deterministic generation stand-in, deliberative routing, escalation branch."
+  },
+  "tags": [
+    {
+      "name": "sprints-capstone"
+    }
+  ]
+}

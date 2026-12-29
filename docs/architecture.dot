@@ -1,0 +1,46 @@
+digraph architecture {
+  graph [rankdir=LR, fontname="Helvetica", nodesep=0.4, ranksep=0.55, bgcolor="white"];
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=9, color="#8899a6", fillcolor="#eef3f7"];
+  edge [color="#667788", fontsize=8];
+
+  subgraph cluster_s1 { label="Sprint 1  data and SQL"; style=dashed; color="#aab8c2"; fontsize=9;
+    csv  [label="sprints_learner_data.csv\n2,000 rows"];
+    clean[label="pandas cleaning\n+ city imputation"];
+    sql  [label="SQLite schema\n14 documented queries"];
+  }
+  subgraph cluster_s2 { label="Sprint 2  supervised"; style=dashed; color="#aab8c2"; fontsize=9;
+    feats [label="39 engineered features\nincl. missingness flags"];
+    risk  [label="feed-forward classifier\nHigh Risk / Low Risk"];
+  }
+  subgraph cluster_s3 { label="Sprint 3  sequence"; style=dashed; color="#aab8c2"; fontsize=9;
+    lstm  [label="LSTM over 5 weeks\nforget gate exposed"];
+  }
+  subgraph cluster_s4 { label="Sprint 4  NLP and agent"; style=dashed; color="#aab8c2"; fontsize=9;
+    ner    [label="spaCy + curriculum ruler\nmodule names and dates"];
+    senti  [label="TextBlob sentiment\n+ churn markers"];
+    w2v    [label="Word2Vec / FastText\nembeddings"];
+    rag    [label="TF-IDF retrieval\ncurriculum knowledge base"];
+    route  [label="deliberative router"];
+  }
+  subgraph cluster_ops { label="Runtime"; style=dashed; color="#aab8c2"; fontsize=9;
+    n8n  [label="n8n workflow\nwebhook to routing", fillcolor="#f6efe6"];
+    svc  [label="HTTP agent service\n7 endpoints", fillcolor="#f6efe6"];
+  }
+  out [label="answer + route\nwritten to support_tickets", fillcolor="#e8f0e8"];
+
+  csv -> clean -> feats;
+  clean -> sql;
+  feats -> risk -> lstm;
+  csv -> ner;
+  csv -> senti;
+  csv -> w2v;
+  sql -> rag;
+  ner -> route;
+  senti -> route;
+  rag -> route;
+  risk -> route [style=dashed];
+  n8n -> svc;
+  svc -> ner; svc -> senti; svc -> rag;
+  route -> out;
+  n8n -> out [style=dashed, xlabel="escalate"];
+}

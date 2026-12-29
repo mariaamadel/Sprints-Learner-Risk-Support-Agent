@@ -1,0 +1,2054 @@
+Sprint one covers practical data analytics with SQL and Python.
+Learners write relational queries, join tables and aggregate grades.
+The pandas data cleaning module teaches handling of missing values and type repair.
+Matplotlib visualization session turns learner records into dropout charts.
+SQL Advanced joins covers inner, left and self joins across learner tables.
+Sprint two introduces machine learning with PyTorch tensors.
+The gradient descent module walks through loss surfaces and learning rates.
+Feed-forward neural networks classify learners by engagement features.
+The backpropagation lecture derives gradients through the chain rule.
+Learners train supervised classifiers and read precision and recall.
+Sprint three covers deep learning sequences.
+The LSTM forget gates lecture explains how a cell keeps or discards history.
+The RNN sequence modeling week builds recurrent networks over quiz histories.
+Sequence models predict final project outcomes from weekly quiz scores.
+Sprint four covers natural language processing and generative AI.
+The NLTK preprocessing module covers tokenization, stop words and stemming.
+spaCy Named Entity Recognition pulls module names and dates out of feedback.
+Gensim Word2Vec trains dense word embeddings on the curriculum text.
+TextBlob sentiment analysis scores learner feedback for escalation.
+The n8n automation workshop builds an event driven workflow over HTTP.
+Prompt engineering covers retrieval grounded answers and refusal behaviour.
+The Retrieval-Augmented Generation session wires retrieval into generation.
+SQL Advanced joins sits in sprint 1 of the AI and Machine Learning track.
+Learners raise questions about SQL Advanced joins in the forum during week 1.
+pandas data cleaning sits in sprint 1 of the AI and Machine Learning track.
+Learners raise questions about pandas data cleaning in the forum during week 1.
+Matplotlib visualization sits in sprint 1 of the AI and Machine Learning track.
+Learners raise questions about Matplotlib visualization in the forum during week 2.
+PyTorch tensors sits in sprint 2 of the AI and Machine Learning track.
+Learners raise questions about PyTorch tensors in the forum during week 3.
+feed-forward neural networks sits in sprint 2 of the AI and Machine Learning track.
+Learners raise questions about feed-forward neural networks in the forum during week 3.
+gradient descent sits in sprint 2 of the AI and Machine Learning track.
+Learners raise questions about gradient descent in the forum during week 3.
+backpropagation sits in sprint 2 of the AI and Machine Learning track.
+Learners raise questions about backpropagation in the forum during week 3.
+LSTM forget gates sits in sprint 3 of the AI and Machine Learning track.
+Learners raise questions about LSTM forget gates in the forum during week 4.
+RNN sequence modeling sits in sprint 3 of the AI and Machine Learning track.
+Learners raise questions about RNN sequence modeling in the forum during week 4.
+TextBlob sentiment analysis sits in sprint 4 of the AI and Machine Learning track.
+Learners raise questions about TextBlob sentiment analysis in the forum during week 5.
+Gensim Word2Vec sits in sprint 4 of the AI and Machine Learning track.
+Learners raise questions about Gensim Word2Vec in the forum during week 5.
+prompt engineering sits in sprint 4 of the AI and Machine Learning track.
+Learners raise questions about prompt engineering in the forum during week 5.
+NLTK preprocessing sits in sprint 4 of the AI and Machine Learning track.
+Learners raise questions about NLTK preprocessing in the forum during week 5.
+n8n automation sits in sprint 4 of the AI and Machine Learning track.
+Learners raise questions about n8n automation in the forum during week 5.
+Retrieval-Augmented Generation sits in sprint 4 of the AI and Machine Learning track.
+Learners raise questions about Retrieval-Augmented Generation in the forum during week 5.
+spaCy Named Entity Recognition sits in sprint 4 of the AI and Machine Learning track.
+Learners raise questions about spaCy Named Entity Recognition in the forum during week 5.
+I am struggling a bit with PyTorch tensors. The module on Oct 12 was too fast for me.
+Loved the SQL Advanced joins session! Great instructor.
+I can't keep up with the math in Week 2. Thinking of quitting.
+Where is the submission link for the pandas assignment due on Nov 5?
+The gradient descent math is very confusing, I am completely lost.
+Can someone explain the forget gate in LSTM? The lecture from last Tuesday was cut off.
+Really enjoying the generative AI concepts.
+Internet issues in my area made me miss the deadline for Sprint 1.
+Are we allowed to use spaCy instead of NLTK for the upcoming project?
+The jump from traditional ML to Deep Learning is huge. I need help.
+I was sick for week 1 but caught up. The Matplotlib viz session on the 14th was very clear.
+I don't think this bootcamp is for me, the pace is just too fast.
+Outstanding course! Gensim Word2Vec explanation was perfect.
+Could we get more examples on handling missing data with pandas?
+When are the final project grades being released?
+I lost my laptop and cannot continue the program.
+n8n workflow is failing on the HTTP node, any tips? Ticket submitted on Nov 22nd.
+Slowly getting the hang of it, TextBlob makes sentiment analysis so easy.
+This is the worst experience, none of the code from the notebook works.
+Good material but the Jupyter notebook server keeps crashing for me.
+I missed week 3 due to a power outage in Giza, but I reviewed the recordings.
+The supervised learning sprint was excellent. Ready to move onto sequences.
+Dropping out. The curriculum requires more statistics background than I currently have.
+Can we get an extension on the Capstone? The RAG implementation is taking a while.
+Falling behind a bit on PyTorch, but the TAs have been very helpful.
+Could we get more examples on the gradient descent module before Nov 16?
+I missed the deadline on Nov 9 because the gradient descent module took too long.
+Loved spaCy Named Entity Recognition! The recording from Oct 12 is excellent.
+Feed-forward neural networks on Oct 12 was very clear, thank you.
+I am completely lost in the Matplotlib visualization session. The session on Oct 14 was too fast.
+I missed the backpropagation lecture on Sunday, is there a recording?
+Loved TextBlob sentiment analysis! The recording from yesterday is excellent.
+I missed the deadline on yesterday because feed-forward neural networks took too long.
+My notebook crashed during TextBlob sentiment analysis on Nov 5, any tips?
+Really enjoying the backpropagation lecture, the examples from Oct 26 helped a lot.
+Gensim Word2Vec finally makes sense after the lab on Nov 5.
+Can someone share the slides for the RNN sequence modeling week from Nov 5?
+TextBlob sentiment analysis finally makes sense after the lab on yesterday.
+Great instructor for the backpropagation lecture. I finished the assignment due on Nov 5 early.
+The jump to the gradient descent module is huge. I needed help on Oct 12 and got none.
+The pandas data cleaning module finally makes sense after the lab on Oct 26.
+Really enjoying feed-forward neural networks, the examples from Nov 16 helped a lot.
+PyTorch tensors finally makes sense after the lab on last Tuesday.
+The Matplotlib visualization session is very confusing and I failed the quiz on Oct 12.
+The TAs explained the RNN sequence modeling week very well on Nov 22.
+The jump to the RNN sequence modeling week is huge. I needed help on Oct 12 and got none.
+The pandas data cleaning module finally makes sense after the lab on Oct 26.
+The TAs explained the NLTK preprocessing module very well on Oct 14.
+Really enjoying TextBlob sentiment analysis, the examples from Oct 19 helped a lot.
+I am completely lost in SQL Advanced joins. The session on Oct 14 was too fast.
+Loved the backpropagation lecture! The recording from Oct 5 is excellent.
+Where is the submission link for the the gradient descent module assignment due on Oct 5?
+I missed the deadline on Nov 16 because the n8n automation workshop took too long.
+Where is the submission link for the Gensim Word2Vec assignment due on last Monday?
+Where is the submission link for the the NLTK preprocessing module assignment due on Dec 7?
+Where is the submission link for the the Retrieval-Augmented Generation session assignment due on last Tuesday?
+Feed-forward neural networks is very confusing and I failed the quiz on yesterday.
+I missed the Matplotlib visualization session on last Tuesday, is there a recording?
+The TAs explained TextBlob sentiment analysis very well on Dec 7.
+I missed prompt engineering on Nov 2, is there a recording?
+Great instructor for prompt engineering. I finished the assignment due on yesterday early.
+Where is the submission link for the the backpropagation lecture assignment due on yesterday?
+How many attempts do we get on the LSTM forget gates quiz that opens on Sunday?
+The RNN sequence modeling week is very confusing and I failed the quiz on yesterday.
+The jump to PyTorch tensors is huge. I needed help on Nov 5 and got none.
+My notebook crashed during spaCy Named Entity Recognition on Nov 5, any tips?
+Gensim Word2Vec on Nov 16 was very clear, thank you.
+The jump to spaCy Named Entity Recognition is huge. I needed help on Nov 30 and got none.
+I cannot keep up since the backpropagation lecture on Nov 22. Thinking of quitting.
+Could we get more examples on the NLTK preprocessing module before Oct 14?
+I am completely lost in the Matplotlib visualization session. The session on Oct 5 was too fast.
+The TAs explained the Retrieval-Augmented Generation session very well on Nov 2.
+Is the NLTK preprocessing module required for the project we submit on Nov 16?
+How many attempts do we get on the SQL Advanced joins quiz that opens on Dec 7?
+The TAs explained the n8n automation workshop very well on Nov 22.
+The gradient descent module finally makes sense after the lab on Oct 14.
+How many attempts do we get on the spaCy Named Entity Recognition quiz that opens on Sunday?
+Where is the submission link for the the backpropagation lecture assignment due on last Monday?
+The Matplotlib visualization session finally makes sense after the lab on Sunday.
+The gradient descent module on Oct 12 was very clear, thank you.
+Could we get more examples on spaCy Named Entity Recognition before Dec 7?
+Is the gradient descent module required for the project we submit on Nov 2?
+My notebook crashed during the RNN sequence modeling week on Nov 5, any tips?
+My notebook crashed during Gensim Word2Vec on last Tuesday, any tips?
+Is the backpropagation lecture required for the project we submit on Sunday?
+The TAs explained LSTM forget gates very well on last Tuesday.
+TextBlob sentiment analysis on Nov 16 was very clear, thank you.
+Can someone share the slides for the RNN sequence modeling week from Oct 19?
+LSTM forget gates is very confusing and I failed the quiz on Nov 9.
+The TAs explained the RNN sequence modeling week very well on Nov 5.
+Loved the n8n automation workshop! The recording from Dec 7 is excellent.
+The NLTK preprocessing module on Oct 19 was very clear, thank you.
+Is TextBlob sentiment analysis required for the project we submit on Oct 12?
+Loved the pandas data cleaning module! The recording from Oct 19 is excellent.
+SQL Advanced joins finally makes sense after the lab on Oct 5.
+How many attempts do we get on the spaCy Named Entity Recognition quiz that opens on Nov 2?
+Feed-forward neural networks finally makes sense after the lab on Dec 7.
+Loved SQL Advanced joins! The recording from Nov 22 is excellent.
+How many attempts do we get on the SQL Advanced joins quiz that opens on last Monday?
+Is the NLTK preprocessing module required for the project we submit on Dec 7?
+I missed TextBlob sentiment analysis on last Tuesday, is there a recording?
+Prompt engineering on Nov 30 was very clear, thank you.
+Loved feed-forward neural networks! The recording from last Monday is excellent.
+The TAs explained LSTM forget gates very well on Nov 9.
+Can someone share the slides for SQL Advanced joins from yesterday?
+Great instructor for Gensim Word2Vec. I finished the assignment due on yesterday early.
+Really enjoying feed-forward neural networks, the examples from Oct 5 helped a lot.
+I missed the deadline on Nov 22 because the Matplotlib visualization session took too long.
+I missed PyTorch tensors on Nov 16, is there a recording?
+Really enjoying TextBlob sentiment analysis, the examples from yesterday helped a lot.
+How many attempts do we get on the the Matplotlib visualization session quiz that opens on Nov 30?
+I missed SQL Advanced joins on Nov 2, is there a recording?
+I missed TextBlob sentiment analysis on Nov 2, is there a recording?
+Gensim Word2Vec is very confusing and I failed the quiz on Nov 16.
+Gensim Word2Vec on Nov 2 was very clear, thank you.
+Can someone share the slides for feed-forward neural networks from Nov 30?
+Great instructor for prompt engineering. I finished the assignment due on last Monday early.
+The gradient descent module finally makes sense after the lab on Nov 22.
+The TAs explained the n8n automation workshop very well on Dec 7.
+Is TextBlob sentiment analysis required for the project we submit on Sunday?
+Loved the NLTK preprocessing module! The recording from yesterday is excellent.
+I had internet problems on Oct 26 and missed the gradient descent module.
+Loved the backpropagation lecture! The recording from Oct 14 is excellent.
+My notebook crashed during LSTM forget gates on Oct 14, any tips?
+I missed the gradient descent module on Nov 30, is there a recording?
+Loved the n8n automation workshop! The recording from Oct 26 is excellent.
+Loved SQL Advanced joins! The recording from last Tuesday is excellent.
+Is the n8n automation workshop required for the project we submit on Nov 16?
+The Matplotlib visualization session on Nov 9 was very clear, thank you.
+Feed-forward neural networks finally makes sense after the lab on Nov 16.
+Can someone share the slides for spaCy Named Entity Recognition from Oct 26?
+How many attempts do we get on the PyTorch tensors quiz that opens on Nov 30?
+Loved the RNN sequence modeling week! The recording from last Tuesday is excellent.
+Where is the submission link for the prompt engineering assignment due on Nov 2?
+The TAs explained LSTM forget gates very well on yesterday.
+Really enjoying spaCy Named Entity Recognition, the examples from Nov 22 helped a lot.
+Really enjoying the Retrieval-Augmented Generation session, the examples from Oct 19 helped a lot.
+Really enjoying PyTorch tensors, the examples from Oct 14 helped a lot.
+I had internet problems on last Tuesday and missed LSTM forget gates.
+None of the code from spaCy Named Entity Recognition works for me, and support has not answered since Oct 19.
+Loved the RNN sequence modeling week! The recording from Nov 30 is excellent.
+The TAs explained TextBlob sentiment analysis very well on Nov 30.
+The jump to Gensim Word2Vec is huge. I needed help on last Tuesday and got none.
+Loved LSTM forget gates! The recording from Dec 7 is excellent.
+Really enjoying the Matplotlib visualization session, the examples from Oct 26 helped a lot.
+None of the code from the n8n automation workshop works for me, and support has not answered since Nov 22.
+Is Gensim Word2Vec required for the project we submit on last Monday?
+My notebook crashed during prompt engineering on last Monday, any tips?
+How many attempts do we get on the TextBlob sentiment analysis quiz that opens on last Tuesday?
+I had internet problems on Nov 30 and missed the backpropagation lecture.
+Can someone share the slides for spaCy Named Entity Recognition from Nov 16?
+I missed the Matplotlib visualization session on Nov 5, is there a recording?
+Can someone share the slides for feed-forward neural networks from yesterday?
+Loved prompt engineering! The recording from Oct 14 is excellent.
+Loved the RNN sequence modeling week! The recording from Nov 22 is excellent.
+I missed spaCy Named Entity Recognition on Nov 5, is there a recording?
+Where is the submission link for the prompt engineering assignment due on Nov 22?
+Could we get more examples on the NLTK preprocessing module before Nov 30?
+Could we get more examples on the n8n automation workshop before Oct 19?
+Where is the submission link for the TextBlob sentiment analysis assignment due on Oct 12?
+Could we get more examples on the NLTK preprocessing module before Oct 5?
+Where is the submission link for the the NLTK preprocessing module assignment due on Oct 19?
+Where is the submission link for the the Retrieval-Augmented Generation session assignment due on Oct 26?
+Where is the submission link for the the gradient descent module assignment due on yesterday?
+My notebook crashed during the Matplotlib visualization session on last Tuesday, any tips?
+My notebook crashed during the Retrieval-Augmented Generation session on last Monday, any tips?
+Can someone share the slides for LSTM forget gates from Sunday?
+Is the Matplotlib visualization session required for the project we submit on Nov 5?
+The jump to the pandas data cleaning module is huge. I needed help on yesterday and got none.
+The RNN sequence modeling week on Nov 16 was very clear, thank you.
+The backpropagation lecture on yesterday was very clear, thank you.
+Really enjoying SQL Advanced joins, the examples from last Tuesday helped a lot.
+How many attempts do we get on the the n8n automation workshop quiz that opens on last Tuesday?
+Feed-forward neural networks finally makes sense after the lab on Oct 14.
+I had internet problems on last Tuesday and missed prompt engineering.
+Is SQL Advanced joins required for the project we submit on Nov 30?
+Where is the submission link for the the RNN sequence modeling week assignment due on Nov 22?
+PyTorch tensors finally makes sense after the lab on Oct 12.
+The n8n automation workshop finally makes sense after the lab on Nov 22.
+I cannot keep up since the Retrieval-Augmented Generation session on Nov 5. Thinking of quitting.
+Great instructor for prompt engineering. I finished the assignment due on Nov 16 early.
+Could we get more examples on the Retrieval-Augmented Generation session before Nov 22?
+My notebook crashed during spaCy Named Entity Recognition on Oct 19, any tips?
+Can someone share the slides for the gradient descent module from Oct 19?
+Loved LSTM forget gates! The recording from Nov 5 is excellent.
+Is the n8n automation workshop required for the project we submit on Oct 12?
+I cannot keep up since spaCy Named Entity Recognition on Sunday. Thinking of quitting.
+Great instructor for the n8n automation workshop. I finished the assignment due on Oct 12 early.
+SQL Advanced joins finally makes sense after the lab on Nov 16.
+Could we get more examples on the n8n automation workshop before Nov 30?
+How many attempts do we get on the the gradient descent module quiz that opens on Oct 19?
+The TAs explained the n8n automation workshop very well on Sunday.
+The jump to feed-forward neural networks is huge. I needed help on Dec 7 and got none.
+Could we get more examples on Gensim Word2Vec before Dec 7?
+The TAs explained the n8n automation workshop very well on yesterday.
+I missed the RNN sequence modeling week on Oct 12, is there a recording?
+My notebook crashed during prompt engineering on Nov 2, any tips?
+Really enjoying TextBlob sentiment analysis, the examples from Nov 2 helped a lot.
+Loved the pandas data cleaning module! The recording from Nov 5 is excellent.
+I missed spaCy Named Entity Recognition on Oct 19, is there a recording?
+SpaCy Named Entity Recognition on Oct 5 was very clear, thank you.
+The jump to PyTorch tensors is huge. I needed help on Oct 14 and got none.
+How many attempts do we get on the the pandas data cleaning module quiz that opens on Oct 26?
+How many attempts do we get on the prompt engineering quiz that opens on Oct 14?
+Great instructor for feed-forward neural networks. I finished the assignment due on yesterday early.
+Great instructor for SQL Advanced joins. I finished the assignment due on Nov 16 early.
+Could we get more examples on the Retrieval-Augmented Generation session before Nov 16?
+The jump to the n8n automation workshop is huge. I needed help on Sunday and got none.
+I cannot keep up since the n8n automation workshop on Nov 9. Thinking of quitting.
+Great instructor for TextBlob sentiment analysis. I finished the assignment due on Nov 16 early.
+None of the code from the n8n automation workshop works for me, and support has not answered since last Tuesday.
+None of the code from the pandas data cleaning module works for me, and support has not answered since Oct 26.
+The jump to the backpropagation lecture is huge. I needed help on yesterday and got none.
+I cannot keep up since SQL Advanced joins on Nov 9. Thinking of quitting.
+Could we get more examples on spaCy Named Entity Recognition before Oct 12?
+I missed TextBlob sentiment analysis on Sunday, is there a recording?
+I am completely lost in PyTorch tensors. The session on Nov 16 was too fast.
+The Retrieval-Augmented Generation session on Oct 26 was very clear, thank you.
+The TAs explained the backpropagation lecture very well on last Tuesday.
+Really enjoying prompt engineering, the examples from Dec 7 helped a lot.
+How many attempts do we get on the the NLTK preprocessing module quiz that opens on Oct 12?
+The Retrieval-Augmented Generation session finally makes sense after the lab on last Monday.
+Really enjoying the backpropagation lecture, the examples from Oct 5 helped a lot.
+Is the n8n automation workshop required for the project we submit on Nov 16?
+I had internet problems on Nov 16 and missed PyTorch tensors.
+Where is the submission link for the SQL Advanced joins assignment due on Sunday?
+My notebook crashed during prompt engineering on Oct 14, any tips?
+I cannot keep up since feed-forward neural networks on Sunday. Thinking of quitting.
+Can someone share the slides for TextBlob sentiment analysis from Oct 14?
+Can someone share the slides for spaCy Named Entity Recognition from Oct 14?
+Great instructor for TextBlob sentiment analysis. I finished the assignment due on Nov 9 early.
+Loved the pandas data cleaning module! The recording from last Tuesday is excellent.
+My notebook crashed during the Matplotlib visualization session on Oct 14, any tips?
+Is PyTorch tensors required for the project we submit on Nov 16?
+I missed the deadline on Nov 16 because TextBlob sentiment analysis took too long.
+The TAs explained the gradient descent module very well on Nov 9.
+The TAs explained the NLTK preprocessing module very well on Nov 9.
+How many attempts do we get on the TextBlob sentiment analysis quiz that opens on Oct 12?
+I missed the NLTK preprocessing module on last Tuesday, is there a recording?
+The n8n automation workshop on last Tuesday was very clear, thank you.
+Loved spaCy Named Entity Recognition! The recording from last Tuesday is excellent.
+SQL Advanced joins on Nov 9 was very clear, thank you.
+The backpropagation lecture is very confusing and I failed the quiz on Oct 26.
+None of the code from Gensim Word2Vec works for me, and support has not answered since Dec 7.
+Really enjoying the n8n automation workshop, the examples from yesterday helped a lot.
+None of the code from the NLTK preprocessing module works for me, and support has not answered since Oct 14.
+Great instructor for the gradient descent module. I finished the assignment due on Nov 16 early.
+I missed feed-forward neural networks on Oct 5, is there a recording?
+I missed TextBlob sentiment analysis on Oct 19, is there a recording?
+Is the pandas data cleaning module required for the project we submit on Oct 26?
+LSTM forget gates finally makes sense after the lab on Nov 16.
+Loved TextBlob sentiment analysis! The recording from last Monday is excellent.
+I am completely lost in the RNN sequence modeling week. The session on Dec 7 was too fast.
+I missed feed-forward neural networks on Dec 7, is there a recording?
+I cannot keep up since prompt engineering on Oct 14. Thinking of quitting.
+I had internet problems on Oct 26 and missed the RNN sequence modeling week.
+SQL Advanced joins finally makes sense after the lab on Oct 14.
+The RNN sequence modeling week finally makes sense after the lab on yesterday.
+Really enjoying LSTM forget gates, the examples from Nov 9 helped a lot.
+How many attempts do we get on the spaCy Named Entity Recognition quiz that opens on Nov 9?
+I missed Gensim Word2Vec on Oct 19, is there a recording?
+Loved Gensim Word2Vec! The recording from Oct 26 is excellent.
+The Matplotlib visualization session on yesterday was very clear, thank you.
+The TAs explained TextBlob sentiment analysis very well on Sunday.
+I cannot keep up since prompt engineering on yesterday. Thinking of quitting.
+I cannot keep up since feed-forward neural networks on yesterday. Thinking of quitting.
+Could we get more examples on the backpropagation lecture before last Monday?
+SpaCy Named Entity Recognition finally makes sense after the lab on Oct 12.
+Loved the Retrieval-Augmented Generation session! The recording from Sunday is excellent.
+Really enjoying LSTM forget gates, the examples from Oct 5 helped a lot.
+Loved PyTorch tensors! The recording from Dec 7 is excellent.
+Can someone share the slides for spaCy Named Entity Recognition from Nov 2?
+SQL Advanced joins finally makes sense after the lab on yesterday.
+SQL Advanced joins on Nov 5 was very clear, thank you.
+I am completely lost in the pandas data cleaning module. The session on Oct 19 was too fast.
+The TAs explained TextBlob sentiment analysis very well on Nov 16.
+Loved SQL Advanced joins! The recording from Oct 26 is excellent.
+The gradient descent module on last Monday was very clear, thank you.
+The Retrieval-Augmented Generation session finally makes sense after the lab on Oct 14.
+I had internet problems on Nov 9 and missed Gensim Word2Vec.
+None of the code from the gradient descent module works for me, and support has not answered since Nov 5.
+I cannot keep up since Gensim Word2Vec on Nov 5. Thinking of quitting.
+The RNN sequence modeling week on Oct 14 was very clear, thank you.
+The TAs explained the NLTK preprocessing module very well on Nov 22.
+The backpropagation lecture on Nov 22 was very clear, thank you.
+I missed the deadline on last Monday because the Retrieval-Augmented Generation session took too long.
+Is feed-forward neural networks required for the project we submit on Nov 5?
+Is the backpropagation lecture required for the project we submit on Oct 12?
+The gradient descent module on Nov 30 was very clear, thank you.
+The TAs explained the gradient descent module very well on Nov 2.
+None of the code from SQL Advanced joins works for me, and support has not answered since Nov 2.
+The RNN sequence modeling week finally makes sense after the lab on Nov 16.
+Feed-forward neural networks finally makes sense after the lab on Oct 5.
+I am completely lost in SQL Advanced joins. The session on Nov 16 was too fast.
+Could we get more examples on the n8n automation workshop before Oct 14?
+I am completely lost in the Retrieval-Augmented Generation session. The session on Nov 5 was too fast.
+Really enjoying the NLTK preprocessing module, the examples from Nov 2 helped a lot.
+Where is the submission link for the LSTM forget gates assignment due on Oct 12?
+Loved the backpropagation lecture! The recording from last Monday is excellent.
+Loved PyTorch tensors! The recording from Oct 26 is excellent.
+Great instructor for the pandas data cleaning module. I finished the assignment due on Oct 19 early.
+I had internet problems on Nov 9 and missed spaCy Named Entity Recognition.
+Can someone share the slides for spaCy Named Entity Recognition from Oct 26?
+Where is the submission link for the SQL Advanced joins assignment due on Nov 16?
+Really enjoying the Retrieval-Augmented Generation session, the examples from Nov 30 helped a lot.
+Loved Gensim Word2Vec! The recording from Oct 26 is excellent.
+I had internet problems on Oct 5 and missed the NLTK preprocessing module.
+I am completely lost in feed-forward neural networks. The session on Nov 2 was too fast.
+I am completely lost in the gradient descent module. The session on Nov 9 was too fast.
+Great instructor for the backpropagation lecture. I finished the assignment due on Oct 19 early.
+TextBlob sentiment analysis finally makes sense after the lab on Sunday.
+PyTorch tensors finally makes sense after the lab on Oct 12.
+Can someone share the slides for the NLTK preprocessing module from Oct 26?
+I am completely lost in TextBlob sentiment analysis. The session on Nov 16 was too fast.
+The NLTK preprocessing module finally makes sense after the lab on Nov 9.
+Loved the pandas data cleaning module! The recording from Oct 19 is excellent.
+The TAs explained the backpropagation lecture very well on Nov 16.
+Is spaCy Named Entity Recognition required for the project we submit on last Tuesday?
+The pandas data cleaning module is very confusing and I failed the quiz on last Tuesday.
+Is the NLTK preprocessing module required for the project we submit on Oct 5?
+How many attempts do we get on the the gradient descent module quiz that opens on Oct 12?
+The jump to the Matplotlib visualization session is huge. I needed help on Oct 12 and got none.
+I missed SQL Advanced joins on Nov 2, is there a recording?
+My notebook crashed during the pandas data cleaning module on Oct 26, any tips?
+My notebook crashed during TextBlob sentiment analysis on Nov 5, any tips?
+I had internet problems on Oct 5 and missed the Matplotlib visualization session.
+Really enjoying the RNN sequence modeling week, the examples from Nov 22 helped a lot.
+Loved the gradient descent module! The recording from Nov 22 is excellent.
+I missed the RNN sequence modeling week on Nov 5, is there a recording?
+Really enjoying the Matplotlib visualization session, the examples from last Tuesday helped a lot.
+Great instructor for the pandas data cleaning module. I finished the assignment due on Nov 30 early.
+Could we get more examples on the Retrieval-Augmented Generation session before Dec 7?
+None of the code from prompt engineering works for me, and support has not answered since Dec 7.
+LSTM forget gates on Dec 7 was very clear, thank you.
+I had internet problems on Oct 14 and missed LSTM forget gates.
+Great instructor for the RNN sequence modeling week. I finished the assignment due on yesterday early.
+Really enjoying the RNN sequence modeling week, the examples from Nov 5 helped a lot.
+The jump to the backpropagation lecture is huge. I needed help on Oct 12 and got none.
+Great instructor for PyTorch tensors. I finished the assignment due on Nov 22 early.
+None of the code from the Retrieval-Augmented Generation session works for me, and support has not answered since Oct 19.
+I missed TextBlob sentiment analysis on Sunday, is there a recording?
+My notebook crashed during Gensim Word2Vec on Sunday, any tips?
+Is LSTM forget gates required for the project we submit on Sunday?
+Great instructor for SQL Advanced joins. I finished the assignment due on Sunday early.
+The gradient descent module finally makes sense after the lab on Nov 22.
+I missed the deadline on Oct 26 because prompt engineering took too long.
+Can someone share the slides for spaCy Named Entity Recognition from Sunday?
+The Retrieval-Augmented Generation session on last Monday was very clear, thank you.
+How many attempts do we get on the LSTM forget gates quiz that opens on Nov 2?
+The TAs explained the Matplotlib visualization session very well on Oct 19.
+SQL Advanced joins on Nov 16 was very clear, thank you.
+Great instructor for Gensim Word2Vec. I finished the assignment due on Oct 26 early.
+Where is the submission link for the SQL Advanced joins assignment due on Nov 30?
+How many attempts do we get on the spaCy Named Entity Recognition quiz that opens on yesterday?
+The jump to feed-forward neural networks is huge. I needed help on Oct 26 and got none.
+Is the Matplotlib visualization session required for the project we submit on last Monday?
+SpaCy Named Entity Recognition on Dec 7 was very clear, thank you.
+Can someone share the slides for the backpropagation lecture from last Monday?
+Loved the backpropagation lecture! The recording from Sunday is excellent.
+Feed-forward neural networks finally makes sense after the lab on Oct 26.
+I missed Gensim Word2Vec on Nov 22, is there a recording?
+Is SQL Advanced joins required for the project we submit on Oct 12?
+None of the code from PyTorch tensors works for me, and support has not answered since Oct 5.
+The n8n automation workshop on Nov 2 was very clear, thank you.
+I missed spaCy Named Entity Recognition on Oct 19, is there a recording?
+I am completely lost in Gensim Word2Vec. The session on Oct 12 was too fast.
+Really enjoying LSTM forget gates, the examples from last Monday helped a lot.
+Great instructor for the Retrieval-Augmented Generation session. I finished the assignment due on Nov 22 early.
+I had internet problems on Nov 5 and missed spaCy Named Entity Recognition.
+Loved PyTorch tensors! The recording from yesterday is excellent.
+The jump to the Retrieval-Augmented Generation session is huge. I needed help on Oct 14 and got none.
+Is the RNN sequence modeling week required for the project we submit on Oct 12?
+None of the code from the pandas data cleaning module works for me, and support has not answered since Nov 5.
+Where is the submission link for the the NLTK preprocessing module assignment due on Nov 2?
+Prompt engineering finally makes sense after the lab on Nov 9.
+Feed-forward neural networks on Nov 5 was very clear, thank you.
+The Matplotlib visualization session is very confusing and I failed the quiz on last Tuesday.
+Can someone share the slides for prompt engineering from Dec 7?
+Is the gradient descent module required for the project we submit on Nov 5?
+The jump to the pandas data cleaning module is huge. I needed help on last Tuesday and got none.
+Loved the RNN sequence modeling week! The recording from yesterday is excellent.
+The TAs explained feed-forward neural networks very well on last Monday.
+Is the pandas data cleaning module required for the project we submit on last Monday?
+Prompt engineering finally makes sense after the lab on Oct 12.
+The jump to the backpropagation lecture is huge. I needed help on Oct 5 and got none.
+My notebook crashed during feed-forward neural networks on Nov 2, any tips?
+Can someone share the slides for TextBlob sentiment analysis from last Monday?
+Where is the submission link for the prompt engineering assignment due on Nov 2?
+None of the code from the gradient descent module works for me, and support has not answered since last Tuesday.
+Can someone share the slides for the RNN sequence modeling week from Sunday?
+My notebook crashed during the pandas data cleaning module on Nov 9, any tips?
+The n8n automation workshop is very confusing and I failed the quiz on Nov 30.
+Really enjoying the Matplotlib visualization session, the examples from Nov 16 helped a lot.
+The n8n automation workshop is very confusing and I failed the quiz on Oct 14.
+Where is the submission link for the the backpropagation lecture assignment due on yesterday?
+How many attempts do we get on the PyTorch tensors quiz that opens on Sunday?
+How many attempts do we get on the the pandas data cleaning module quiz that opens on Nov 9?
+My notebook crashed during TextBlob sentiment analysis on Nov 2, any tips?
+Can someone share the slides for TextBlob sentiment analysis from Dec 7?
+Really enjoying TextBlob sentiment analysis, the examples from last Tuesday helped a lot.
+The TAs explained the NLTK preprocessing module very well on Oct 19.
+The jump to prompt engineering is huge. I needed help on Oct 5 and got none.
+I missed the deadline on Oct 5 because SQL Advanced joins took too long.
+LSTM forget gates on Oct 19 was very clear, thank you.
+LSTM forget gates on last Tuesday was very clear, thank you.
+I missed LSTM forget gates on Dec 7, is there a recording?
+My notebook crashed during feed-forward neural networks on Nov 5, any tips?
+Really enjoying Gensim Word2Vec, the examples from last Tuesday helped a lot.
+The TAs explained the Retrieval-Augmented Generation session very well on last Monday.
+How many attempts do we get on the spaCy Named Entity Recognition quiz that opens on Dec 7?
+Is Gensim Word2Vec required for the project we submit on Oct 14?
+Gensim Word2Vec finally makes sense after the lab on Nov 16.
+The jump to TextBlob sentiment analysis is huge. I needed help on Sunday and got none.
+Can someone share the slides for LSTM forget gates from Nov 5?
+The jump to Gensim Word2Vec is huge. I needed help on Oct 14 and got none.
+Is TextBlob sentiment analysis required for the project we submit on Nov 9?
+How many attempts do we get on the the pandas data cleaning module quiz that opens on Sunday?
+My notebook crashed during the NLTK preprocessing module on yesterday, any tips?
+The jump to SQL Advanced joins is huge. I needed help on Oct 19 and got none.
+I had internet problems on yesterday and missed the NLTK preprocessing module.
+How many attempts do we get on the LSTM forget gates quiz that opens on yesterday?
+Where is the submission link for the the RNN sequence modeling week assignment due on last Monday?
+The gradient descent module finally makes sense after the lab on Sunday.
+None of the code from the Retrieval-Augmented Generation session works for me, and support has not answered since Nov 9.
+How many attempts do we get on the the backpropagation lecture quiz that opens on Oct 26?
+My notebook crashed during the Matplotlib visualization session on Oct 26, any tips?
+PyTorch tensors finally makes sense after the lab on last Monday.
+Loved the n8n automation workshop! The recording from Oct 14 is excellent.
+I missed the deadline on yesterday because prompt engineering took too long.
+How many attempts do we get on the spaCy Named Entity Recognition quiz that opens on last Monday?
+The NLTK preprocessing module is very confusing and I failed the quiz on Oct 14.
+Loved feed-forward neural networks! The recording from Oct 12 is excellent.
+The n8n automation workshop on Dec 7 was very clear, thank you.
+I missed the deadline on last Tuesday because the n8n automation workshop took too long.
+I missed the deadline on Nov 16 because TextBlob sentiment analysis took too long.
+Where is the submission link for the the gradient descent module assignment due on Nov 5?
+The Retrieval-Augmented Generation session is very confusing and I failed the quiz on Sunday.
+Can someone share the slides for the n8n automation workshop from last Tuesday?
+Is the RNN sequence modeling week required for the project we submit on Oct 19?
+My notebook crashed during the gradient descent module on Dec 7, any tips?
+The gradient descent module on last Monday was very clear, thank you.
+My notebook crashed during the gradient descent module on Nov 16, any tips?
+None of the code from spaCy Named Entity Recognition works for me, and support has not answered since Oct 26.
+I am completely lost in feed-forward neural networks. The session on Oct 19 was too fast.
+I missed the deadline on Nov 16 because SQL Advanced joins took too long.
+The n8n automation workshop finally makes sense after the lab on Sunday.
+Can someone share the slides for the n8n automation workshop from last Monday?
+Can someone share the slides for spaCy Named Entity Recognition from last Monday?
+None of the code from the RNN sequence modeling week works for me, and support has not answered since Nov 22.
+None of the code from TextBlob sentiment analysis works for me, and support has not answered since Dec 7.
+Loved SQL Advanced joins! The recording from Sunday is excellent.
+Loved prompt engineering! The recording from Oct 12 is excellent.
+Feed-forward neural networks is very confusing and I failed the quiz on Nov 16.
+How many attempts do we get on the the n8n automation workshop quiz that opens on Oct 19?
+I missed feed-forward neural networks on Nov 16, is there a recording?
+My notebook crashed during the n8n automation workshop on Oct 19, any tips?
+I am completely lost in spaCy Named Entity Recognition. The session on last Tuesday was too fast.
+SpaCy Named Entity Recognition finally makes sense after the lab on Nov 30.
+Can someone share the slides for Gensim Word2Vec from Dec 7?
+Great instructor for the n8n automation workshop. I finished the assignment due on Oct 26 early.
+I cannot keep up since the NLTK preprocessing module on Nov 9. Thinking of quitting.
+I had internet problems on Nov 2 and missed the backpropagation lecture.
+Where is the submission link for the LSTM forget gates assignment due on Oct 5?
+Loved feed-forward neural networks! The recording from Oct 26 is excellent.
+Is PyTorch tensors required for the project we submit on Nov 30?
+Where is the submission link for the the pandas data cleaning module assignment due on Oct 5?
+Loved PyTorch tensors! The recording from Nov 22 is excellent.
+Great instructor for the gradient descent module. I finished the assignment due on Dec 7 early.
+Loved the backpropagation lecture! The recording from yesterday is excellent.
+I had internet problems on Oct 5 and missed the Retrieval-Augmented Generation session.
+TextBlob sentiment analysis finally makes sense after the lab on Nov 22.
+How many attempts do we get on the the gradient descent module quiz that opens on Dec 7?
+SQL Advanced joins on Nov 9 was very clear, thank you.
+How many attempts do we get on the feed-forward neural networks quiz that opens on Oct 14?
+Really enjoying LSTM forget gates, the examples from Oct 14 helped a lot.
+The TAs explained the Matplotlib visualization session very well on last Tuesday.
+Could we get more examples on the n8n automation workshop before Oct 14?
+Loved Gensim Word2Vec! The recording from Nov 16 is excellent.
+Loved the pandas data cleaning module! The recording from Nov 16 is excellent.
+Can someone share the slides for SQL Advanced joins from Dec 7?
+The pandas data cleaning module on Oct 5 was very clear, thank you.
+Where is the submission link for the Gensim Word2Vec assignment due on Oct 26?
+None of the code from PyTorch tensors works for me, and support has not answered since yesterday.
+I had internet problems on Sunday and missed PyTorch tensors.
+Can someone share the slides for the Matplotlib visualization session from Oct 26?
+Can someone share the slides for PyTorch tensors from Nov 2?
+Feed-forward neural networks finally makes sense after the lab on Nov 30.
+Great instructor for TextBlob sentiment analysis. I finished the assignment due on Nov 22 early.
+I am completely lost in prompt engineering. The session on Oct 5 was too fast.
+I missed feed-forward neural networks on Oct 5, is there a recording?
+Could we get more examples on the gradient descent module before last Tuesday?
+TextBlob sentiment analysis finally makes sense after the lab on Oct 26.
+Where is the submission link for the the gradient descent module assignment due on last Tuesday?
+My notebook crashed during spaCy Named Entity Recognition on Nov 5, any tips?
+Really enjoying the n8n automation workshop, the examples from last Monday helped a lot.
+None of the code from PyTorch tensors works for me, and support has not answered since yesterday.
+Can someone share the slides for SQL Advanced joins from Dec 7?
+I missed the deadline on last Tuesday because LSTM forget gates took too long.
+Prompt engineering on Nov 22 was very clear, thank you.
+Prompt engineering finally makes sense after the lab on Oct 19.
+Where is the submission link for the LSTM forget gates assignment due on Sunday?
+Really enjoying the pandas data cleaning module, the examples from Oct 19 helped a lot.
+My notebook crashed during PyTorch tensors on Nov 9, any tips?
+I am completely lost in the backpropagation lecture. The session on Nov 22 was too fast.
+PyTorch tensors is very confusing and I failed the quiz on Nov 2.
+I missed the gradient descent module on last Monday, is there a recording?
+The TAs explained the NLTK preprocessing module very well on Nov 5.
+The backpropagation lecture on Sunday was very clear, thank you.
+The TAs explained feed-forward neural networks very well on last Monday.
+I missed the pandas data cleaning module on Oct 19, is there a recording?
+I cannot keep up since the n8n automation workshop on last Tuesday. Thinking of quitting.
+Great instructor for feed-forward neural networks. I finished the assignment due on Oct 19 early.
+The Retrieval-Augmented Generation session finally makes sense after the lab on last Monday.
+Loved the pandas data cleaning module! The recording from Dec 7 is excellent.
+Can someone share the slides for LSTM forget gates from last Monday?
+Can someone share the slides for the RNN sequence modeling week from Oct 12?
+The n8n automation workshop on yesterday was very clear, thank you.
+I missed the Retrieval-Augmented Generation session on Nov 5, is there a recording?
+My notebook crashed during feed-forward neural networks on yesterday, any tips?
+SQL Advanced joins is very confusing and I failed the quiz on Oct 14.
+Loved the NLTK preprocessing module! The recording from last Monday is excellent.
+Loved PyTorch tensors! The recording from Nov 22 is excellent.
+Can someone share the slides for feed-forward neural networks from Oct 14?
+How many attempts do we get on the the gradient descent module quiz that opens on Nov 30?
+My notebook crashed during spaCy Named Entity Recognition on Oct 19, any tips?
+The backpropagation lecture on Dec 7 was very clear, thank you.
+Loved the gradient descent module! The recording from last Tuesday is excellent.
+Can someone share the slides for the pandas data cleaning module from Nov 16?
+I cannot keep up since Gensim Word2Vec on Nov 22. Thinking of quitting.
+Prompt engineering is very confusing and I failed the quiz on Oct 14.
+Prompt engineering on Oct 12 was very clear, thank you.
+Great instructor for the n8n automation workshop. I finished the assignment due on Sunday early.
+Can someone share the slides for prompt engineering from Nov 30?
+Loved the gradient descent module! The recording from Dec 7 is excellent.
+The Matplotlib visualization session finally makes sense after the lab on last Tuesday.
+Could we get more examples on the RNN sequence modeling week before Nov 9?
+Really enjoying PyTorch tensors, the examples from yesterday helped a lot.
+Can someone share the slides for the NLTK preprocessing module from Nov 2?
+The TAs explained the pandas data cleaning module very well on Dec 7.
+I am completely lost in spaCy Named Entity Recognition. The session on Oct 26 was too fast.
+I cannot keep up since the gradient descent module on Oct 12. Thinking of quitting.
+Loved PyTorch tensors! The recording from Oct 14 is excellent.
+I cannot keep up since the Matplotlib visualization session on last Monday. Thinking of quitting.
+The pandas data cleaning module on Oct 26 was very clear, thank you.
+Great instructor for Gensim Word2Vec. I finished the assignment due on Oct 26 early.
+Can someone share the slides for spaCy Named Entity Recognition from Dec 7?
+I am completely lost in SQL Advanced joins. The session on Oct 12 was too fast.
+Could we get more examples on the RNN sequence modeling week before Oct 26?
+I missed the deadline on Nov 22 because PyTorch tensors took too long.
+The NLTK preprocessing module finally makes sense after the lab on yesterday.
+I am completely lost in LSTM forget gates. The session on Nov 9 was too fast.
+I missed the deadline on Nov 2 because the pandas data cleaning module took too long.
+Could we get more examples on the Matplotlib visualization session before Nov 9?
+Loved TextBlob sentiment analysis! The recording from Nov 30 is excellent.
+Could we get more examples on the gradient descent module before yesterday?
+I had internet problems on Oct 14 and missed prompt engineering.
+None of the code from Gensim Word2Vec works for me, and support has not answered since Oct 14.
+How many attempts do we get on the the backpropagation lecture quiz that opens on Nov 9?
+Is the n8n automation workshop required for the project we submit on Oct 26?
+The RNN sequence modeling week on Nov 5 was very clear, thank you.
+Really enjoying the NLTK preprocessing module, the examples from yesterday helped a lot.
+I missed the deadline on Nov 2 because the gradient descent module took too long.
+The NLTK preprocessing module finally makes sense after the lab on yesterday.
+Could we get more examples on the backpropagation lecture before Oct 5?
+I missed the gradient descent module on Sunday, is there a recording?
+I missed the deadline on Oct 19 because the RNN sequence modeling week took too long.
+I missed the pandas data cleaning module on Oct 14, is there a recording?
+None of the code from LSTM forget gates works for me, and support has not answered since Nov 5.
+Could we get more examples on feed-forward neural networks before Oct 26?
+Can someone share the slides for the backpropagation lecture from Oct 12?
+SpaCy Named Entity Recognition on Oct 5 was very clear, thank you.
+TextBlob sentiment analysis finally makes sense after the lab on Nov 30.
+Is the n8n automation workshop required for the project we submit on Nov 5?
+Where is the submission link for the PyTorch tensors assignment due on Nov 22?
+SpaCy Named Entity Recognition finally makes sense after the lab on Nov 2.
+The jump to the Retrieval-Augmented Generation session is huge. I needed help on Nov 5 and got none.
+Where is the submission link for the the NLTK preprocessing module assignment due on Oct 14?
+I am completely lost in the gradient descent module. The session on Dec 7 was too fast.
+SpaCy Named Entity Recognition on Oct 5 was very clear, thank you.
+My notebook crashed during TextBlob sentiment analysis on last Monday, any tips?
+Loved the RNN sequence modeling week! The recording from Nov 2 is excellent.
+I had internet problems on Nov 16 and missed PyTorch tensors.
+Could we get more examples on the NLTK preprocessing module before yesterday?
+The TAs explained the pandas data cleaning module very well on Oct 26.
+Can someone share the slides for LSTM forget gates from last Monday?
+Could we get more examples on the gradient descent module before Nov 16?
+My notebook crashed during the backpropagation lecture on Oct 19, any tips?
+Could we get more examples on the gradient descent module before Nov 9?
+None of the code from TextBlob sentiment analysis works for me, and support has not answered since Nov 22.
+Can someone share the slides for the Retrieval-Augmented Generation session from Nov 30?
+I missed the gradient descent module on yesterday, is there a recording?
+How many attempts do we get on the the NLTK preprocessing module quiz that opens on Nov 30?
+Is feed-forward neural networks required for the project we submit on Oct 5?
+Prompt engineering finally makes sense after the lab on Nov 2.
+The TAs explained PyTorch tensors very well on Nov 9.
+The jump to the backpropagation lecture is huge. I needed help on Sunday and got none.
+Where is the submission link for the LSTM forget gates assignment due on last Monday?
+Really enjoying the Retrieval-Augmented Generation session, the examples from Oct 19 helped a lot.
+Loved SQL Advanced joins! The recording from Oct 5 is excellent.
+How many attempts do we get on the the pandas data cleaning module quiz that opens on Oct 5?
+Gensim Word2Vec finally makes sense after the lab on Oct 12.
+Where is the submission link for the PyTorch tensors assignment due on last Tuesday?
+The TAs explained the gradient descent module very well on Oct 19.
+Is the pandas data cleaning module required for the project we submit on Sunday?
+Could we get more examples on the RNN sequence modeling week before Nov 9?
+The jump to the Retrieval-Augmented Generation session is huge. I needed help on last Tuesday and got none.
+None of the code from the RNN sequence modeling week works for me, and support has not answered since Nov 5.
+I missed Gensim Word2Vec on last Tuesday, is there a recording?
+Is Gensim Word2Vec required for the project we submit on Nov 5?
+Could we get more examples on Gensim Word2Vec before Nov 5?
+The Matplotlib visualization session finally makes sense after the lab on Oct 12.
+Great instructor for the Matplotlib visualization session. I finished the assignment due on Nov 5 early.
+I am completely lost in Gensim Word2Vec. The session on Oct 14 was too fast.
+I missed the deadline on Oct 19 because TextBlob sentiment analysis took too long.
+The TAs explained prompt engineering very well on Nov 2.
+Where is the submission link for the Gensim Word2Vec assignment due on Oct 5?
+PyTorch tensors finally makes sense after the lab on Oct 14.
+LSTM forget gates on Nov 2 was very clear, thank you.
+PyTorch tensors finally makes sense after the lab on Nov 5.
+How many attempts do we get on the PyTorch tensors quiz that opens on Oct 12?
+How many attempts do we get on the LSTM forget gates quiz that opens on last Monday?
+Could we get more examples on SQL Advanced joins before Nov 9?
+Great instructor for the n8n automation workshop. I finished the assignment due on Nov 16 early.
+Really enjoying PyTorch tensors, the examples from Nov 5 helped a lot.
+The Retrieval-Augmented Generation session finally makes sense after the lab on yesterday.
+My notebook crashed during spaCy Named Entity Recognition on Oct 26, any tips?
+Loved feed-forward neural networks! The recording from Oct 14 is excellent.
+Prompt engineering finally makes sense after the lab on Nov 9.
+Prompt engineering finally makes sense after the lab on Nov 30.
+Really enjoying the Retrieval-Augmented Generation session, the examples from last Monday helped a lot.
+I cannot keep up since SQL Advanced joins on last Tuesday. Thinking of quitting.
+Great instructor for prompt engineering. I finished the assignment due on yesterday early.
+The TAs explained the NLTK preprocessing module very well on Oct 14.
+Really enjoying the pandas data cleaning module, the examples from Nov 16 helped a lot.
+I cannot keep up since the n8n automation workshop on Dec 7. Thinking of quitting.
+Could we get more examples on SQL Advanced joins before Nov 5?
+The TAs explained SQL Advanced joins very well on Nov 22.
+The Retrieval-Augmented Generation session is very confusing and I failed the quiz on Dec 7.
+My notebook crashed during the n8n automation workshop on Oct 26, any tips?
+I missed the deadline on Oct 19 because SQL Advanced joins took too long.
+Can someone share the slides for prompt engineering from last Tuesday?
+SQL Advanced joins is very confusing and I failed the quiz on last Monday.
+I had internet problems on Nov 30 and missed the Retrieval-Augmented Generation session.
+Can someone share the slides for the n8n automation workshop from Nov 22?
+None of the code from LSTM forget gates works for me, and support has not answered since Oct 19.
+Loved the backpropagation lecture! The recording from Oct 12 is excellent.
+LSTM forget gates finally makes sense after the lab on Nov 22.
+Great instructor for LSTM forget gates. I finished the assignment due on Dec 7 early.
+The pandas data cleaning module finally makes sense after the lab on last Monday.
+I missed the deadline on Dec 7 because TextBlob sentiment analysis took too long.
+None of the code from the NLTK preprocessing module works for me, and support has not answered since yesterday.
+My notebook crashed during Gensim Word2Vec on last Tuesday, any tips?
+The gradient descent module finally makes sense after the lab on Nov 30.
+Really enjoying the Matplotlib visualization session, the examples from Nov 9 helped a lot.
+The TAs explained prompt engineering very well on Nov 5.
+Loved prompt engineering! The recording from Oct 19 is excellent.
+My notebook crashed during TextBlob sentiment analysis on Dec 7, any tips?
+The jump to spaCy Named Entity Recognition is huge. I needed help on Nov 16 and got none.
+LSTM forget gates on Nov 16 was very clear, thank you.
+How many attempts do we get on the Gensim Word2Vec quiz that opens on Nov 9?
+The pandas data cleaning module on Nov 30 was very clear, thank you.
+None of the code from Gensim Word2Vec works for me, and support has not answered since Oct 5.
+I had internet problems on Nov 5 and missed PyTorch tensors.
+SpaCy Named Entity Recognition finally makes sense after the lab on last Monday.
+Really enjoying the NLTK preprocessing module, the examples from Nov 5 helped a lot.
+Loved PyTorch tensors! The recording from Nov 16 is excellent.
+Can someone share the slides for the backpropagation lecture from Oct 19?
+Can someone share the slides for TextBlob sentiment analysis from Nov 30?
+The jump to TextBlob sentiment analysis is huge. I needed help on Nov 9 and got none.
+Where is the submission link for the PyTorch tensors assignment due on Oct 12?
+The backpropagation lecture on Oct 26 was very clear, thank you.
+The TAs explained the Retrieval-Augmented Generation session very well on Oct 26.
+I had internet problems on last Monday and missed the NLTK preprocessing module.
+SpaCy Named Entity Recognition on Oct 26 was very clear, thank you.
+I cannot keep up since SQL Advanced joins on Oct 5. Thinking of quitting.
+The jump to the backpropagation lecture is huge. I needed help on Oct 14 and got none.
+Prompt engineering finally makes sense after the lab on Oct 26.
+Loved the gradient descent module! The recording from Sunday is excellent.
+None of the code from the Matplotlib visualization session works for me, and support has not answered since Dec 7.
+Great instructor for the NLTK preprocessing module. I finished the assignment due on Oct 14 early.
+My notebook crashed during TextBlob sentiment analysis on Oct 12, any tips?
+Feed-forward neural networks is very confusing and I failed the quiz on Oct 12.
+My notebook crashed during the n8n automation workshop on Nov 5, any tips?
+I cannot keep up since the Matplotlib visualization session on Nov 9. Thinking of quitting.
+Loved the Matplotlib visualization session! The recording from Nov 5 is excellent.
+Where is the submission link for the the n8n automation workshop assignment due on Oct 26?
+Really enjoying PyTorch tensors, the examples from Oct 5 helped a lot.
+Great instructor for spaCy Named Entity Recognition. I finished the assignment due on last Tuesday early.
+LSTM forget gates on yesterday was very clear, thank you.
+Is the Matplotlib visualization session required for the project we submit on Oct 12?
+Where is the submission link for the Gensim Word2Vec assignment due on Oct 19?
+Can someone share the slides for SQL Advanced joins from Oct 12?
+Where is the submission link for the prompt engineering assignment due on Dec 7?
+How many attempts do we get on the TextBlob sentiment analysis quiz that opens on Nov 22?
+Gensim Word2Vec on Oct 14 was very clear, thank you.
+The RNN sequence modeling week on Sunday was very clear, thank you.
+Great instructor for the Retrieval-Augmented Generation session. I finished the assignment due on Nov 5 early.
+LSTM forget gates on Nov 30 was very clear, thank you.
+I am completely lost in the gradient descent module. The session on Nov 30 was too fast.
+Loved the n8n automation workshop! The recording from Nov 16 is excellent.
+My notebook crashed during PyTorch tensors on yesterday, any tips?
+Where is the submission link for the the Matplotlib visualization session assignment due on Oct 14?
+How many attempts do we get on the the pandas data cleaning module quiz that opens on last Tuesday?
+The RNN sequence modeling week finally makes sense after the lab on Sunday.
+The TAs explained TextBlob sentiment analysis very well on Oct 26.
+The pandas data cleaning module on Sunday was very clear, thank you.
+Can someone share the slides for the gradient descent module from Nov 9?
+Can someone share the slides for Gensim Word2Vec from Oct 5?
+Can someone share the slides for the backpropagation lecture from Nov 16?
+My notebook crashed during TextBlob sentiment analysis on Nov 30, any tips?
+I missed the gradient descent module on Oct 26, is there a recording?
+None of the code from the Matplotlib visualization session works for me, and support has not answered since Nov 30.
+The TAs explained the Matplotlib visualization session very well on Oct 26.
+I am completely lost in LSTM forget gates. The session on Oct 12 was too fast.
+Can someone share the slides for spaCy Named Entity Recognition from Nov 22?
+Is the pandas data cleaning module required for the project we submit on Sunday?
+I missed the Retrieval-Augmented Generation session on Sunday, is there a recording?
+The TAs explained Gensim Word2Vec very well on Oct 5.
+Where is the submission link for the the backpropagation lecture assignment due on Dec 7?
+I had internet problems on last Monday and missed the Retrieval-Augmented Generation session.
+Can someone share the slides for the pandas data cleaning module from Nov 16?
+Loved TextBlob sentiment analysis! The recording from Nov 16 is excellent.
+I had internet problems on last Tuesday and missed LSTM forget gates.
+Great instructor for TextBlob sentiment analysis. I finished the assignment due on last Tuesday early.
+I had internet problems on Dec 7 and missed the n8n automation workshop.
+Where is the submission link for the TextBlob sentiment analysis assignment due on Oct 19?
+I cannot keep up since feed-forward neural networks on last Tuesday. Thinking of quitting.
+Great instructor for LSTM forget gates. I finished the assignment due on Nov 5 early.
+Is Gensim Word2Vec required for the project we submit on last Tuesday?
+Great instructor for LSTM forget gates. I finished the assignment due on last Tuesday early.
+The TAs explained the backpropagation lecture very well on Nov 2.
+Where is the submission link for the the n8n automation workshop assignment due on Oct 26?
+Could we get more examples on PyTorch tensors before Nov 2?
+My notebook crashed during prompt engineering on last Tuesday, any tips?
+My notebook crashed during Gensim Word2Vec on yesterday, any tips?
+My notebook crashed during TextBlob sentiment analysis on Sunday, any tips?
+SpaCy Named Entity Recognition finally makes sense after the lab on Nov 2.
+SQL Advanced joins finally makes sense after the lab on yesterday.
+How many attempts do we get on the PyTorch tensors quiz that opens on Nov 30?
+How many attempts do we get on the the n8n automation workshop quiz that opens on last Monday?
+How many attempts do we get on the LSTM forget gates quiz that opens on last Monday?
+TextBlob sentiment analysis is very confusing and I failed the quiz on Oct 5.
+The TAs explained PyTorch tensors very well on Sunday.
+Gensim Word2Vec finally makes sense after the lab on Oct 26.
+Could we get more examples on SQL Advanced joins before Nov 30?
+Is the Matplotlib visualization session required for the project we submit on Nov 22?
+The jump to feed-forward neural networks is huge. I needed help on Nov 2 and got none.
+Can someone share the slides for SQL Advanced joins from Nov 22?
+How many attempts do we get on the the NLTK preprocessing module quiz that opens on Sunday?
+My notebook crashed during the Matplotlib visualization session on Nov 9, any tips?
+None of the code from LSTM forget gates works for me, and support has not answered since Nov 30.
+I missed the RNN sequence modeling week on Oct 5, is there a recording?
+Where is the submission link for the the RNN sequence modeling week assignment due on last Monday?
+Great instructor for feed-forward neural networks. I finished the assignment due on last Monday early.
+Can someone share the slides for the Retrieval-Augmented Generation session from Oct 14?
+Where is the submission link for the Gensim Word2Vec assignment due on Oct 19?
+My notebook crashed during feed-forward neural networks on Oct 19, any tips?
+The Retrieval-Augmented Generation session finally makes sense after the lab on Nov 9.
+The TAs explained SQL Advanced joins very well on Nov 9.
+Gensim Word2Vec finally makes sense after the lab on Nov 30.
+Is prompt engineering required for the project we submit on Nov 16?
+The Matplotlib visualization session finally makes sense after the lab on yesterday.
+Loved the pandas data cleaning module! The recording from Oct 14 is excellent.
+SQL Advanced joins on Nov 16 was very clear, thank you.
+I cannot keep up since the pandas data cleaning module on Dec 7. Thinking of quitting.
+Really enjoying LSTM forget gates, the examples from Oct 26 helped a lot.
+Is feed-forward neural networks required for the project we submit on Nov 9?
+The TAs explained spaCy Named Entity Recognition very well on Oct 19.
+Where is the submission link for the the pandas data cleaning module assignment due on Sunday?
+Where is the submission link for the Gensim Word2Vec assignment due on Nov 16?
+I cannot keep up since the Matplotlib visualization session on Oct 26. Thinking of quitting.
+Can someone share the slides for the Retrieval-Augmented Generation session from Dec 7?
+Prompt engineering on last Tuesday was very clear, thank you.
+Great instructor for the gradient descent module. I finished the assignment due on Nov 2 early.
+None of the code from the n8n automation workshop works for me, and support has not answered since Nov 2.
+The RNN sequence modeling week is very confusing and I failed the quiz on yesterday.
+Really enjoying TextBlob sentiment analysis, the examples from Nov 2 helped a lot.
+Prompt engineering finally makes sense after the lab on Sunday.
+The n8n automation workshop on Dec 7 was very clear, thank you.
+How many attempts do we get on the LSTM forget gates quiz that opens on Nov 2?
+The pandas data cleaning module on Oct 5 was very clear, thank you.
+Loved LSTM forget gates! The recording from Nov 2 is excellent.
+The TAs explained Gensim Word2Vec very well on Sunday.
+I had internet problems on Oct 26 and missed prompt engineering.
+Prompt engineering finally makes sense after the lab on Dec 7.
+Great instructor for feed-forward neural networks. I finished the assignment due on Nov 2 early.
+None of the code from the NLTK preprocessing module works for me, and support has not answered since Nov 30.
+I am completely lost in prompt engineering. The session on Nov 16 was too fast.
+I cannot keep up since the RNN sequence modeling week on Oct 26. Thinking of quitting.
+Prompt engineering is very confusing and I failed the quiz on Oct 12.
+I missed the n8n automation workshop on Oct 12, is there a recording?
+Really enjoying the Retrieval-Augmented Generation session, the examples from Oct 12 helped a lot.
+None of the code from PyTorch tensors works for me, and support has not answered since Sunday.
+Loved Gensim Word2Vec! The recording from yesterday is excellent.
+I cannot keep up since the n8n automation workshop on Oct 14. Thinking of quitting.
+Can someone share the slides for TextBlob sentiment analysis from Oct 12?
+Can someone share the slides for spaCy Named Entity Recognition from Oct 26?
+The jump to LSTM forget gates is huge. I needed help on Nov 2 and got none.
+Loved the NLTK preprocessing module! The recording from Oct 5 is excellent.
+The gradient descent module is very confusing and I failed the quiz on Oct 5.
+Where is the submission link for the PyTorch tensors assignment due on Oct 12?
+Loved LSTM forget gates! The recording from last Tuesday is excellent.
+Where is the submission link for the the RNN sequence modeling week assignment due on Nov 2?
+Can someone share the slides for the pandas data cleaning module from Nov 9?
+I missed the deadline on last Monday because the gradient descent module took too long.
+I missed the backpropagation lecture on Dec 7, is there a recording?
+SpaCy Named Entity Recognition on yesterday was very clear, thank you.
+The RNN sequence modeling week finally makes sense after the lab on last Tuesday.
+I cannot keep up since SQL Advanced joins on Oct 12. Thinking of quitting.
+Can someone share the slides for feed-forward neural networks from yesterday?
+The TAs explained prompt engineering very well on Nov 9.
+Is the n8n automation workshop required for the project we submit on Nov 16?
+Is the NLTK preprocessing module required for the project we submit on Oct 12?
+The jump to the Matplotlib visualization session is huge. I needed help on last Monday and got none.
+Where is the submission link for the SQL Advanced joins assignment due on Nov 16?
+Could we get more examples on the RNN sequence modeling week before Nov 30?
+Is the backpropagation lecture required for the project we submit on Nov 5?
+Is the Matplotlib visualization session required for the project we submit on Nov 2?
+I am completely lost in feed-forward neural networks. The session on Nov 9 was too fast.
+The TAs explained TextBlob sentiment analysis very well on Dec 7.
+Can someone share the slides for LSTM forget gates from Oct 19?
+I cannot keep up since the RNN sequence modeling week on Oct 14. Thinking of quitting.
+Really enjoying LSTM forget gates, the examples from yesterday helped a lot.
+Can someone share the slides for the RNN sequence modeling week from Oct 12?
+Is feed-forward neural networks required for the project we submit on Oct 14?
+How many attempts do we get on the feed-forward neural networks quiz that opens on last Tuesday?
+I am completely lost in the gradient descent module. The session on Nov 22 was too fast.
+Loved the NLTK preprocessing module! The recording from Oct 12 is excellent.
+None of the code from the gradient descent module works for me, and support has not answered since Nov 16.
+The jump to LSTM forget gates is huge. I needed help on last Tuesday and got none.
+The TAs explained feed-forward neural networks very well on yesterday.
+My notebook crashed during the Matplotlib visualization session on Nov 22, any tips?
+Is the backpropagation lecture required for the project we submit on Nov 9?
+I missed the deadline on yesterday because the Matplotlib visualization session took too long.
+Is Gensim Word2Vec required for the project we submit on Oct 14?
+Really enjoying feed-forward neural networks, the examples from Oct 12 helped a lot.
+The jump to feed-forward neural networks is huge. I needed help on Nov 22 and got none.
+Loved PyTorch tensors! The recording from Dec 7 is excellent.
+The NLTK preprocessing module is very confusing and I failed the quiz on Dec 7.
+Could we get more examples on Gensim Word2Vec before Sunday?
+I am completely lost in TextBlob sentiment analysis. The session on Oct 12 was too fast.
+The TAs explained Gensim Word2Vec very well on last Monday.
+Can someone share the slides for the n8n automation workshop from Nov 30?
+TextBlob sentiment analysis is very confusing and I failed the quiz on Nov 16.
+PyTorch tensors on Oct 14 was very clear, thank you.
+Is the Matplotlib visualization session required for the project we submit on last Tuesday?
+Could we get more examples on the RNN sequence modeling week before Nov 2?
+The TAs explained LSTM forget gates very well on last Tuesday.
+The n8n automation workshop on last Monday was very clear, thank you.
+I cannot keep up since prompt engineering on Nov 22. Thinking of quitting.
+The Retrieval-Augmented Generation session finally makes sense after the lab on Oct 19.
+Loved the Retrieval-Augmented Generation session! The recording from yesterday is excellent.
+LSTM forget gates is very confusing and I failed the quiz on Nov 30.
+The TAs explained the pandas data cleaning module very well on Nov 9.
+I missed the deadline on Oct 26 because the pandas data cleaning module took too long.
+I had internet problems on Nov 16 and missed LSTM forget gates.
+The jump to feed-forward neural networks is huge. I needed help on Oct 5 and got none.
+Is the gradient descent module required for the project we submit on Dec 7?
+How many attempts do we get on the SQL Advanced joins quiz that opens on Dec 7?
+Is spaCy Named Entity Recognition required for the project we submit on yesterday?
+Where is the submission link for the Gensim Word2Vec assignment due on Oct 26?
+Really enjoying prompt engineering, the examples from Dec 7 helped a lot.
+SQL Advanced joins finally makes sense after the lab on Oct 26.
+Loved the backpropagation lecture! The recording from Nov 2 is excellent.
+My notebook crashed during the pandas data cleaning module on last Tuesday, any tips?
+My notebook crashed during the n8n automation workshop on Nov 2, any tips?
+Really enjoying SQL Advanced joins, the examples from yesterday helped a lot.
+How many attempts do we get on the the pandas data cleaning module quiz that opens on Oct 19?
+The TAs explained the n8n automation workshop very well on last Monday.
+I had internet problems on Nov 22 and missed the Matplotlib visualization session.
+PyTorch tensors finally makes sense after the lab on Oct 12.
+Great instructor for SQL Advanced joins. I finished the assignment due on Oct 5 early.
+Loved TextBlob sentiment analysis! The recording from Nov 16 is excellent.
+My notebook crashed during the pandas data cleaning module on Sunday, any tips?
+Could we get more examples on SQL Advanced joins before Oct 26?
+Where is the submission link for the TextBlob sentiment analysis assignment due on Nov 16?
+My notebook crashed during the n8n automation workshop on Nov 9, any tips?
+Loved the n8n automation workshop! The recording from yesterday is excellent.
+None of the code from the NLTK preprocessing module works for me, and support has not answered since Nov 16.
+Great instructor for the Retrieval-Augmented Generation session. I finished the assignment due on Oct 14 early.
+The jump to the Matplotlib visualization session is huge. I needed help on Oct 14 and got none.
+None of the code from spaCy Named Entity Recognition works for me, and support has not answered since Dec 7.
+Is the RNN sequence modeling week required for the project we submit on Dec 7?
+My notebook crashed during feed-forward neural networks on Oct 19, any tips?
+How many attempts do we get on the TextBlob sentiment analysis quiz that opens on Nov 22?
+I missed TextBlob sentiment analysis on Nov 9, is there a recording?
+I cannot keep up since Gensim Word2Vec on last Tuesday. Thinking of quitting.
+How many attempts do we get on the TextBlob sentiment analysis quiz that opens on Oct 19?
+Great instructor for LSTM forget gates. I finished the assignment due on Dec 7 early.
+I missed the deadline on last Monday because Gensim Word2Vec took too long.
+Could we get more examples on the pandas data cleaning module before Oct 19?
+The TAs explained SQL Advanced joins very well on Sunday.
+How many attempts do we get on the LSTM forget gates quiz that opens on Nov 9?
+The jump to TextBlob sentiment analysis is huge. I needed help on Nov 16 and got none.
+I had internet problems on Nov 2 and missed the NLTK preprocessing module.
+Where is the submission link for the Gensim Word2Vec assignment due on Oct 19?
+How many attempts do we get on the the backpropagation lecture quiz that opens on Dec 7?
+LSTM forget gates on Nov 5 was very clear, thank you.
+Could we get more examples on the RNN sequence modeling week before Sunday?
+Loved the gradient descent module! The recording from Nov 16 is excellent.
+Loved Gensim Word2Vec! The recording from Nov 22 is excellent.
+Really enjoying the pandas data cleaning module, the examples from Oct 12 helped a lot.
+Is spaCy Named Entity Recognition required for the project we submit on Nov 5?
+Really enjoying SQL Advanced joins, the examples from Nov 5 helped a lot.
+I missed SQL Advanced joins on Oct 12, is there a recording?
+The Retrieval-Augmented Generation session on yesterday was very clear, thank you.
+The jump to the backpropagation lecture is huge. I needed help on Sunday and got none.
+Great instructor for the RNN sequence modeling week. I finished the assignment due on Oct 14 early.
+I had internet problems on Oct 5 and missed SQL Advanced joins.
+The gradient descent module is very confusing and I failed the quiz on Nov 5.
+I missed feed-forward neural networks on Nov 2, is there a recording?
+Great instructor for feed-forward neural networks. I finished the assignment due on Dec 7 early.
+Great instructor for LSTM forget gates. I finished the assignment due on Nov 2 early.
+Loved SQL Advanced joins! The recording from Oct 26 is excellent.
+Really enjoying the backpropagation lecture, the examples from Oct 26 helped a lot.
+Could we get more examples on feed-forward neural networks before Sunday?
+The gradient descent module on Dec 7 was very clear, thank you.
+How many attempts do we get on the feed-forward neural networks quiz that opens on Nov 30?
+The TAs explained the NLTK preprocessing module very well on yesterday.
+Is prompt engineering required for the project we submit on Oct 26?
+Can someone share the slides for the RNN sequence modeling week from Nov 9?
+The jump to SQL Advanced joins is huge. I needed help on Oct 19 and got none.
+Can someone share the slides for SQL Advanced joins from Oct 26?
+Gensim Word2Vec on Oct 12 was very clear, thank you.
+Can someone share the slides for prompt engineering from Nov 2?
+I had internet problems on Nov 16 and missed the NLTK preprocessing module.
+The TAs explained the gradient descent module very well on Dec 7.
+How many attempts do we get on the SQL Advanced joins quiz that opens on Oct 12?
+Loved PyTorch tensors! The recording from Dec 7 is excellent.
+The TAs explained PyTorch tensors very well on last Monday.
+Can someone share the slides for TextBlob sentiment analysis from Dec 7?
+Where is the submission link for the the NLTK preprocessing module assignment due on Oct 14?
+My notebook crashed during the Retrieval-Augmented Generation session on Dec 7, any tips?
+Is Gensim Word2Vec required for the project we submit on Dec 7?
+None of the code from the Matplotlib visualization session works for me, and support has not answered since yesterday.
+Really enjoying the pandas data cleaning module, the examples from last Monday helped a lot.
+The Retrieval-Augmented Generation session on last Tuesday was very clear, thank you.
+I am completely lost in the Retrieval-Augmented Generation session. The session on Oct 14 was too fast.
+How many attempts do we get on the the Retrieval-Augmented Generation session quiz that opens on Nov 22?
+Feed-forward neural networks is very confusing and I failed the quiz on last Tuesday.
+The TAs explained TextBlob sentiment analysis very well on last Monday.
+Is PyTorch tensors required for the project we submit on Nov 5?
+Great instructor for PyTorch tensors. I finished the assignment due on Dec 7 early.
+Great instructor for the n8n automation workshop. I finished the assignment due on last Tuesday early.
+The TAs explained the Retrieval-Augmented Generation session very well on Oct 19.
+Could we get more examples on feed-forward neural networks before Oct 5?
+Could we get more examples on the NLTK preprocessing module before Sunday?
+I missed prompt engineering on last Monday, is there a recording?
+Prompt engineering finally makes sense after the lab on Oct 14.
+Can someone share the slides for the Retrieval-Augmented Generation session from Nov 30?
+Is prompt engineering required for the project we submit on Oct 12?
+Loved PyTorch tensors! The recording from Oct 12 is excellent.
+The NLTK preprocessing module finally makes sense after the lab on Oct 12.
+Great instructor for Gensim Word2Vec. I finished the assignment due on Oct 14 early.
+Loved the pandas data cleaning module! The recording from last Tuesday is excellent.
+Where is the submission link for the the backpropagation lecture assignment due on Nov 16?
+I am completely lost in spaCy Named Entity Recognition. The session on Nov 16 was too fast.
+Can someone share the slides for the n8n automation workshop from Nov 22?
+Really enjoying the NLTK preprocessing module, the examples from Oct 12 helped a lot.
+Really enjoying PyTorch tensors, the examples from Dec 7 helped a lot.
+Can someone share the slides for the gradient descent module from Nov 2?
+Great instructor for the Matplotlib visualization session. I finished the assignment due on last Monday early.
+Really enjoying prompt engineering, the examples from last Tuesday helped a lot.
+Can someone share the slides for SQL Advanced joins from Dec 7?
+How many attempts do we get on the TextBlob sentiment analysis quiz that opens on Nov 5?
+Where is the submission link for the LSTM forget gates assignment due on Nov 9?
+The NLTK preprocessing module finally makes sense after the lab on Oct 19.
+Really enjoying PyTorch tensors, the examples from yesterday helped a lot.
+My notebook crashed during Gensim Word2Vec on Oct 26, any tips?
+Is SQL Advanced joins required for the project we submit on Oct 26?
+Is the RNN sequence modeling week required for the project we submit on Oct 5?
+I had internet problems on Nov 30 and missed TextBlob sentiment analysis.
+Prompt engineering on Oct 19 was very clear, thank you.
+My notebook crashed during the gradient descent module on Oct 12, any tips?
+The backpropagation lecture on Oct 26 was very clear, thank you.
+I missed the pandas data cleaning module on Nov 16, is there a recording?
+Prompt engineering finally makes sense after the lab on Oct 5.
+Could we get more examples on Gensim Word2Vec before Nov 16?
+I had internet problems on Nov 9 and missed the Matplotlib visualization session.
+I cannot keep up since spaCy Named Entity Recognition on Oct 5. Thinking of quitting.
+Could we get more examples on the gradient descent module before Oct 19?
+Where is the submission link for the the backpropagation lecture assignment due on Nov 16?
+Prompt engineering on Oct 26 was very clear, thank you.
+I missed the Retrieval-Augmented Generation session on yesterday, is there a recording?
+My notebook crashed during the NLTK preprocessing module on Nov 5, any tips?
+Loved feed-forward neural networks! The recording from last Monday is excellent.
+Really enjoying SQL Advanced joins, the examples from Nov 5 helped a lot.
+Is the backpropagation lecture required for the project we submit on Oct 14?
+I cannot keep up since the backpropagation lecture on Sunday. Thinking of quitting.
+Could we get more examples on the Retrieval-Augmented Generation session before Oct 26?
+Can someone share the slides for the n8n automation workshop from Oct 5?
+My notebook crashed during the gradient descent module on Nov 5, any tips?
+The backpropagation lecture finally makes sense after the lab on Nov 5.
+I missed the n8n automation workshop on Nov 22, is there a recording?
+I missed the Matplotlib visualization session on Nov 5, is there a recording?
+TextBlob sentiment analysis is very confusing and I failed the quiz on Nov 5.
+Could we get more examples on the pandas data cleaning module before Nov 16?
+SpaCy Named Entity Recognition is very confusing and I failed the quiz on Nov 22.
+I cannot keep up since TextBlob sentiment analysis on Nov 2. Thinking of quitting.
+Is the Matplotlib visualization session required for the project we submit on Oct 26?
+Could we get more examples on prompt engineering before Nov 5?
+How many attempts do we get on the LSTM forget gates quiz that opens on Oct 19?
+The TAs explained PyTorch tensors very well on Nov 5.
+SQL Advanced joins finally makes sense after the lab on Sunday.
+I missed TextBlob sentiment analysis on yesterday, is there a recording?
+How many attempts do we get on the TextBlob sentiment analysis quiz that opens on Oct 5?
+Really enjoying the RNN sequence modeling week, the examples from last Monday helped a lot.
+None of the code from the Matplotlib visualization session works for me, and support has not answered since last Tuesday.
+Gensim Word2Vec finally makes sense after the lab on Oct 12.
+None of the code from the gradient descent module works for me, and support has not answered since Oct 14.
+The Matplotlib visualization session finally makes sense after the lab on last Tuesday.
+Loved the n8n automation workshop! The recording from Nov 2 is excellent.
+Can someone share the slides for the gradient descent module from Nov 16?
+Where is the submission link for the Gensim Word2Vec assignment due on Nov 30?
+I missed the deadline on Nov 22 because feed-forward neural networks took too long.
+Could we get more examples on PyTorch tensors before last Monday?
+Loved PyTorch tensors! The recording from Oct 19 is excellent.
+My notebook crashed during the RNN sequence modeling week on yesterday, any tips?
+My notebook crashed during TextBlob sentiment analysis on Oct 26, any tips?
+Where is the submission link for the SQL Advanced joins assignment due on Nov 30?
+LSTM forget gates finally makes sense after the lab on Sunday.
+Loved the Matplotlib visualization session! The recording from Nov 30 is excellent.
+I cannot keep up since Gensim Word2Vec on Sunday. Thinking of quitting.
+Can someone share the slides for the NLTK preprocessing module from Nov 30?
+The jump to the NLTK preprocessing module is huge. I needed help on Oct 5 and got none.
+How many attempts do we get on the TextBlob sentiment analysis quiz that opens on Nov 2?
+Is SQL Advanced joins required for the project we submit on Oct 19?
+Really enjoying the Retrieval-Augmented Generation session, the examples from Nov 22 helped a lot.
+Great instructor for the n8n automation workshop. I finished the assignment due on Oct 12 early.
+Really enjoying the Matplotlib visualization session, the examples from Dec 7 helped a lot.
+The Retrieval-Augmented Generation session is very confusing and I failed the quiz on Oct 26.
+Really enjoying the pandas data cleaning module, the examples from last Monday helped a lot.
+My notebook crashed during the NLTK preprocessing module on Oct 19, any tips?
+Feed-forward neural networks is very confusing and I failed the quiz on Oct 12.
+I missed the n8n automation workshop on Oct 14, is there a recording?
+The pandas data cleaning module finally makes sense after the lab on Oct 5.
+None of the code from the Matplotlib visualization session works for me, and support has not answered since last Tuesday.
+The pandas data cleaning module on Nov 9 was very clear, thank you.
+Great instructor for feed-forward neural networks. I finished the assignment due on Nov 2 early.
+How many attempts do we get on the SQL Advanced joins quiz that opens on yesterday?
+Can someone share the slides for the n8n automation workshop from Oct 26?
+PyTorch tensors finally makes sense after the lab on Dec 7.
+Could we get more examples on LSTM forget gates before Nov 30?
+Loved the RNN sequence modeling week! The recording from Nov 2 is excellent.
+Is prompt engineering required for the project we submit on Nov 2?
+My notebook crashed during the Matplotlib visualization session on Nov 22, any tips?
+Really enjoying SQL Advanced joins, the examples from Oct 26 helped a lot.
+My notebook crashed during the RNN sequence modeling week on Dec 7, any tips?
+The pandas data cleaning module on last Monday was very clear, thank you.
+Loved feed-forward neural networks! The recording from Nov 30 is excellent.
+Really enjoying PyTorch tensors, the examples from last Tuesday helped a lot.
+Could we get more examples on feed-forward neural networks before Oct 26?
+The TAs explained the NLTK preprocessing module very well on last Monday.
+The jump to LSTM forget gates is huge. I needed help on Nov 22 and got none.
+Really enjoying the NLTK preprocessing module, the examples from Nov 16 helped a lot.
+The NLTK preprocessing module finally makes sense after the lab on Sunday.
+Is the NLTK preprocessing module required for the project we submit on Sunday?
+I cannot keep up since Gensim Word2Vec on last Monday. Thinking of quitting.
+The pandas data cleaning module finally makes sense after the lab on yesterday.
+Feed-forward neural networks on Nov 22 was very clear, thank you.
+I missed TextBlob sentiment analysis on Oct 19, is there a recording?
+I missed the deadline on Oct 26 because prompt engineering took too long.
+The RNN sequence modeling week finally makes sense after the lab on Nov 16.
+My notebook crashed during the Matplotlib visualization session on Oct 26, any tips?
+SQL Advanced joins on Oct 26 was very clear, thank you.
+Great instructor for TextBlob sentiment analysis. I finished the assignment due on Oct 12 early.
+How many attempts do we get on the the n8n automation workshop quiz that opens on Dec 7?
+Gensim Word2Vec is very confusing and I failed the quiz on Oct 14.
+Great instructor for PyTorch tensors. I finished the assignment due on Sunday early.
+Could we get more examples on the pandas data cleaning module before Sunday?
+I missed PyTorch tensors on Oct 26, is there a recording?
+SpaCy Named Entity Recognition on Nov 2 was very clear, thank you.
+Great instructor for PyTorch tensors. I finished the assignment due on Nov 22 early.
+Great instructor for the Matplotlib visualization session. I finished the assignment due on Nov 22 early.
+Great instructor for the n8n automation workshop. I finished the assignment due on Dec 7 early.
+Is feed-forward neural networks required for the project we submit on Oct 12?
+I cannot keep up since the backpropagation lecture on Oct 5. Thinking of quitting.
+The TAs explained prompt engineering very well on Nov 22.
+How many attempts do we get on the LSTM forget gates quiz that opens on Oct 19?
+The RNN sequence modeling week finally makes sense after the lab on Nov 5.
+The jump to the RNN sequence modeling week is huge. I needed help on Nov 2 and got none.
+The Retrieval-Augmented Generation session finally makes sense after the lab on Nov 5.
+The TAs explained Gensim Word2Vec very well on Dec 7.
+My notebook crashed during the backpropagation lecture on yesterday, any tips?
+I cannot keep up since Gensim Word2Vec on Oct 19. Thinking of quitting.
+Really enjoying the pandas data cleaning module, the examples from Sunday helped a lot.
+I cannot keep up since SQL Advanced joins on Oct 26. Thinking of quitting.
+I am completely lost in feed-forward neural networks. The session on Nov 2 was too fast.
+How many attempts do we get on the spaCy Named Entity Recognition quiz that opens on Sunday?
+Where is the submission link for the the NLTK preprocessing module assignment due on Nov 2?
+Could we get more examples on the pandas data cleaning module before Sunday?
+My notebook crashed during prompt engineering on Sunday, any tips?
+The NLTK preprocessing module on last Monday was very clear, thank you.
+My notebook crashed during spaCy Named Entity Recognition on Nov 16, any tips?
+Loved prompt engineering! The recording from Nov 5 is excellent.
+The backpropagation lecture finally makes sense after the lab on Oct 5.
+Can someone share the slides for LSTM forget gates from yesterday?
+I missed the deadline on Oct 14 because SQL Advanced joins took too long.
+I am completely lost in the gradient descent module. The session on yesterday was too fast.
+I missed the deadline on Oct 19 because Gensim Word2Vec took too long.
+The TAs explained the n8n automation workshop very well on yesterday.
+Is SQL Advanced joins required for the project we submit on Nov 9?
+PyTorch tensors on Dec 7 was very clear, thank you.
+I missed the NLTK preprocessing module on Oct 26, is there a recording?
+None of the code from the gradient descent module works for me, and support has not answered since Oct 12.
+Could we get more examples on the Matplotlib visualization session before Oct 26?
+The TAs explained the n8n automation workshop very well on Nov 16.
+The TAs explained SQL Advanced joins very well on Oct 19.
+Loved the backpropagation lecture! The recording from Dec 7 is excellent.
+How many attempts do we get on the TextBlob sentiment analysis quiz that opens on Oct 14?
+I cannot keep up since prompt engineering on Oct 12. Thinking of quitting.
+Can someone share the slides for the NLTK preprocessing module from Nov 22?
+I cannot keep up since the backpropagation lecture on last Monday. Thinking of quitting.
+The pandas data cleaning module finally makes sense after the lab on Oct 26.
+Great instructor for the backpropagation lecture. I finished the assignment due on Nov 22 early.
+Loved Gensim Word2Vec! The recording from Nov 2 is excellent.
+The jump to prompt engineering is huge. I needed help on Sunday and got none.
+Prompt engineering on Oct 19 was very clear, thank you.
+Could we get more examples on the backpropagation lecture before Nov 9?
+My notebook crashed during the pandas data cleaning module on Oct 19, any tips?
+The backpropagation lecture is very confusing and I failed the quiz on Nov 22.
+I missed the deadline on Oct 5 because feed-forward neural networks took too long.
+The TAs explained TextBlob sentiment analysis very well on Nov 2.
+The TAs explained the gradient descent module very well on Oct 26.
+My notebook crashed during the RNN sequence modeling week on last Monday, any tips?
+Great instructor for the Retrieval-Augmented Generation session. I finished the assignment due on Nov 22 early.
+My notebook crashed during PyTorch tensors on Nov 22, any tips?
+I cannot keep up since the RNN sequence modeling week on Oct 5. Thinking of quitting.
+Is the Retrieval-Augmented Generation session required for the project we submit on Oct 19?
+Really enjoying the n8n automation workshop, the examples from Sunday helped a lot.
+Is feed-forward neural networks required for the project we submit on last Monday?
+I missed the deadline on Oct 12 because the gradient descent module took too long.
+I had internet problems on Oct 12 and missed the NLTK preprocessing module.
+I missed the deadline on yesterday because prompt engineering took too long.
+I cannot keep up since the gradient descent module on Nov 22. Thinking of quitting.
+Can someone share the slides for TextBlob sentiment analysis from Nov 9?
+My notebook crashed during the n8n automation workshop on last Tuesday, any tips?
+PyTorch tensors is very confusing and I failed the quiz on Sunday.
+Really enjoying Gensim Word2Vec, the examples from last Monday helped a lot.
+SQL Advanced joins on Nov 22 was very clear, thank you.
+How many attempts do we get on the LSTM forget gates quiz that opens on Oct 5?
+Is LSTM forget gates required for the project we submit on Oct 14?
+The Matplotlib visualization session on Oct 5 was very clear, thank you.
+I missed PyTorch tensors on Nov 30, is there a recording?
+Could we get more examples on TextBlob sentiment analysis before Nov 22?
+Can someone share the slides for the Retrieval-Augmented Generation session from Oct 5?
+Really enjoying prompt engineering, the examples from Oct 5 helped a lot.
+How many attempts do we get on the PyTorch tensors quiz that opens on Oct 14?
+Could we get more examples on the Retrieval-Augmented Generation session before Nov 2?
+I missed the deadline on Nov 2 because LSTM forget gates took too long.
+I cannot keep up since Gensim Word2Vec on Nov 9. Thinking of quitting.
+The gradient descent module is very confusing and I failed the quiz on Nov 2.
+Great instructor for the gradient descent module. I finished the assignment due on last Tuesday early.
+SQL Advanced joins finally makes sense after the lab on Oct 14.
+Where is the submission link for the SQL Advanced joins assignment due on Oct 5?
+None of the code from the RNN sequence modeling week works for me, and support has not answered since last Tuesday.
+Really enjoying the RNN sequence modeling week, the examples from Nov 22 helped a lot.
+I missed the deadline on Oct 19 because the RNN sequence modeling week took too long.
+Loved spaCy Named Entity Recognition! The recording from Oct 19 is excellent.
+Could we get more examples on LSTM forget gates before Oct 12?
+The NLTK preprocessing module is very confusing and I failed the quiz on Oct 19.
+Loved Gensim Word2Vec! The recording from Sunday is excellent.
+Is the gradient descent module required for the project we submit on Nov 5?
+The TAs explained the gradient descent module very well on Nov 30.
+I missed prompt engineering on Oct 14, is there a recording?
+I cannot keep up since the n8n automation workshop on Oct 14. Thinking of quitting.
+The TAs explained Gensim Word2Vec very well on Oct 5.
+Could we get more examples on SQL Advanced joins before last Tuesday?
+None of the code from the NLTK preprocessing module works for me, and support has not answered since Nov 5.
+The Retrieval-Augmented Generation session is very confusing and I failed the quiz on Dec 7.
+LSTM forget gates finally makes sense after the lab on Nov 16.
+Loved the backpropagation lecture! The recording from Oct 26 is excellent.
+I had internet problems on Nov 30 and missed the NLTK preprocessing module.
+I missed the deadline on yesterday because LSTM forget gates took too long.
+Can someone share the slides for LSTM forget gates from Oct 19?
+The TAs explained LSTM forget gates very well on Sunday.
+The TAs explained Gensim Word2Vec very well on yesterday.
+Could we get more examples on the Retrieval-Augmented Generation session before last Monday?
+Could we get more examples on LSTM forget gates before Nov 2?
+The RNN sequence modeling week finally makes sense after the lab on yesterday.
+Could we get more examples on the Matplotlib visualization session before Nov 2?
+The Retrieval-Augmented Generation session finally makes sense after the lab on last Monday.
+The n8n automation workshop on last Monday was very clear, thank you.
+I missed the deadline on Oct 14 because PyTorch tensors took too long.
+Can someone share the slides for feed-forward neural networks from Oct 26?
+PyTorch tensors on Sunday was very clear, thank you.
+How many attempts do we get on the TextBlob sentiment analysis quiz that opens on Dec 7?
+I missed the deadline on Oct 14 because SQL Advanced joins took too long.
+Really enjoying prompt engineering, the examples from Nov 16 helped a lot.
+Is the backpropagation lecture required for the project we submit on Oct 12?
+My notebook crashed during the Retrieval-Augmented Generation session on Oct 19, any tips?
+I cannot keep up since the pandas data cleaning module on Nov 2. Thinking of quitting.
+I had internet problems on Nov 30 and missed feed-forward neural networks.
+My notebook crashed during the backpropagation lecture on Dec 7, any tips?
+Could we get more examples on the RNN sequence modeling week before Nov 2?
+Great instructor for PyTorch tensors. I finished the assignment due on last Tuesday early.
+I missed prompt engineering on Nov 22, is there a recording?
+Is TextBlob sentiment analysis required for the project we submit on Oct 14?
+Loved the Matplotlib visualization session! The recording from Oct 5 is excellent.
+Is Gensim Word2Vec required for the project we submit on Nov 22?
+None of the code from spaCy Named Entity Recognition works for me, and support has not answered since yesterday.
+The TAs explained spaCy Named Entity Recognition very well on Oct 14.
+Really enjoying the NLTK preprocessing module, the examples from Nov 16 helped a lot.
+The jump to feed-forward neural networks is huge. I needed help on last Tuesday and got none.
+Loved the Matplotlib visualization session! The recording from Oct 26 is excellent.
+PyTorch tensors on Oct 19 was very clear, thank you.
+Can someone share the slides for PyTorch tensors from Nov 22?
+My notebook crashed during Gensim Word2Vec on last Monday, any tips?
+How many attempts do we get on the Gensim Word2Vec quiz that opens on Oct 19?
+The Matplotlib visualization session on Oct 12 was very clear, thank you.
+I missed the deadline on Nov 22 because the NLTK preprocessing module took too long.
+The TAs explained prompt engineering very well on Sunday.
+Feed-forward neural networks finally makes sense after the lab on Dec 7.
+Can someone share the slides for the n8n automation workshop from Nov 5?
+Great instructor for the RNN sequence modeling week. I finished the assignment due on Nov 2 early.
+I had internet problems on Nov 5 and missed spaCy Named Entity Recognition.
+Can someone share the slides for SQL Advanced joins from Nov 2?
+Could we get more examples on SQL Advanced joins before Sunday?
+My notebook crashed during spaCy Named Entity Recognition on Nov 5, any tips?
+The TAs explained the gradient descent module very well on last Monday.
+Where is the submission link for the PyTorch tensors assignment due on Nov 30?
+My notebook crashed during the gradient descent module on Nov 9, any tips?
+I had internet problems on Oct 12 and missed LSTM forget gates.
+Can someone share the slides for spaCy Named Entity Recognition from Nov 22?
+PyTorch tensors on Nov 2 was very clear, thank you.
+How many attempts do we get on the the Matplotlib visualization session quiz that opens on Nov 16?
+The TAs explained prompt engineering very well on last Monday.
+The Retrieval-Augmented Generation session finally makes sense after the lab on Sunday.
+The pandas data cleaning module finally makes sense after the lab on Nov 16.
+PyTorch tensors finally makes sense after the lab on Oct 12.
+How many attempts do we get on the the NLTK preprocessing module quiz that opens on Nov 2?
+I am completely lost in the n8n automation workshop. The session on Nov 5 was too fast.
+My notebook crashed during the Retrieval-Augmented Generation session on Sunday, any tips?
+Where is the submission link for the LSTM forget gates assignment due on Nov 16?
+Great instructor for PyTorch tensors. I finished the assignment due on Oct 12 early.
+I am completely lost in spaCy Named Entity Recognition. The session on Nov 22 was too fast.
+I had internet problems on Oct 5 and missed SQL Advanced joins.
+Loved the pandas data cleaning module! The recording from Oct 14 is excellent.
+Loved PyTorch tensors! The recording from yesterday is excellent.
+My notebook crashed during the n8n automation workshop on Oct 5, any tips?
+Is the RNN sequence modeling week required for the project we submit on last Tuesday?
+Loved TextBlob sentiment analysis! The recording from Oct 5 is excellent.
+I missed the backpropagation lecture on Nov 16, is there a recording?
+Is the backpropagation lecture required for the project we submit on Oct 5?
+Great instructor for LSTM forget gates. I finished the assignment due on Oct 12 early.
+Could we get more examples on spaCy Named Entity Recognition before Nov 2?
+Loved the Retrieval-Augmented Generation session! The recording from Oct 5 is excellent.
+Could we get more examples on LSTM forget gates before yesterday?
+Really enjoying Gensim Word2Vec, the examples from Oct 19 helped a lot.
+I had internet problems on last Tuesday and missed Gensim Word2Vec.
+Loved Gensim Word2Vec! The recording from Nov 5 is excellent.
+The TAs explained PyTorch tensors very well on Nov 9.
+Can someone share the slides for the gradient descent module from Oct 19?
+The jump to the Matplotlib visualization session is huge. I needed help on last Tuesday and got none.
+LSTM forget gates on Oct 26 was very clear, thank you.
+Really enjoying prompt engineering, the examples from Oct 12 helped a lot.
+Really enjoying spaCy Named Entity Recognition, the examples from Oct 19 helped a lot.
+Where is the submission link for the the NLTK preprocessing module assignment due on Oct 14?
+I missed PyTorch tensors on last Monday, is there a recording?
+The Matplotlib visualization session finally makes sense after the lab on Nov 5.
+I had internet problems on Nov 2 and missed SQL Advanced joins.
+Loved the n8n automation workshop! The recording from Nov 22 is excellent.
+I missed the deadline on last Monday because the backpropagation lecture took too long.
+Great instructor for the pandas data cleaning module. I finished the assignment due on Nov 30 early.
+I am completely lost in the Matplotlib visualization session. The session on Oct 19 was too fast.
+Really enjoying the gradient descent module, the examples from last Tuesday helped a lot.
+None of the code from TextBlob sentiment analysis works for me, and support has not answered since Oct 26.
+The NLTK preprocessing module finally makes sense after the lab on last Tuesday.
+Can someone share the slides for feed-forward neural networks from Dec 7?
+Could we get more examples on SQL Advanced joins before Oct 12?
+I am completely lost in TextBlob sentiment analysis. The session on Oct 26 was too fast.
+The RNN sequence modeling week finally makes sense after the lab on yesterday.
+I missed the RNN sequence modeling week on last Tuesday, is there a recording?
+The TAs explained SQL Advanced joins very well on Oct 14.
+I am completely lost in feed-forward neural networks. The session on Nov 16 was too fast.
+The TAs explained TextBlob sentiment analysis very well on Nov 30.
+Loved PyTorch tensors! The recording from Nov 2 is excellent.
+I missed the pandas data cleaning module on Oct 12, is there a recording?
+I missed the deadline on Nov 2 because feed-forward neural networks took too long.
+I am completely lost in the NLTK preprocessing module. The session on last Monday was too fast.
+Is the Retrieval-Augmented Generation session required for the project we submit on Nov 2?
+The pandas data cleaning module finally makes sense after the lab on Nov 16.
+Great instructor for Gensim Word2Vec. I finished the assignment due on Oct 12 early.
+I missed LSTM forget gates on Oct 5, is there a recording?
+Feed-forward neural networks on Nov 16 was very clear, thank you.
+The backpropagation lecture is very confusing and I failed the quiz on Oct 5.
+None of the code from the pandas data cleaning module works for me, and support has not answered since last Monday.
+None of the code from the backpropagation lecture works for me, and support has not answered since Nov 9.
+The n8n automation workshop is very confusing and I failed the quiz on last Monday.
+I had internet problems on Nov 2 and missed the Retrieval-Augmented Generation session.
+I had internet problems on Nov 5 and missed the backpropagation lecture.
+I missed PyTorch tensors on Dec 7, is there a recording?
+The jump to feed-forward neural networks is huge. I needed help on Oct 12 and got none.
+The TAs explained SQL Advanced joins very well on Dec 7.
+I missed the deadline on Nov 5 because the gradient descent module took too long.
+Really enjoying the gradient descent module, the examples from last Tuesday helped a lot.
+Where is the submission link for the feed-forward neural networks assignment due on Nov 5?
+How many attempts do we get on the prompt engineering quiz that opens on Oct 5?
+PyTorch tensors on Dec 7 was very clear, thank you.
+I missed SQL Advanced joins on Oct 5, is there a recording?
+The jump to the Matplotlib visualization session is huge. I needed help on Oct 5 and got none.
+None of the code from the NLTK preprocessing module works for me, and support has not answered since Oct 19.
+I missed the pandas data cleaning module on yesterday, is there a recording?
+Could we get more examples on prompt engineering before Oct 5?
+Where is the submission link for the the NLTK preprocessing module assignment due on Nov 9?
+My notebook crashed during LSTM forget gates on Nov 16, any tips?
+The TAs explained the backpropagation lecture very well on Nov 2.
+I missed SQL Advanced joins on Nov 9, is there a recording?
+Great instructor for Gensim Word2Vec. I finished the assignment due on Oct 5 early.
+The RNN sequence modeling week finally makes sense after the lab on Nov 16.
+The jump to the NLTK preprocessing module is huge. I needed help on Oct 5 and got none.
+My notebook crashed during feed-forward neural networks on Sunday, any tips?
+Where is the submission link for the spaCy Named Entity Recognition assignment due on Sunday?
+I am completely lost in TextBlob sentiment analysis. The session on Nov 2 was too fast.
+Where is the submission link for the feed-forward neural networks assignment due on last Tuesday?
+How many attempts do we get on the the backpropagation lecture quiz that opens on Dec 7?
+Can someone share the slides for prompt engineering from yesterday?
+Really enjoying the Retrieval-Augmented Generation session, the examples from Oct 19 helped a lot.
+My notebook crashed during the n8n automation workshop on last Tuesday, any tips?
+Could we get more examples on TextBlob sentiment analysis before Nov 30?
+Is the gradient descent module required for the project we submit on Oct 12?
+Can someone share the slides for prompt engineering from Oct 12?
+Great instructor for the backpropagation lecture. I finished the assignment due on Nov 9 early.
+Great instructor for SQL Advanced joins. I finished the assignment due on Oct 5 early.
+Where is the submission link for the PyTorch tensors assignment due on last Tuesday?
+My notebook crashed during the backpropagation lecture on yesterday, any tips?
+The TAs explained LSTM forget gates very well on Oct 14.
+I had internet problems on Oct 5 and missed TextBlob sentiment analysis.
+I am completely lost in SQL Advanced joins. The session on Oct 12 was too fast.
+Really enjoying the Retrieval-Augmented Generation session, the examples from Nov 30 helped a lot.
+Is the n8n automation workshop required for the project we submit on Nov 16?
+Loved the gradient descent module! The recording from Nov 5 is excellent.
+None of the code from Gensim Word2Vec works for me, and support has not answered since Oct 5.
+The pandas data cleaning module on last Tuesday was very clear, thank you.
+Could we get more examples on SQL Advanced joins before last Tuesday?
+Is the gradient descent module required for the project we submit on Oct 19?
+Loved feed-forward neural networks! The recording from Nov 2 is excellent.
+I missed feed-forward neural networks on Nov 16, is there a recording?
+Can someone share the slides for the gradient descent module from Nov 22?
+Loved the backpropagation lecture! The recording from Oct 19 is excellent.
+Really enjoying the Matplotlib visualization session, the examples from Nov 9 helped a lot.
+Could we get more examples on TextBlob sentiment analysis before yesterday?
+I cannot keep up since the Matplotlib visualization session on Oct 26. Thinking of quitting.
+The jump to TextBlob sentiment analysis is huge. I needed help on Nov 30 and got none.
+Is spaCy Named Entity Recognition required for the project we submit on Nov 2?
+How many attempts do we get on the LSTM forget gates quiz that opens on Oct 19?
+The TAs explained Gensim Word2Vec very well on Dec 7.
+I missed feed-forward neural networks on Nov 5, is there a recording?
+Great instructor for the Retrieval-Augmented Generation session. I finished the assignment due on Nov 16 early.
+How many attempts do we get on the the pandas data cleaning module quiz that opens on Dec 7?
+Where is the submission link for the the backpropagation lecture assignment due on Sunday?
+My notebook crashed during PyTorch tensors on Oct 14, any tips?
+Where is the submission link for the SQL Advanced joins assignment due on last Tuesday?
+I missed the Matplotlib visualization session on Nov 30, is there a recording?
+The TAs explained prompt engineering very well on Nov 30.
+Loved SQL Advanced joins! The recording from Sunday is excellent.
+How many attempts do we get on the the Matplotlib visualization session quiz that opens on Oct 19?
+The TAs explained the Matplotlib visualization session very well on Nov 9.
+Great instructor for prompt engineering. I finished the assignment due on Oct 19 early.
+The TAs explained the Matplotlib visualization session very well on last Monday.
+Really enjoying feed-forward neural networks, the examples from Nov 22 helped a lot.
+The TAs explained the gradient descent module very well on last Tuesday.
+I cannot keep up since the Retrieval-Augmented Generation session on Nov 16. Thinking of quitting.
+The TAs explained the gradient descent module very well on last Tuesday.
+The TAs explained the backpropagation lecture very well on Nov 30.
+Could we get more examples on the NLTK preprocessing module before last Tuesday?
+Loved Gensim Word2Vec! The recording from Oct 12 is excellent.
+Really enjoying feed-forward neural networks, the examples from Sunday helped a lot.
+Can someone share the slides for prompt engineering from Oct 12?
+The TAs explained the NLTK preprocessing module very well on Oct 26.
+Can someone share the slides for spaCy Named Entity Recognition from Oct 5?
+I missed feed-forward neural networks on Nov 22, is there a recording?
+Is the Retrieval-Augmented Generation session required for the project we submit on Nov 30?
+The gradient descent module on Nov 5 was very clear, thank you.
+How many attempts do we get on the the gradient descent module quiz that opens on Nov 5?
+How many attempts do we get on the spaCy Named Entity Recognition quiz that opens on Nov 22?
+I missed the backpropagation lecture on Oct 12, is there a recording?
+I missed spaCy Named Entity Recognition on Oct 12, is there a recording?
+None of the code from the backpropagation lecture works for me, and support has not answered since Oct 14.
+I cannot keep up since the pandas data cleaning module on Nov 2. Thinking of quitting.
+Gensim Word2Vec is very confusing and I failed the quiz on yesterday.
+Where is the submission link for the the pandas data cleaning module assignment due on yesterday?
+Where is the submission link for the the pandas data cleaning module assignment due on Oct 12?
+Could we get more examples on the backpropagation lecture before last Monday?
+Great instructor for SQL Advanced joins. I finished the assignment due on Oct 12 early.
+I missed the backpropagation lecture on Oct 19, is there a recording?
+The TAs explained PyTorch tensors very well on Nov 16.
+The RNN sequence modeling week on Nov 30 was very clear, thank you.
+I missed the deadline on last Tuesday because prompt engineering took too long.
+Can someone share the slides for the Matplotlib visualization session from Oct 5?
+Really enjoying SQL Advanced joins, the examples from Nov 30 helped a lot.
+Great instructor for spaCy Named Entity Recognition. I finished the assignment due on Oct 12 early.
+Could we get more examples on the NLTK preprocessing module before Nov 16?
+The jump to the n8n automation workshop is huge. I needed help on Sunday and got none.
+Really enjoying SQL Advanced joins, the examples from Oct 5 helped a lot.
+The Matplotlib visualization session on Nov 30 was very clear, thank you.
+Could we get more examples on the Matplotlib visualization session before Nov 9?
+The TAs explained the gradient descent module very well on Nov 5.
+I am completely lost in the NLTK preprocessing module. The session on Nov 16 was too fast.
+I am completely lost in the RNN sequence modeling week. The session on Oct 19 was too fast.
+The Matplotlib visualization session on last Monday was very clear, thank you.
+I am completely lost in the RNN sequence modeling week. The session on last Monday was too fast.
+Loved LSTM forget gates! The recording from Oct 26 is excellent.
+Is the NLTK preprocessing module required for the project we submit on Sunday?
+Could we get more examples on SQL Advanced joins before Oct 12?
+LSTM forget gates finally makes sense after the lab on Oct 14.
+Loved the NLTK preprocessing module! The recording from Oct 19 is excellent.
+I had internet problems on Nov 9 and missed prompt engineering.
+The gradient descent module is very confusing and I failed the quiz on Nov 9.
+Great instructor for spaCy Named Entity Recognition. I finished the assignment due on Oct 19 early.
+I cannot keep up since the pandas data cleaning module on Oct 5. Thinking of quitting.
+Can someone share the slides for the Retrieval-Augmented Generation session from last Tuesday?
+Gensim Word2Vec on Oct 12 was very clear, thank you.
+Is the n8n automation workshop required for the project we submit on Nov 30?
+Great instructor for prompt engineering. I finished the assignment due on yesterday early.
+Really enjoying the RNN sequence modeling week, the examples from Nov 30 helped a lot.
+Can someone share the slides for the pandas data cleaning module from Oct 14?
+Really enjoying SQL Advanced joins, the examples from Oct 14 helped a lot.
+Really enjoying TextBlob sentiment analysis, the examples from Nov 9 helped a lot.
+Really enjoying the n8n automation workshop, the examples from Nov 2 helped a lot.
+Can someone share the slides for the Retrieval-Augmented Generation session from Oct 26?
+None of the code from SQL Advanced joins works for me, and support has not answered since Nov 22.
+Can someone share the slides for the Retrieval-Augmented Generation session from Nov 9?
+My notebook crashed during LSTM forget gates on Dec 7, any tips?
+Can someone share the slides for the gradient descent module from Oct 5?
+I missed the deadline on Nov 5 because the NLTK preprocessing module took too long.
+The jump to the Retrieval-Augmented Generation session is huge. I needed help on Nov 2 and got none.
+The backpropagation lecture is very confusing and I failed the quiz on Oct 14.
+Where is the submission link for the the RNN sequence modeling week assignment due on Nov 9?
+Loved the NLTK preprocessing module! The recording from Nov 5 is excellent.
+I cannot keep up since SQL Advanced joins on Oct 19. Thinking of quitting.
+The jump to the pandas data cleaning module is huge. I needed help on Oct 5 and got none.
+Could we get more examples on PyTorch tensors before Oct 12?
+My notebook crashed during PyTorch tensors on Nov 22, any tips?
+Could we get more examples on spaCy Named Entity Recognition before Oct 12?
+My notebook crashed during PyTorch tensors on Nov 30, any tips?
+The Retrieval-Augmented Generation session is very confusing and I failed the quiz on Nov 22.
+Is spaCy Named Entity Recognition required for the project we submit on last Tuesday?
+How many attempts do we get on the prompt engineering quiz that opens on Nov 22?
+Really enjoying prompt engineering, the examples from Nov 30 helped a lot.
+How many attempts do we get on the the Matplotlib visualization session quiz that opens on Oct 14?
+The Retrieval-Augmented Generation session is very confusing and I failed the quiz on Oct 12.
+Can someone share the slides for the backpropagation lecture from yesterday?
+Could we get more examples on feed-forward neural networks before last Tuesday?
+Gensim Word2Vec finally makes sense after the lab on Nov 5.
+Could we get more examples on the pandas data cleaning module before Oct 26?
+The gradient descent module finally makes sense after the lab on Oct 12.
+Great instructor for spaCy Named Entity Recognition. I finished the assignment due on Oct 26 early.
+None of the code from the backpropagation lecture works for me, and support has not answered since Sunday.
+SQL Advanced joins is very confusing and I failed the quiz on Dec 7.
+SpaCy Named Entity Recognition on Nov 5 was very clear, thank you.
+Is SQL Advanced joins required for the project we submit on Dec 7?
+Loved the RNN sequence modeling week! The recording from Nov 9 is excellent.
+Where is the submission link for the SQL Advanced joins assignment due on Sunday?
+Really enjoying Gensim Word2Vec, the examples from yesterday helped a lot.
+The Retrieval-Augmented Generation session on Nov 2 was very clear, thank you.
+The jump to the backpropagation lecture is huge. I needed help on Oct 14 and got none.
+Really enjoying the gradient descent module, the examples from Oct 12 helped a lot.
+Really enjoying SQL Advanced joins, the examples from Oct 19 helped a lot.
+TextBlob sentiment analysis on Oct 12 was very clear, thank you.
+I missed PyTorch tensors on Nov 30, is there a recording?
+I missed the Retrieval-Augmented Generation session on Oct 14, is there a recording?
+TextBlob sentiment analysis finally makes sense after the lab on Dec 7.
+My notebook crashed during TextBlob sentiment analysis on Oct 5, any tips?
+The TAs explained SQL Advanced joins very well on Nov 2.
+The jump to Gensim Word2Vec is huge. I needed help on Nov 9 and got none.
+TextBlob sentiment analysis on Oct 19 was very clear, thank you.
+Could we get more examples on PyTorch tensors before Nov 9?
+Where is the submission link for the the gradient descent module assignment due on Dec 7?
+TextBlob sentiment analysis on Nov 5 was very clear, thank you.
+None of the code from the RNN sequence modeling week works for me, and support has not answered since Oct 5.
+Loved the Matplotlib visualization session! The recording from Nov 5 is excellent.
+I had internet problems on Nov 22 and missed SQL Advanced joins.
+I missed the deadline on last Monday because PyTorch tensors took too long.
+The RNN sequence modeling week finally makes sense after the lab on last Tuesday.
+Can someone share the slides for the Retrieval-Augmented Generation session from Nov 9?
+Could we get more examples on prompt engineering before Oct 19?
+The jump to the Matplotlib visualization session is huge. I needed help on Oct 14 and got none.
+The jump to TextBlob sentiment analysis is huge. I needed help on Nov 2 and got none.
+I had internet problems on Nov 9 and missed LSTM forget gates.
+Great instructor for feed-forward neural networks. I finished the assignment due on Nov 22 early.
+The TAs explained the pandas data cleaning module very well on Nov 2.
+I missed the backpropagation lecture on Oct 26, is there a recording?
+None of the code from SQL Advanced joins works for me, and support has not answered since Nov 5.
+How many attempts do we get on the TextBlob sentiment analysis quiz that opens on last Monday?
+Feed-forward neural networks on Sunday was very clear, thank you.
+Is spaCy Named Entity Recognition required for the project we submit on Sunday?
+The NLTK preprocessing module on Sunday was very clear, thank you.
+The jump to TextBlob sentiment analysis is huge. I needed help on Oct 12 and got none.
+The jump to prompt engineering is huge. I needed help on Oct 5 and got none.
+The NLTK preprocessing module on Oct 12 was very clear, thank you.
+How many attempts do we get on the PyTorch tensors quiz that opens on Nov 5?
+I missed PyTorch tensors on Dec 7, is there a recording?
+Really enjoying feed-forward neural networks, the examples from last Monday helped a lot.
+Loved PyTorch tensors! The recording from last Tuesday is excellent.
+Really enjoying TextBlob sentiment analysis, the examples from Oct 14 helped a lot.
+The jump to the Retrieval-Augmented Generation session is huge. I needed help on Nov 16 and got none.
+Is the Matplotlib visualization session required for the project we submit on Dec 7?
+I missed the Matplotlib visualization session on Oct 19, is there a recording?
+Can someone share the slides for PyTorch tensors from Nov 2?
+PyTorch tensors is very confusing and I failed the quiz on Nov 5.
+Gensim Word2Vec is very confusing and I failed the quiz on Oct 26.
+Is the pandas data cleaning module required for the project we submit on Nov 5?
+I missed LSTM forget gates on last Monday, is there a recording?
+Is feed-forward neural networks required for the project we submit on Oct 14?
+I had internet problems on Oct 12 and missed the pandas data cleaning module.
+Loved SQL Advanced joins! The recording from Nov 30 is excellent.
+Could we get more examples on the gradient descent module before Nov 5?
+Really enjoying TextBlob sentiment analysis, the examples from last Monday helped a lot.
+Great instructor for SQL Advanced joins. I finished the assignment due on Nov 16 early.
+How many attempts do we get on the the Matplotlib visualization session quiz that opens on Nov 16?
+Is the Matplotlib visualization session required for the project we submit on Nov 9?
+The Matplotlib visualization session on Oct 14 was very clear, thank you.
+Really enjoying the NLTK preprocessing module, the examples from Oct 12 helped a lot.
+PyTorch tensors is very confusing and I failed the quiz on last Monday.
+Could we get more examples on spaCy Named Entity Recognition before last Tuesday?
+PyTorch tensors finally makes sense after the lab on Oct 5.
+Prompt engineering on yesterday was very clear, thank you.
+I had internet problems on Oct 5 and missed TextBlob sentiment analysis.
+The backpropagation lecture finally makes sense after the lab on Nov 30.
+The n8n automation workshop is very confusing and I failed the quiz on Nov 5.
+The TAs explained the Matplotlib visualization session very well on Oct 5.
+I missed the deadline on Oct 12 because TextBlob sentiment analysis took too long.
+My notebook crashed during the pandas data cleaning module on Oct 14, any tips?
+Could we get more examples on the Retrieval-Augmented Generation session before Nov 30?
+Loved LSTM forget gates! The recording from Nov 2 is excellent.
+Can someone share the slides for feed-forward neural networks from Nov 5?
+The jump to the gradient descent module is huge. I needed help on last Tuesday and got none.
+I am completely lost in spaCy Named Entity Recognition. The session on Oct 14 was too fast.
+Is the Matplotlib visualization session required for the project we submit on yesterday?
+My notebook crashed during TextBlob sentiment analysis on yesterday, any tips?
+I had internet problems on Oct 19 and missed the NLTK preprocessing module.
+The TAs explained PyTorch tensors very well on Oct 26.
+Is LSTM forget gates required for the project we submit on last Monday?
+The Retrieval-Augmented Generation session on Nov 2 was very clear, thank you.
+I am completely lost in feed-forward neural networks. The session on Nov 16 was too fast.
+Is SQL Advanced joins required for the project we submit on Dec 7?
+I missed the deadline on Nov 2 because the backpropagation lecture took too long.
+Could we get more examples on the backpropagation lecture before Nov 9?
+Where is the submission link for the SQL Advanced joins assignment due on Nov 22?
+Can someone share the slides for prompt engineering from Nov 30?
+How many attempts do we get on the TextBlob sentiment analysis quiz that opens on Oct 14?
+SQL Advanced joins on Oct 14 was very clear, thank you.
+How many attempts do we get on the the n8n automation workshop quiz that opens on Nov 22?
+The TAs explained prompt engineering very well on Nov 9.
+My notebook crashed during TextBlob sentiment analysis on last Monday, any tips?
+I missed prompt engineering on Oct 12, is there a recording?
+My notebook crashed during the Matplotlib visualization session on Sunday, any tips?
+The RNN sequence modeling week is very confusing and I failed the quiz on Nov 16.
+Great instructor for the n8n automation workshop. I finished the assignment due on Oct 5 early.
+Great instructor for the n8n automation workshop. I finished the assignment due on Oct 5 early.
+I cannot keep up since the backpropagation lecture on Oct 14. Thinking of quitting.
+Great instructor for the Matplotlib visualization session. I finished the assignment due on Nov 9 early.
+The NLTK preprocessing module finally makes sense after the lab on Oct 26.
+SpaCy Named Entity Recognition finally makes sense after the lab on Nov 9.
+Prompt engineering is very confusing and I failed the quiz on last Monday.
+I cannot keep up since feed-forward neural networks on Oct 19. Thinking of quitting.
+Really enjoying the Matplotlib visualization session, the examples from Nov 30 helped a lot.
+Loved the Retrieval-Augmented Generation session! The recording from Oct 12 is excellent.
+Can someone share the slides for spaCy Named Entity Recognition from Nov 9?
+LSTM forget gates is very confusing and I failed the quiz on Nov 16.
+I cannot keep up since feed-forward neural networks on Oct 12. Thinking of quitting.
+I am completely lost in spaCy Named Entity Recognition. The session on Nov 9 was too fast.
+Is spaCy Named Entity Recognition required for the project we submit on last Tuesday?
+I missed the RNN sequence modeling week on Oct 5, is there a recording?
+Great instructor for the gradient descent module. I finished the assignment due on last Monday early.
+The jump to the Retrieval-Augmented Generation session is huge. I needed help on Nov 9 and got none.
+Could we get more examples on PyTorch tensors before Nov 9?
+The TAs explained the Retrieval-Augmented Generation session very well on yesterday.
+I cannot keep up since the gradient descent module on Nov 9. Thinking of quitting.
+I cannot keep up since TextBlob sentiment analysis on yesterday. Thinking of quitting.
+My notebook crashed during the Retrieval-Augmented Generation session on Oct 12, any tips?
+The TAs explained LSTM forget gates very well on Dec 7.
+I missed the deadline on yesterday because the pandas data cleaning module took too long.
+How many attempts do we get on the the Retrieval-Augmented Generation session quiz that opens on Nov 9?
+Great instructor for SQL Advanced joins. I finished the assignment due on Oct 14 early.
+Where is the submission link for the the backpropagation lecture assignment due on Nov 16?
+SQL Advanced joins on Sunday was very clear, thank you.
+I missed the deadline on Nov 5 because LSTM forget gates took too long.
+Can someone share the slides for Gensim Word2Vec from Oct 5?
+I missed the RNN sequence modeling week on Oct 5, is there a recording?
+The jump to the NLTK preprocessing module is huge. I needed help on Oct 26 and got none.
+I cannot keep up since the Matplotlib visualization session on last Tuesday. Thinking of quitting.
+I had internet problems on Sunday and missed the gradient descent module.
+Where is the submission link for the LSTM forget gates assignment due on Nov 16?
+Really enjoying the Retrieval-Augmented Generation session, the examples from Oct 19 helped a lot.
+Can someone share the slides for the backpropagation lecture from Nov 30?
+Loved the RNN sequence modeling week! The recording from Nov 30 is excellent.
+I had internet problems on Nov 30 and missed the Matplotlib visualization session.
+I am completely lost in the backpropagation lecture. The session on Nov 30 was too fast.
+The TAs explained Gensim Word2Vec very well on Oct 19.
+Where is the submission link for the Gensim Word2Vec assignment due on Oct 14?
+Loved Gensim Word2Vec! The recording from Nov 5 is excellent.
+The TAs explained prompt engineering very well on Nov 22.
+The TAs explained prompt engineering very well on last Tuesday.
+I missed the deadline on last Monday because TextBlob sentiment analysis took too long.
+Great instructor for feed-forward neural networks. I finished the assignment due on last Monday early.
+The TAs explained spaCy Named Entity Recognition very well on Nov 30.
+My notebook crashed during the n8n automation workshop on Nov 5, any tips?
+The TAs explained the RNN sequence modeling week very well on Nov 9.
+Loved TextBlob sentiment analysis! The recording from Oct 26 is excellent.
+I missed the gradient descent module on Nov 5, is there a recording?
+I missed PyTorch tensors on Oct 26, is there a recording?
+I missed the deadline on Oct 14 because Gensim Word2Vec took too long.
+LSTM forget gates on Nov 30 was very clear, thank you.
+Really enjoying feed-forward neural networks, the examples from Nov 16 helped a lot.
+I missed the deadline on last Monday because the pandas data cleaning module took too long.
+The jump to TextBlob sentiment analysis is huge. I needed help on Nov 5 and got none.
+I had internet problems on Oct 26 and missed the n8n automation workshop.
+Where is the submission link for the SQL Advanced joins assignment due on Oct 12?
+I missed PyTorch tensors on Nov 22, is there a recording?
+Can someone share the slides for the RNN sequence modeling week from yesterday?
+Really enjoying feed-forward neural networks, the examples from Nov 9 helped a lot.
+Great instructor for SQL Advanced joins. I finished the assignment due on Sunday early.
+The backpropagation lecture finally makes sense after the lab on Oct 19.
+Really enjoying the NLTK preprocessing module, the examples from Nov 2 helped a lot.
+Gensim Word2Vec is very confusing and I failed the quiz on Oct 5.
+The TAs explained prompt engineering very well on Nov 30.
+Is feed-forward neural networks required for the project we submit on Nov 22?
+The RNN sequence modeling week finally makes sense after the lab on Nov 16.
+PyTorch tensors on Nov 2 was very clear, thank you.
+Great instructor for prompt engineering. I finished the assignment due on Dec 7 early.
+The NLTK preprocessing module finally makes sense after the lab on Oct 19.
+I cannot keep up since TextBlob sentiment analysis on last Tuesday. Thinking of quitting.
+My notebook crashed during SQL Advanced joins on Oct 14, any tips?
+Could we get more examples on Gensim Word2Vec before Nov 5?
+I had internet problems on Sunday and missed LSTM forget gates.
+I missed the Retrieval-Augmented Generation session on Oct 26, is there a recording?
+The TAs explained the RNN sequence modeling week very well on Nov 22.
+The RNN sequence modeling week finally makes sense after the lab on Oct 12.
+Is the Retrieval-Augmented Generation session required for the project we submit on Nov 5?
+My notebook crashed during the Matplotlib visualization session on Oct 5, any tips?
+Loved PyTorch tensors! The recording from Oct 5 is excellent.
+I missed feed-forward neural networks on Oct 26, is there a recording?
+Loved the NLTK preprocessing module! The recording from Oct 19 is excellent.
+Where is the submission link for the Gensim Word2Vec assignment due on yesterday?
+The TAs explained the pandas data cleaning module very well on Nov 22.
+Really enjoying LSTM forget gates, the examples from Oct 14 helped a lot.
+Really enjoying feed-forward neural networks, the examples from Sunday helped a lot.
+I had internet problems on Nov 16 and missed feed-forward neural networks.
+I missed the Retrieval-Augmented Generation session on Oct 26, is there a recording?
+Feed-forward neural networks finally makes sense after the lab on last Tuesday.
+Is spaCy Named Entity Recognition required for the project we submit on Oct 26?
+Great instructor for the n8n automation workshop. I finished the assignment due on Nov 9 early.
+Really enjoying prompt engineering, the examples from last Tuesday helped a lot.
+None of the code from the backpropagation lecture works for me, and support has not answered since last Tuesday.
+I missed the deadline on Nov 2 because the backpropagation lecture took too long.
+Where is the submission link for the the RNN sequence modeling week assignment due on Nov 2?
+I missed the deadline on Nov 9 because the RNN sequence modeling week took too long.
+I cannot keep up since the n8n automation workshop on Oct 5. Thinking of quitting.
+Can someone share the slides for prompt engineering from Oct 12?
+Where is the submission link for the feed-forward neural networks assignment due on Dec 7?
+I missed LSTM forget gates on Nov 30, is there a recording?
+Great instructor for the pandas data cleaning module. I finished the assignment due on Oct 5 early.
+The jump to TextBlob sentiment analysis is huge. I needed help on Oct 19 and got none.
+Where is the submission link for the PyTorch tensors assignment due on Oct 14?
+None of the code from Gensim Word2Vec works for me, and support has not answered since Oct 14.
+How many attempts do we get on the the backpropagation lecture quiz that opens on Oct 5?
+I had internet problems on Oct 5 and missed the NLTK preprocessing module.
+Great instructor for the NLTK preprocessing module. I finished the assignment due on Nov 5 early.
+Where is the submission link for the PyTorch tensors assignment due on Dec 7?
+How many attempts do we get on the TextBlob sentiment analysis quiz that opens on Nov 2?
+I had internet problems on Nov 9 and missed LSTM forget gates.
+Could we get more examples on the pandas data cleaning module before Oct 5?
+I cannot keep up since the pandas data cleaning module on Nov 5. Thinking of quitting.
+I cannot keep up since the Matplotlib visualization session on Nov 5. Thinking of quitting.
+LSTM forget gates is very confusing and I failed the quiz on last Monday.
+Where is the submission link for the the n8n automation workshop assignment due on Nov 30?
+PyTorch tensors finally makes sense after the lab on Nov 5.
+Is the n8n automation workshop required for the project we submit on yesterday?
+Great instructor for Gensim Word2Vec. I finished the assignment due on Nov 9 early.
+LSTM forget gates on Oct 26 was very clear, thank you.
+Is the backpropagation lecture required for the project we submit on Oct 12?
+I missed the deadline on Dec 7 because the pandas data cleaning module took too long.
+Where is the submission link for the the RNN sequence modeling week assignment due on Nov 30?
+How many attempts do we get on the feed-forward neural networks quiz that opens on yesterday?
+I had internet problems on Nov 2 and missed PyTorch tensors.
+Where is the submission link for the Gensim Word2Vec assignment due on Dec 7?
+My notebook crashed during feed-forward neural networks on last Tuesday, any tips?
+I missed Gensim Word2Vec on last Monday, is there a recording?
+I cannot keep up since the Matplotlib visualization session on Dec 7. Thinking of quitting.
+Is spaCy Named Entity Recognition required for the project we submit on yesterday?
+SQL Advanced joins is very confusing and I failed the quiz on Nov 5.
+None of the code from spaCy Named Entity Recognition works for me, and support has not answered since last Tuesday.
+I missed the RNN sequence modeling week on Nov 30, is there a recording?
+Is spaCy Named Entity Recognition required for the project we submit on Nov 16?
+Could we get more examples on the gradient descent module before Oct 5?
+Prompt engineering on Oct 26 was very clear, thank you.
+Is spaCy Named Entity Recognition required for the project we submit on Oct 19?
+The TAs explained the Retrieval-Augmented Generation session very well on Nov 2.
+The NLTK preprocessing module is very confusing and I failed the quiz on Sunday.
+I missed the n8n automation workshop on last Tuesday, is there a recording?
+The Retrieval-Augmented Generation session is very confusing and I failed the quiz on last Monday.
+How many attempts do we get on the prompt engineering quiz that opens on Oct 12?
+I cannot keep up since the n8n automation workshop on Nov 16. Thinking of quitting.
+I cannot keep up since SQL Advanced joins on Nov 9. Thinking of quitting.
+Really enjoying prompt engineering, the examples from Oct 26 helped a lot.
+Really enjoying the RNN sequence modeling week, the examples from Oct 26 helped a lot.
+None of the code from Gensim Word2Vec works for me, and support has not answered since last Monday.
+SQL Advanced joins finally makes sense after the lab on Sunday.
+My notebook crashed during TextBlob sentiment analysis on Nov 16, any tips?
+The TAs explained the pandas data cleaning module very well on last Tuesday.
+I had internet problems on Nov 22 and missed TextBlob sentiment analysis.
+None of the code from the NLTK preprocessing module works for me, and support has not answered since Oct 12.
+The jump to the pandas data cleaning module is huge. I needed help on Nov 30 and got none.
+Really enjoying the Matplotlib visualization session, the examples from Nov 9 helped a lot.
+Can someone share the slides for prompt engineering from Oct 14?
+Feed-forward neural networks on Oct 14 was very clear, thank you.
+I cannot keep up since feed-forward neural networks on Oct 19. Thinking of quitting.
+Loved SQL Advanced joins! The recording from Sunday is excellent.
+Prompt engineering finally makes sense after the lab on Nov 5.
+How many attempts do we get on the TextBlob sentiment analysis quiz that opens on Sunday?
+The TAs explained TextBlob sentiment analysis very well on Oct 14.
+Can someone share the slides for TextBlob sentiment analysis from Oct 14?
+The TAs explained feed-forward neural networks very well on yesterday.
+My notebook crashed during TextBlob sentiment analysis on Dec 7, any tips?
+TextBlob sentiment analysis finally makes sense after the lab on Oct 5.
+Great instructor for prompt engineering. I finished the assignment due on Oct 12 early.
+Gensim Word2Vec is very confusing and I failed the quiz on Nov 22.
+I missed feed-forward neural networks on Nov 16, is there a recording?
+Great instructor for the pandas data cleaning module. I finished the assignment due on Nov 2 early.
+I had internet problems on Oct 14 and missed the NLTK preprocessing module.
+My notebook crashed during PyTorch tensors on Nov 5, any tips?
+Great instructor for feed-forward neural networks. I finished the assignment due on Oct 14 early.
+Is the NLTK preprocessing module required for the project we submit on Nov 22?
+My notebook crashed during PyTorch tensors on Nov 16, any tips?
+I cannot keep up since prompt engineering on Nov 9. Thinking of quitting.
+How many attempts do we get on the the Matplotlib visualization session quiz that opens on Sunday?
+Is SQL Advanced joins required for the project we submit on last Monday?
+My notebook crashed during SQL Advanced joins on Oct 5, any tips?
+The pandas data cleaning module finally makes sense after the lab on last Monday.
+LSTM forget gates finally makes sense after the lab on Nov 9.
+The jump to Gensim Word2Vec is huge. I needed help on Nov 9 and got none.
+The Matplotlib visualization session finally makes sense after the lab on last Tuesday.
+The TAs explained Gensim Word2Vec very well on last Monday.
+How many attempts do we get on the Gensim Word2Vec quiz that opens on Dec 7?
+My notebook crashed during LSTM forget gates on yesterday, any tips?
+I missed the n8n automation workshop on Nov 22, is there a recording?
+Is the RNN sequence modeling week required for the project we submit on Nov 2?
+The jump to prompt engineering is huge. I needed help on Nov 30 and got none.
+The jump to spaCy Named Entity Recognition is huge. I needed help on Dec 7 and got none.
+The Matplotlib visualization session on Sunday was very clear, thank you.
+I cannot keep up since the backpropagation lecture on Nov 2. Thinking of quitting.
+Is PyTorch tensors required for the project we submit on Oct 26?
+The TAs explained the backpropagation lecture very well on Nov 9.
+I am completely lost in the backpropagation lecture. The session on yesterday was too fast.
+None of the code from feed-forward neural networks works for me, and support has not answered since last Tuesday.
+Can someone share the slides for the NLTK preprocessing module from last Tuesday?
+Is TextBlob sentiment analysis required for the project we submit on yesterday?
+Where is the submission link for the feed-forward neural networks assignment due on Dec 7?
+Where is the submission link for the spaCy Named Entity Recognition assignment due on Nov 2?
+The TAs explained Gensim Word2Vec very well on Oct 14.
+Is the n8n automation workshop required for the project we submit on Nov 30?
+Feed-forward neural networks on Oct 19 was very clear, thank you.
+I had internet problems on Oct 12 and missed PyTorch tensors.
+Can someone share the slides for the NLTK preprocessing module from last Tuesday?
+Really enjoying spaCy Named Entity Recognition, the examples from Oct 19 helped a lot.
+Is the backpropagation lecture required for the project we submit on Oct 5?
+The jump to prompt engineering is huge. I needed help on Nov 16 and got none.
+None of the code from the NLTK preprocessing module works for me, and support has not answered since Dec 7.
+Can someone share the slides for feed-forward neural networks from Oct 14?
+Is SQL Advanced joins required for the project we submit on last Monday?
+I cannot keep up since the gradient descent module on Nov 30. Thinking of quitting.
+The backpropagation lecture on Dec 7 was very clear, thank you.
+The TAs explained the gradient descent module very well on Nov 2.
+I am completely lost in the RNN sequence modeling week. The session on Nov 9 was too fast.
+I missed SQL Advanced joins on Nov 9, is there a recording?
+Really enjoying the n8n automation workshop, the examples from last Tuesday helped a lot.
+Can someone share the slides for the RNN sequence modeling week from Oct 26?
+TextBlob sentiment analysis finally makes sense after the lab on Nov 22.
+None of the code from the Retrieval-Augmented Generation session works for me, and support has not answered since Oct 5.
+Could we get more examples on the gradient descent module before yesterday?
+Is Gensim Word2Vec required for the project we submit on Oct 19?
+Loved Gensim Word2Vec! The recording from last Monday is excellent.
+I missed the pandas data cleaning module on Oct 26, is there a recording?
+The TAs explained the Matplotlib visualization session very well on Oct 12.
+I cannot keep up since spaCy Named Entity Recognition on Oct 14. Thinking of quitting.
+None of the code from SQL Advanced joins works for me, and support has not answered since Oct 19.
+I cannot keep up since feed-forward neural networks on Oct 14. Thinking of quitting.
+Great instructor for PyTorch tensors. I finished the assignment due on Oct 12 early.
+The jump to spaCy Named Entity Recognition is huge. I needed help on Oct 5 and got none.
+None of the code from prompt engineering works for me, and support has not answered since Oct 14.
+TextBlob sentiment analysis finally makes sense after the lab on Oct 14.
+The jump to TextBlob sentiment analysis is huge. I needed help on Nov 2 and got none.
+The TAs explained the RNN sequence modeling week very well on Nov 9.
+Loved spaCy Named Entity Recognition! The recording from Sunday is excellent.
+Could we get more examples on the pandas data cleaning module before Oct 5?
+The jump to the n8n automation workshop is huge. I needed help on Dec 7 and got none.
+The jump to the Matplotlib visualization session is huge. I needed help on Oct 19 and got none.
+Loved the gradient descent module! The recording from Dec 7 is excellent.
+Great instructor for feed-forward neural networks. I finished the assignment due on Sunday early.
+The n8n automation workshop on last Tuesday was very clear, thank you.
+Is prompt engineering required for the project we submit on Nov 16?
+I cannot keep up since Gensim Word2Vec on Oct 19. Thinking of quitting.
+The RNN sequence modeling week finally makes sense after the lab on Oct 19.
+I am completely lost in the n8n automation workshop. The session on Nov 2 was too fast.
+I cannot keep up since TextBlob sentiment analysis on Dec 7. Thinking of quitting.
+Could we get more examples on LSTM forget gates before Oct 5?
+Can someone share the slides for feed-forward neural networks from Nov 22?
+Great instructor for the Retrieval-Augmented Generation session. I finished the assignment due on Oct 5 early.
+PyTorch tensors on last Tuesday was very clear, thank you.
+The RNN sequence modeling week on Nov 22 was very clear, thank you.
+How many attempts do we get on the LSTM forget gates quiz that opens on Oct 12?
+My notebook crashed during the gradient descent module on Nov 16, any tips?
+Could we get more examples on spaCy Named Entity Recognition before last Monday?
+I had internet problems on last Tuesday and missed LSTM forget gates.
+Is the gradient descent module required for the project we submit on Oct 26?
+The Matplotlib visualization session on Nov 9 was very clear, thank you.
+I had internet problems on Oct 19 and missed TextBlob sentiment analysis.
+Could we get more examples on the pandas data cleaning module before Oct 14?
+The jump to TextBlob sentiment analysis is huge. I needed help on Sunday and got none.
+Can someone share the slides for the pandas data cleaning module from Oct 12?
+Can someone share the slides for spaCy Named Entity Recognition from last Tuesday?
+Is prompt engineering required for the project we submit on Oct 19?
+I missed the deadline on Nov 22 because LSTM forget gates took too long.
+Great instructor for the gradient descent module. I finished the assignment due on Nov 22 early.
+The TAs explained PyTorch tensors very well on Nov 16.
+Is LSTM forget gates required for the project we submit on Sunday?
+Is LSTM forget gates required for the project we submit on Sunday?
+I had internet problems on yesterday and missed the Matplotlib visualization session.
+Is Gensim Word2Vec required for the project we submit on Nov 30?
+The jump to the backpropagation lecture is huge. I needed help on Oct 19 and got none.
+Loved LSTM forget gates! The recording from last Tuesday is excellent.
+Where is the submission link for the the pandas data cleaning module assignment due on Dec 7?
+None of the code from the Matplotlib visualization session works for me, and support has not answered since Dec 7.
+Loved spaCy Named Entity Recognition! The recording from Oct 5 is excellent.
+Where is the submission link for the SQL Advanced joins assignment due on Oct 14?
+Could we get more examples on SQL Advanced joins before Oct 12?
+Loved prompt engineering! The recording from Nov 5 is excellent.
+Really enjoying LSTM forget gates, the examples from last Monday helped a lot.
+The gradient descent module finally makes sense after the lab on Nov 22.
+The TAs explained spaCy Named Entity Recognition very well on yesterday.
+Really enjoying the backpropagation lecture, the examples from last Tuesday helped a lot.
+I am completely lost in spaCy Named Entity Recognition. The session on last Tuesday was too fast.
+I missed the deadline on Oct 12 because the Retrieval-Augmented Generation session took too long.
+I missed PyTorch tensors on Nov 16, is there a recording?
+Where is the submission link for the feed-forward neural networks assignment due on Oct 14?
+Is PyTorch tensors required for the project we submit on Oct 19?
+How many attempts do we get on the spaCy Named Entity Recognition quiz that opens on Nov 30?
+The TAs explained TextBlob sentiment analysis very well on Oct 14.
+Can someone share the slides for PyTorch tensors from Nov 30?
+Great instructor for the NLTK preprocessing module. I finished the assignment due on last Monday early.
+The backpropagation lecture is very confusing and I failed the quiz on Oct 12.
+Could we get more examples on Gensim Word2Vec before Dec 7?
+Can someone share the slides for the NLTK preprocessing module from Oct 5?
+Loved the Retrieval-Augmented Generation session! The recording from last Tuesday is excellent.
+Loved the Matplotlib visualization session! The recording from last Tuesday is excellent.
+The TAs explained the Matplotlib visualization session very well on Oct 26.
+I missed the Matplotlib visualization session on Oct 5, is there a recording?
+Where is the submission link for the feed-forward neural networks assignment due on Nov 16?
+Loved SQL Advanced joins! The recording from Oct 19 is excellent.
+The TAs explained TextBlob sentiment analysis very well on Nov 30.
+I cannot keep up since the n8n automation workshop on Nov 5. Thinking of quitting.
+Gensim Word2Vec on Nov 22 was very clear, thank you.
+Can someone share the slides for LSTM forget gates from Nov 30?
+None of the code from spaCy Named Entity Recognition works for me, and support has not answered since Oct 12.
+How many attempts do we get on the the NLTK preprocessing module quiz that opens on last Monday?
+Where is the submission link for the the gradient descent module assignment due on Nov 22?
+Really enjoying PyTorch tensors, the examples from Oct 5 helped a lot.
+None of the code from the gradient descent module works for me, and support has not answered since Oct 5.
+None of the code from the pandas data cleaning module works for me, and support has not answered since Nov 30.
+Really enjoying the gradient descent module, the examples from Nov 2 helped a lot.
+Really enjoying the RNN sequence modeling week, the examples from Oct 14 helped a lot.
+Is the NLTK preprocessing module required for the project we submit on Nov 30?
+Really enjoying the n8n automation workshop, the examples from Oct 5 helped a lot.
+The TAs explained prompt engineering very well on Nov 16.
+SQL Advanced joins finally makes sense after the lab on yesterday.
+The Retrieval-Augmented Generation session on yesterday was very clear, thank you.
+How many attempts do we get on the SQL Advanced joins quiz that opens on yesterday?
+Can someone share the slides for TextBlob sentiment analysis from Sunday?
+The jump to feed-forward neural networks is huge. I needed help on Oct 14 and got none.
+Really enjoying SQL Advanced joins, the examples from Oct 5 helped a lot.
+PyTorch tensors finally makes sense after the lab on Oct 12.
+I missed the gradient descent module on Oct 5, is there a recording?
+Where is the submission link for the Gensim Word2Vec assignment due on Dec 7?
+LSTM forget gates is very confusing and I failed the quiz on Nov 5.
+I missed the gradient descent module on Oct 26, is there a recording?
+The n8n automation workshop on last Tuesday was very clear, thank you.
+My notebook crashed during LSTM forget gates on Oct 19, any tips?
+I missed the NLTK preprocessing module on Nov 16, is there a recording?
+Great instructor for the Retrieval-Augmented Generation session. I finished the assignment due on Nov 30 early.
+I am completely lost in SQL Advanced joins. The session on Dec 7 was too fast.
+Really enjoying the pandas data cleaning module, the examples from last Monday helped a lot.
+My notebook crashed during prompt engineering on Oct 12, any tips?
+How many attempts do we get on the the Retrieval-Augmented Generation session quiz that opens on Oct 12?
+Where is the submission link for the the NLTK preprocessing module assignment due on Oct 5?
+I missed the gradient descent module on Nov 2, is there a recording?
+Is TextBlob sentiment analysis required for the project we submit on Oct 26?
+None of the code from the backpropagation lecture works for me, and support has not answered since Nov 16.
+The Matplotlib visualization session on Oct 14 was very clear, thank you.
+Is PyTorch tensors required for the project we submit on last Monday?
+Great instructor for prompt engineering. I finished the assignment due on Oct 14 early.
+Loved the Retrieval-Augmented Generation session! The recording from Dec 7 is excellent.
+Loved SQL Advanced joins! The recording from Nov 22 is excellent.
+Can someone share the slides for PyTorch tensors from Dec 7?
+SQL Advanced joins finally makes sense after the lab on Nov 22.
+My notebook crashed during Gensim Word2Vec on Nov 9, any tips?
+How many attempts do we get on the LSTM forget gates quiz that opens on Nov 5?
+SpaCy Named Entity Recognition on Oct 12 was very clear, thank you.
+Really enjoying the n8n automation workshop, the examples from Oct 26 helped a lot.
+I had internet problems on Oct 26 and missed the RNN sequence modeling week.
+How many attempts do we get on the the n8n automation workshop quiz that opens on Oct 12?
+Is SQL Advanced joins required for the project we submit on Nov 22?
+Is the RNN sequence modeling week required for the project we submit on Sunday?
+My notebook crashed during the backpropagation lecture on Oct 14, any tips?
+None of the code from feed-forward neural networks works for me, and support has not answered since last Monday.
+Is the gradient descent module required for the project we submit on Nov 5?
+My notebook crashed during the Retrieval-Augmented Generation session on Nov 30, any tips?
+The TAs explained Gensim Word2Vec very well on Oct 14.
+LSTM forget gates finally makes sense after the lab on last Tuesday.
+The TAs explained Gensim Word2Vec very well on Nov 16.
+The NLTK preprocessing module on Nov 22 was very clear, thank you.
+The RNN sequence modeling week on Nov 30 was very clear, thank you.
+Really enjoying prompt engineering, the examples from Oct 12 helped a lot.
+How many attempts do we get on the feed-forward neural networks quiz that opens on Nov 5?
+Loved the gradient descent module! The recording from yesterday is excellent.
+I missed the n8n automation workshop on Nov 5, is there a recording?
+How many attempts do we get on the the gradient descent module quiz that opens on Nov 22?
+Could we get more examples on the RNN sequence modeling week before Sunday?
+LSTM forget gates on last Tuesday was very clear, thank you.
+Loved LSTM forget gates! The recording from Dec 7 is excellent.
+I cannot keep up since PyTorch tensors on Oct 12. Thinking of quitting.
+I cannot keep up since the n8n automation workshop on Sunday. Thinking of quitting.
+TextBlob sentiment analysis finally makes sense after the lab on Nov 30.
+Loved spaCy Named Entity Recognition! The recording from Dec 7 is excellent.
+I cannot keep up since the n8n automation workshop on Oct 12. Thinking of quitting.
+The gradient descent module finally makes sense after the lab on Oct 19.
+Really enjoying the Matplotlib visualization session, the examples from Oct 5 helped a lot.
+I missed Gensim Word2Vec on Nov 9, is there a recording?
+None of the code from the backpropagation lecture works for me, and support has not answered since Oct 19.
+Can someone share the slides for SQL Advanced joins from last Monday?
+Could we get more examples on the NLTK preprocessing module before last Monday?
+Where is the submission link for the LSTM forget gates assignment due on Nov 9?
+Loved the Matplotlib visualization session! The recording from Nov 5 is excellent.
+The jump to Gensim Word2Vec is huge. I needed help on Nov 16 and got none.
+Could we get more examples on the backpropagation lecture before Oct 14?
+Really enjoying the pandas data cleaning module, the examples from Oct 26 helped a lot.
+The jump to prompt engineering is huge. I needed help on Oct 14 and got none.
+The jump to the pandas data cleaning module is huge. I needed help on last Monday and got none.
+I had internet problems on Oct 5 and missed Gensim Word2Vec.
+How many attempts do we get on the the Matplotlib visualization session quiz that opens on Oct 26?
+I missed the Matplotlib visualization session on Dec 7, is there a recording?
+I missed PyTorch tensors on Nov 2, is there a recording?
+Is SQL Advanced joins required for the project we submit on last Monday?
+SQL Advanced joins finally makes sense after the lab on last Monday.
+I had internet problems on Oct 5 and missed TextBlob sentiment analysis.
+My notebook crashed during the Retrieval-Augmented Generation session on Nov 16, any tips?
+Really enjoying the n8n automation workshop, the examples from Nov 30 helped a lot.
+Loved spaCy Named Entity Recognition! The recording from Nov 2 is excellent.
+Really enjoying Gensim Word2Vec, the examples from Nov 5 helped a lot.
+The jump to TextBlob sentiment analysis is huge. I needed help on Oct 26 and got none.
+Really enjoying the RNN sequence modeling week, the examples from Oct 12 helped a lot.
+Great instructor for feed-forward neural networks. I finished the assignment due on Dec 7 early.
+Great instructor for the gradient descent module. I finished the assignment due on Oct 26 early.
+The gradient descent module is very confusing and I failed the quiz on last Monday.
+PyTorch tensors on yesterday was very clear, thank you.
+Where is the submission link for the the pandas data cleaning module assignment due on Nov 2?
+Could we get more examples on the gradient descent module before last Tuesday?
+Really enjoying the backpropagation lecture, the examples from Oct 5 helped a lot.
+Feed-forward neural networks finally makes sense after the lab on Nov 16.
+How many attempts do we get on the LSTM forget gates quiz that opens on last Monday?
+I missed PyTorch tensors on Nov 30, is there a recording?
+My notebook crashed during the backpropagation lecture on last Tuesday, any tips?
+The TAs explained prompt engineering very well on Oct 12.
+The TAs explained the Retrieval-Augmented Generation session very well on Sunday.
+I missed spaCy Named Entity Recognition on last Tuesday, is there a recording?
+Loved PyTorch tensors! The recording from Nov 22 is excellent.
+I had internet problems on Oct 19 and missed LSTM forget gates.
+Is prompt engineering required for the project we submit on Nov 22?
+Can someone share the slides for the pandas data cleaning module from Nov 16?
+Where is the submission link for the SQL Advanced joins assignment due on Nov 30?
+Is SQL Advanced joins required for the project we submit on Nov 5?
+Is prompt engineering required for the project we submit on Oct 19?
+How many attempts do we get on the the pandas data cleaning module quiz that opens on Oct 26?
+Could we get more examples on the Matplotlib visualization session before last Tuesday?
+Loved Gensim Word2Vec! The recording from Nov 9 is excellent.
+Great instructor for feed-forward neural networks. I finished the assignment due on Oct 14 early.
+Can someone share the slides for SQL Advanced joins from Nov 9?
+Loved the RNN sequence modeling week! The recording from Nov 5 is excellent.
+Loved PyTorch tensors! The recording from Nov 30 is excellent.
+Can someone share the slides for the Retrieval-Augmented Generation session from Sunday?
+Could we get more examples on prompt engineering before Oct 19?
+Loved the NLTK preprocessing module! The recording from Oct 26 is excellent.
+The NLTK preprocessing module on Oct 12 was very clear, thank you.
+Can someone share the slides for the Retrieval-Augmented Generation session from last Tuesday?
+Where is the submission link for the the RNN sequence modeling week assignment due on Oct 19?
+Really enjoying the Matplotlib visualization session, the examples from Nov 2 helped a lot.
+I had internet problems on yesterday and missed the backpropagation lecture.
+The jump to the n8n automation workshop is huge. I needed help on Nov 22 and got none.
+Could we get more examples on PyTorch tensors before Sunday?
+The pandas data cleaning module on Sunday was very clear, thank you.
+Feed-forward neural networks finally makes sense after the lab on Oct 12.
+None of the code from the Retrieval-Augmented Generation session works for me, and support has not answered since Sunday.
+Really enjoying the NLTK preprocessing module, the examples from last Monday helped a lot.
+I missed the backpropagation lecture on Nov 2, is there a recording?
+My notebook crashed during the backpropagation lecture on Oct 12, any tips?
+Great instructor for the gradient descent module. I finished the assignment due on Nov 16 early.
+Could we get more examples on the Matplotlib visualization session before Oct 12?
+I am completely lost in the Matplotlib visualization session. The session on Oct 19 was too fast.
+My notebook crashed during the gradient descent module on Oct 26, any tips?

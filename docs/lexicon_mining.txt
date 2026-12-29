@@ -1,0 +1,47 @@
+Ranked candidate phrases mined from the forum feed.
+Minimum support: 80 distinct posts.
+Support column is the number of distinct posts containing the phrase.
+
+  147  SQL Advanced joins
+  141  sentiment analysis
+  140  TextBlob sentiment analysis
+  138  recording from is excellent
+  137  finally makes sense after
+  137  makes sense after the
+  137  after the lab on
+  136  missed the
+  134  PyTorch tensors
+  133  neural networks
+  129  Gensim Word2Vec
+  128  gradient descent
+  127  very clear
+  126  required for the project
+  126  very clear thank you
+  126  TAs explained
+  126  very well on
+  126  submit on
+  125  LSTM forget gates
+  123  Really enjoying
+  122  examples from helped a
+  122  helped a lot
+  121  Matplotlib visualization
+  119  backpropagation
+  117  NLTK preprocessing
+  116  n8n automation
+  113  pandas data cleaning
+  112  Retrieval-Augmented Generation
+  111  feed-forward neural networks
+  111  Named Entity Recognition
+  108  notebook crashed during
+  108  RNN sequence modeling
+  108  session on
+  106  there a recording
+  103  get more examples on
+  103  Great instructor
+  102  finished the assignment due
+  102  Great instructor for
+  102  prompt engineering
+  101  attempts do we get
+  101  get on the
+  100  submission link for the
+   95  spaCy Named Entity Recognition

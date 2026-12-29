@@ -1,0 +1,27 @@
+{
+  "sample_size": 120,
+  "in_process": {
+    "n": 120,
+    "mean_ms": 8.86,
+    "p50_ms": 8.67,
+    "p95_ms": 10.96,
+    "max_ms": 12.85,
+    "min_ms": 7.03
+  },
+  "stage_means_ms": {
+    "nlp": 4.83,
+    "retrieval": 0.73,
+    "generation": 0.01,
+    "routing": 0.02
+  },
+  "bar_seconds": 3.5,
+  "over_http": {
+    "n": 120,
+    "mean_ms": 13.85,
+    "p50_ms": 10.06,
+    "p95_ms": 12.41,
+    "max_ms": 428.68,
+    "min_ms": 8.8
+  },
+  "verdict": "met"
+}

@@ -1,0 +1,116 @@
+digraph ERD {
+  graph [rankdir=LR, splines=ortho, nodesep=0.35, ranksep=0.6, fontname="Helvetica", bgcolor="white"];
+  node  [shape=plaintext, fontname="Helvetica", fontsize=9];
+  edge  [color="#555555", arrowhead=crow, arrowtail=none, dir=forward];
+
+  learners [label=<
+    <table border="0" cellborder="1" cellspacing="0" cellpadding="3">
+      <tr><td bgcolor="#2f4858"><font color="white"><b>learners</b></font></td></tr>
+      <tr><td align="left">learner_id  PK</td></tr>
+      <tr><td align="left">display_city</td></tr>
+      <tr><td align="left">enrolled_on</td></tr>
+      <tr><td align="left">status</td></tr>
+      <tr><td align="left">churn_week</td></tr>
+    </table>>];
+
+  cohorts [label=<
+    <table border="0" cellborder="1" cellspacing="0" cellpadding="3">
+      <tr><td bgcolor="#2f4858"><font color="white"><b>cohorts</b></font></td></tr>
+      <tr><td align="left">cohort_id  PK</td></tr>
+      <tr><td align="left">city</td></tr>
+      <tr><td align="left">governorate</td></tr>
+      <tr><td align="left">start_date / end_date</td></tr>
+      <tr><td align="left">track_id  FK</td></tr>
+    </table>>];
+
+  tracks [label=<
+    <table border="0" cellborder="1" cellspacing="0" cellpadding="3">
+      <tr><td bgcolor="#2f4858"><font color="white"><b>tracks</b></font></td></tr>
+      <tr><td align="left">track_id  PK</td></tr>
+      <tr><td align="left">track_name</td></tr>
+      <tr><td align="left">sprint_count</td></tr>
+    </table>>];
+
+  modules [label=<
+    <table border="0" cellborder="1" cellspacing="0" cellpadding="3">
+      <tr><td bgcolor="#3b6ea5"><font color="white"><b>modules</b></font></td></tr>
+      <tr><td align="left">module_id  PK</td></tr>
+      <tr><td align="left">module_name</td></tr>
+      <tr><td align="left">sprint_no / week_no</td></tr>
+      <tr><td align="left">first_taught_on</td></tr>
+      <tr><td align="left">modality</td></tr>
+    </table>>];
+
+  enrolments [label=<
+    <table border="0" cellborder="1" cellspacing="0" cellpadding="3">
+      <tr><td bgcolor="#3b6ea5"><font color="white"><b>enrolments</b></font></td></tr>
+      <tr><td align="left">enrolment_id  PK</td></tr>
+      <tr><td align="left">learner_id  FK</td></tr>
+      <tr><td align="left">cohort_id  FK</td></tr>
+      <tr><td align="left">joined_on</td></tr>
+      <tr><td align="left">outcome</td></tr>
+    </table>>];
+
+  assessments [label=<
+    <table border="0" cellborder="1" cellspacing="0" cellpadding="3">
+      <tr><td bgcolor="#3b6ea5"><font color="white"><b>assessments</b></font></td></tr>
+      <tr><td align="left">assessment_id  PK</td></tr>
+      <tr><td align="left">kind / week_no</td></tr>
+      <tr><td align="left">module_id  FK</td></tr>
+      <tr><td align="left">max_score</td></tr>
+      <tr><td align="left">opens_on</td></tr>
+    </table>>];
+
+  grades [label=<
+    <table border="0" cellborder="1" cellspacing="0" cellpadding="3">
+      <tr><td bgcolor="#6b8fa8"><font color="white"><b>grades</b></font></td></tr>
+      <tr><td align="left">grade_id  PK</td></tr>
+      <tr><td align="left">learner_id  FK</td></tr>
+      <tr><td align="left">assessment_id  FK</td></tr>
+      <tr><td align="left">score (nullable)</td></tr>
+      <tr><td align="left">submitted_on</td></tr>
+    </table>>];
+
+  tickets [label=<
+    <table border="0" cellborder="1" cellspacing="0" cellpadding="3">
+      <tr><td bgcolor="#a35d3b"><font color="white"><b>support_tickets</b></font></td></tr>
+      <tr><td align="left">ticket_id  PK</td></tr>
+      <tr><td align="left">learner_id  FK</td></tr>
+      <tr><td align="left">module_id  FK</td></tr>
+      <tr><td align="left">opened_at / channel</td></tr>
+      <tr><td align="left">raw_text</td></tr>
+      <tr><td align="left">sentiment_polarity</td></tr>
+      <tr><td align="left">priority / routed_to</td></tr>
+      <tr><td align="left">escalation_reason</td></tr>
+    </table>>];
+
+  entities [label=<
+    <table border="0" cellborder="1" cellspacing="0" cellpadding="3">
+      <tr><td bgcolor="#a35d3b"><font color="white"><b>ticket_entities</b></font></td></tr>
+      <tr><td align="left">entity_id  PK</td></tr>
+      <tr><td align="left">ticket_id  FK</td></tr>
+      <tr><td align="left">entity_text</td></tr>
+      <tr><td align="left">entity_label</td></tr>
+    </table>>];
+
+  posts [label=<
+    <table border="0" cellborder="1" cellspacing="0" cellpadding="3">
+      <tr><td bgcolor="#a35d3b"><font color="white"><b>forum_posts</b></font></td></tr>
+      <tr><td align="left">post_id  PK</td></tr>
+      <tr><td align="left">learner_id  FK</td></tr>
+      <tr><td align="left">posted_on</td></tr>
+      <tr><td align="left">body</td></tr>
+      <tr><td align="left">mentioned_module</td></tr>
+    </table>>];
+
+  tracks -> cohorts [label="  runs", fontsize=8];
+  cohorts -> enrolments [label="  has", fontsize=8];
+  learners -> enrolments [label="  sits", fontsize=8];
+  learners -> grades [label="  earns", fontsize=8];
+  assessments -> grades [label="  scored by", fontsize=8];
+  modules -> assessments [label="  optional", fontsize=8, style=dashed];
+  learners -> tickets [label="  raises", fontsize=8];
+  modules -> tickets [label="  about", fontsize=8];
+  tickets -> entities [label="  parsed into", fontsize=8];
+  learners -> posts [label="  writes", fontsize=8];
+}

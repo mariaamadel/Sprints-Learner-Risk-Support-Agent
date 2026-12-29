@@ -1,0 +1,217 @@
+[
+  {
+    "rank": 1,
+    "candidate": "SQL Advanced joins",
+    "supporting_posts": 147
+  },
+  {
+    "rank": 2,
+    "candidate": "sentiment analysis",
+    "supporting_posts": 141
+  },
+  {
+    "rank": 3,
+    "candidate": "TextBlob sentiment analysis",
+    "supporting_posts": 140
+  },
+  {
+    "rank": 4,
+    "candidate": "recording from is excellent",
+    "supporting_posts": 138
+  },
+  {
+    "rank": 5,
+    "candidate": "finally makes sense after",
+    "supporting_posts": 137
+  },
+  {
+    "rank": 6,
+    "candidate": "makes sense after the",
+    "supporting_posts": 137
+  },
+  {
+    "rank": 7,
+    "candidate": "after the lab on",
+    "supporting_posts": 137
+  },
+  {
+    "rank": 8,
+    "candidate": "missed the",
+    "supporting_posts": 136
+  },
+  {
+    "rank": 9,
+    "candidate": "PyTorch tensors",
+    "supporting_posts": 134
+  },
+  {
+    "rank": 10,
+    "candidate": "neural networks",
+    "supporting_posts": 133
+  },
+  {
+    "rank": 11,
+    "candidate": "Gensim Word2Vec",
+    "supporting_posts": 129
+  },
+  {
+    "rank": 12,
+    "candidate": "gradient descent",
+    "supporting_posts": 128
+  },
+  {
+    "rank": 13,
+    "candidate": "very clear",
+    "supporting_posts": 127
+  },
+  {
+    "rank": 14,
+    "candidate": "required for the project",
+    "supporting_posts": 126
+  },
+  {
+    "rank": 15,
+    "candidate": "very clear thank you",
+    "supporting_posts": 126
+  },
+  {
+    "rank": 16,
+    "candidate": "TAs explained",
+    "supporting_posts": 126
+  },
+  {
+    "rank": 17,
+    "candidate": "very well on",
+    "supporting_posts": 126
+  },
+  {
+    "rank": 18,
+    "candidate": "submit on",
+    "supporting_posts": 126
+  },
+  {
+    "rank": 19,
+    "candidate": "LSTM forget gates",
+    "supporting_posts": 125
+  },
+  {
+    "rank": 20,
+    "candidate": "Really enjoying",
+    "supporting_posts": 123
+  },
+  {
+    "rank": 21,
+    "candidate": "examples from helped a",
+    "supporting_posts": 122
+  },
+  {
+    "rank": 22,
+    "candidate": "helped a lot",
+    "supporting_posts": 122
+  },
+  {
+    "rank": 23,
+    "candidate": "Matplotlib visualization",
+    "supporting_posts": 121
+  },
+  {
+    "rank": 24,
+    "candidate": "backpropagation",
+    "supporting_posts": 119
+  },
+  {
+    "rank": 25,
+    "candidate": "NLTK preprocessing",
+    "supporting_posts": 117
+  },
+  {
+    "rank": 26,
+    "candidate": "n8n automation",
+    "supporting_posts": 116
+  },
+  {
+    "rank": 27,
+    "candidate": "pandas data cleaning",
+    "supporting_posts": 113
+  },
+  {
+    "rank": 28,
+    "candidate": "Retrieval-Augmented Generation",
+    "supporting_posts": 112
+  },
+  {
+    "rank": 29,
+    "candidate": "feed-forward neural networks",
+    "supporting_posts": 111
+  },
+  {
+    "rank": 30,
+    "candidate": "Named Entity Recognition",
+    "supporting_posts": 111
+  },
+  {
+    "rank": 31,
+    "candidate": "notebook crashed during",
+    "supporting_posts": 108
+  },
+  {
+    "rank": 32,
+    "candidate": "RNN sequence modeling",
+    "supporting_posts": 108
+  },
+  {
+    "rank": 33,
+    "candidate": "session on",
+    "supporting_posts": 108
+  },
+  {
+    "rank": 34,
+    "candidate": "there a recording",
+    "supporting_posts": 106
+  },
+  {
+    "rank": 35,
+    "candidate": "get more examples on",
+    "supporting_posts": 103
+  },
+  {
+    "rank": 36,
+    "candidate": "Great instructor",
+    "supporting_posts": 103
+  },
+  {
+    "rank": 37,
+    "candidate": "finished the assignment due",
+    "supporting_posts": 102
+  },
+  {
+    "rank": 38,
+    "candidate": "Great instructor for",
+    "supporting_posts": 102
+  },
+  {
+    "rank": 39,
+    "candidate": "prompt engineering",
+    "supporting_posts": 102
+  },
+  {
+    "rank": 40,
+    "candidate": "attempts do we get",
+    "supporting_posts": 101
+  },
+  {
+    "rank": 41,
+    "candidate": "get on the",
+    "supporting_posts": 101
+  },
+  {
+    "rank": 42,
+    "candidate": "submission link for the",
+    "supporting_posts": 100
+  },
+  {
+    "rank": 43,
+    "candidate": "spaCy Named Entity Recognition",
+    "supporting_posts": 95
+  }
+]

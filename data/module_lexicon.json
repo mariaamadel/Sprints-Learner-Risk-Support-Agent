@@ -1,0 +1,295 @@
+{
+  "source": "forum_feedback_text column of sprints_learner_data.csv",
+  "method": "n-gram mining (scripts/mine_lexicon.py) then curation (data/curated_modules.txt)",
+  "module_count": 16,
+  "modules": [
+    {
+      "module_name": "SQL Advanced joins",
+      "sprint_no": 1,
+      "modality": "session",
+      "mentioning_posts": 147,
+      "mining_rank": 1,
+      "most_mentioned_date": "Oct 5",
+      "date_mentions": {
+        "Oct 5": 13,
+        "Oct 14": 12,
+        "Oct 12": 12,
+        "Dec 7": 10,
+        "Nov 22": 10,
+        "Nov 9": 10
+      },
+      "week_no": 1,
+      "module_id": 1
+    },
+    {
+      "module_name": "pandas data cleaning",
+      "sprint_no": 1,
+      "modality": "module",
+      "mentioning_posts": 113,
+      "mining_rank": 27,
+      "most_mentioned_date": "Oct 26",
+      "date_mentions": {
+        "Oct 26": 14,
+        "Oct 5": 10,
+        "Oct 19": 9,
+        "Nov 16": 9,
+        "Dec 7": 6,
+        "Nov 2": 6
+      },
+      "week_no": 1,
+      "module_id": 2
+    },
+    {
+      "module_name": "Matplotlib visualization",
+      "sprint_no": 1,
+      "modality": "session",
+      "mentioning_posts": 121,
+      "mining_rank": 23,
+      "most_mentioned_date": "Nov 9",
+      "date_mentions": {
+        "Nov 9": 13,
+        "Oct 26": 12,
+        "Oct 5": 10,
+        "Nov 5": 9,
+        "Oct 14": 8,
+        "Oct 12": 7
+      },
+      "week_no": 2,
+      "module_id": 3
+    },
+    {
+      "module_name": "PyTorch tensors",
+      "sprint_no": 2,
+      "modality": "topic",
+      "mentioning_posts": 134,
+      "mining_rank": 9,
+      "most_mentioned_date": "Oct 12",
+      "date_mentions": {
+        "Oct 12": 15,
+        "Dec 7": 12,
+        "Nov 22": 11,
+        "Nov 5": 10,
+        "Nov 16": 10,
+        "Nov 30": 10
+      },
+      "week_no": 3,
+      "module_id": 4
+    },
+    {
+      "module_name": "feed-forward neural networks",
+      "sprint_no": 2,
+      "modality": "topic",
+      "mentioning_posts": 133,
+      "mining_rank": 29,
+      "most_mentioned_date": "Nov 16",
+      "date_mentions": {
+        "Nov 16": 13,
+        "Oct 14": 13,
+        "Oct 12": 9,
+        "Dec 7": 9,
+        "Nov 2": 9,
+        "Oct 5": 8
+      },
+      "week_no": 3,
+      "module_id": 5
+    },
+    {
+      "module_name": "gradient descent",
+      "sprint_no": 2,
+      "modality": "module",
+      "mentioning_posts": 128,
+      "mining_rank": 12,
+      "most_mentioned_date": "Nov 5",
+      "date_mentions": {
+        "Nov 5": 14,
+        "Oct 12": 10,
+        "Nov 22": 10,
+        "Dec 7": 10,
+        "Nov 16": 9,
+        "Nov 2": 9
+      },
+      "week_no": 3,
+      "module_id": 6
+    },
+    {
+      "module_name": "backpropagation",
+      "sprint_no": 2,
+      "modality": "lecture",
+      "mentioning_posts": 119,
+      "mining_rank": 24,
+      "most_mentioned_date": "Oct 5",
+      "date_mentions": {
+        "Oct 5": 11,
+        "Oct 14": 9,
+        "Oct 12": 9,
+        "Oct 26": 8,
+        "Oct 19": 8,
+        "Nov 2": 8
+      },
+      "week_no": 3,
+      "module_id": 7
+    },
+    {
+      "module_name": "LSTM forget gates",
+      "sprint_no": 3,
+      "modality": "topic",
+      "mentioning_posts": 125,
+      "mining_rank": 19,
+      "most_mentioned_date": "Nov 9",
+      "date_mentions": {
+        "Nov 9": 10,
+        "Nov 2": 9,
+        "Oct 19": 9,
+        "Dec 7": 8,
+        "Nov 5": 8,
+        "Nov 16": 8
+      },
+      "week_no": 4,
+      "module_id": 8
+    },
+    {
+      "module_name": "RNN sequence modeling",
+      "sprint_no": 3,
+      "modality": "week",
+      "mentioning_posts": 108,
+      "mining_rank": 32,
+      "most_mentioned_date": "Nov 5",
+      "date_mentions": {
+        "Nov 5": 9,
+        "Nov 9": 9,
+        "Nov 2": 9,
+        "Nov 22": 8,
+        "Nov 30": 8,
+        "Oct 12": 7
+      },
+      "week_no": 4,
+      "module_id": 9
+    },
+    {
+      "module_name": "TextBlob sentiment analysis",
+      "sprint_no": 4,
+      "modality": "topic",
+      "mentioning_posts": 140,
+      "mining_rank": 3,
+      "most_mentioned_date": "Nov 16",
+      "date_mentions": {
+        "Nov 16": 12,
+        "Dec 7": 11,
+        "Nov 2": 11,
+        "Nov 30": 11,
+        "Oct 12": 10,
+        "Oct 19": 9
+      },
+      "week_no": 5,
+      "module_id": 10
+    },
+    {
+      "module_name": "Gensim Word2Vec",
+      "sprint_no": 4,
+      "modality": "topic",
+      "mentioning_posts": 129,
+      "mining_rank": 11,
+      "most_mentioned_date": "Oct 14",
+      "date_mentions": {
+        "Oct 14": 13,
+        "Oct 19": 11,
+        "Dec 7": 10,
+        "Oct 5": 10,
+        "Nov 5": 9,
+        "Oct 26": 9
+      },
+      "week_no": 5,
+      "module_id": 11
+    },
+    {
+      "module_name": "prompt engineering",
+      "sprint_no": 4,
+      "modality": "topic",
+      "mentioning_posts": 126,
+      "mining_rank": 39,
+      "most_mentioned_date": "Oct 12",
+      "date_mentions": {
+        "Oct 12": 16,
+        "Oct 14": 12,
+        "Oct 19": 9,
+        "Nov 2": 8,
+        "Nov 30": 8,
+        "Nov 22": 8
+      },
+      "week_no": 5,
+      "module_id": 12
+    },
+    {
+      "module_name": "NLTK preprocessing",
+      "sprint_no": 4,
+      "modality": "module",
+      "mentioning_posts": 117,
+      "mining_rank": 25,
+      "most_mentioned_date": "Oct 19",
+      "date_mentions": {
+        "Oct 19": 11,
+        "Oct 14": 10,
+        "Oct 12": 10,
+        "Oct 5": 9,
+        "Nov 16": 8,
+        "Nov 2": 7
+      },
+      "week_no": 5,
+      "module_id": 13
+    },
+    {
+      "module_name": "n8n automation",
+      "sprint_no": 4,
+      "modality": "workshop",
+      "mentioning_posts": 116,
+      "mining_rank": 26,
+      "most_mentioned_date": "Nov 22",
+      "date_mentions": {
+        "Nov 22": 10,
+        "Nov 16": 9,
+        "Dec 7": 9,
+        "Oct 26": 9,
+        "Nov 5": 8,
+        "Nov 30": 7
+      },
+      "week_no": 5,
+      "module_id": 14
+    },
+    {
+      "module_name": "Retrieval-Augmented Generation",
+      "sprint_no": 4,
+      "modality": "session",
+      "mentioning_posts": 112,
+      "mining_rank": 28,
+      "most_mentioned_date": "Oct 19",
+      "date_mentions": {
+        "Oct 19": 9,
+        "Nov 30": 9,
+        "Nov 2": 8,
+        "Oct 26": 8,
+        "Nov 5": 7,
+        "Nov 22": 6
+      },
+      "week_no": 5,
+      "module_id": 15
+    },
+    {
+      "module_name": "spaCy Named Entity Recognition",
+      "sprint_no": 4,
+      "modality": "topic",
+      "mentioning_posts": 111,
+      "mining_rank": 43,
+      "most_mentioned_date": "Oct 19",
+      "date_mentions": {
+        "Oct 19": 11,
+        "Nov 2": 9,
+        "Oct 26": 9,
+        "Oct 12": 8,
+        "Nov 5": 8,
+        "Dec 7": 7
+      },
+      "week_no": 5,
+      "module_id": 16
+    }
+  ]
+}
