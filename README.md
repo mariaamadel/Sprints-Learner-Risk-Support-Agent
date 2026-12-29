@@ -1,4 +1,4 @@
-# Sprints Ai Learner Success Agent
+# Sprints AI Learner Success Agent
 
 Capstone build for item 16926, AI and Machine Learning track, intermediate. The client brief is
 Tarek Mahmoud's two week engagement for Sprints (sprints.ai): flag learners at risk of dropping out,
